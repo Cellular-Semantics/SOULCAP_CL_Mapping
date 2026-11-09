@@ -16,3 +16,20 @@ CL:0000809	double-positive, alpha-beta thymocyte	genus_mismatch	CL:0000893 thymo
 CL:0000869	tonsillar macrophage	genus_mismatch	CL:0000885 gut-associated lymphoid tissue macrophage	rejected		2026-11-03	genus is an inferred ancestor in OLS4
 CL:0002677	naive regulatory T cell	genus_mismatch	CL:0000815 regulatory T cell	rejected		2026-11-03	genus is an inferred ancestor in OLS4
 CL:4052020	lung resident granzyme K-associated CD8 T cell	genus_mismatch	CL:4052021 granzyme K-associated CD8 T cell	rejected		2026-11-03	genus is an inferred ancestor in OLS4
+CL:0002184	basal proper cell of olfactory epithelium	malformed_pmid	PMID:0517223651	reported	docs/cl_error_check_2026-11-09.md	2026-11-09	E7: 0517223651 is a valid ISBN-10 (Gray, Anatomy), not a PMID
+CL:4033044	deuterosomal cell	malformed_pmid	PMID:331922198	reported	docs/cl_error_check_2026-11-09.md	2026-11-09	E8: probably PMID:31922198 (a doubled 3)
+CL:0000560	band form neutrophil	marker_conflict	definition "CD35-negative" vs PR:000001337 positive	reported	docs/immune_cell_error_check_2026-11-09.md	2026-11-09	I6: definition CD35-negative vs axiom CD35-positive; which side is wrong not established
+CL:0000582	neutrophilic metamyelocyte	marker_conflict	definition "CD13-negative" vs PR:000002031 positive	reported	docs/immune_cell_error_check_2026-11-09.md	2026-11-09	I5: definition CD13-negative vs axiom CD13-positive; which side is wrong not established
+CL:0002008	CD34-positive, CD38-positive eosinophil progenitor cell	marker_conflict	definition "CD45RA-negative" vs PR:000001015 positive	reported	docs/cl_error_check_2026-11-09.md	2026-11-09	E5: definition CD45RA-negative matches the cited paper (PMID:19114669); axiom has CD45RA, so the axiom is wrong
+CL:0002044	Kit-positive, integrin beta7-high basophil mast progenitor cell	marker_conflict	definition "Kit-positive" vs PR:000002065 negative	reported	docs/cl_error_check_2026-11-09.md	2026-11-09	E6: label and definition say Kit-positive; axiom says lacks Kit (mouse term)
+CL:0002044	Kit-positive, integrin beta7-high basophil mast progenitor cell	marker_conflict	label "Kit-positive" vs PR:000002065 negative	reported	docs/cl_error_check_2026-11-09.md	2026-11-09	E6: label and definition say Kit-positive; axiom says lacks Kit (mouse term)
+CL:0002123	B220-low CD38-positive IgG-negative class switched memory B cell	marker_conflict	label "IgG-negative" vs definition "IgG-positive"	reported	docs/immune_cell_error_check_2026-11-09.md	2026-11-09	I4: definition says lacks IgG and IgG-positive; label says IgG-negative
+CL:0002466	small intestine serosal dendritic cell	marker_conflict	PR:000001013 low vs high on CL:0000990	rejected		2026-11-09	already open CL issue #3411 (CD11c low vs high on conventional dendritic cell)
+CL:0002218	immature dendritic epithelial T cell precursor	genus_mismatch	CL:0002489 double negative thymocyte	reported	docs/immune_cell_error_check_2026-11-09.md	2026-11-09	I7: defined as double negative thymocyte, parent fetal thymocyte
+CL:0002378	immature Vgamma2-positive fetal thymocyte	genus_mismatch	CL:0002489 double negative thymocyte	reported	docs/immune_cell_error_check_2026-11-09.md	2026-11-09	I7
+CL:4033086	lipid-associated macrophage	genus_mismatch	CL:0000864 tissue-resident macrophage	reported	docs/immune_cell_error_check_2026-11-09.md	2026-11-09	I8: defined as tissue-resident macrophage, parent macrophage
+CL:0000547	proerythroblast	typo	hematopoeitic	reported	docs/cl_error_check_2026-11-09.md	2026-11-09	E9: hematopoeitic (also erythropoeisis in this term)
+CL:0000549	basophilic erythroblast	typo	hematopoeitic	reported	docs/cl_error_check_2026-11-09.md	2026-11-09	E9
+CL:0000550	polychromatophilic erythroblast	typo	hematopoeitic	reported	docs/cl_error_check_2026-11-09.md	2026-11-09	E9
+CL:0001060	hematopoietic oligopotent progenitor cell, lineage-negative	typo	hematopoeitic	reported	docs/cl_error_check_2026-11-09.md	2026-11-09	E9
+CL:0002246	peripheral blood stem cell	typo	hematopoeitic	reported	docs/cl_error_check_2026-11-09.md	2026-11-09	E9

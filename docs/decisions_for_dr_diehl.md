@@ -11,7 +11,7 @@ Every decision this project needs from Dr. Diehl, in two parts:
 The details and evidence stay in the linked documents; this page says what is
 being decided, what has been decided, and what happens next.
 
-Last updated: 3 November 2026. Next meeting with Dr. Diehl: not yet set (he
+Last updated: 9 November 2026 (item B9 added). Next meeting with Dr. Diehl: not yet set (he
 will miss the 9 November project meeting with Dr. Osumi-Sutherland because
 of a faculty meeting).
 
@@ -171,6 +171,32 @@ Open questions in
 | R1 | Accept "both species" for lineage-negative markers (e.g. lacks CD14 / CD19 / CD20) on biological grounds, without a quote per species? | Request B3 in the [request tracker](planning/2026-10_collaborator_requests.md) |
 
 R2 was answered on 2 November 2026 (section 5).
+
+#### New CL errors from the 9 November 2026 error check (B9)
+
+A manual run of the error check found five general errors (E5 to E9, in
+[cl_error_check_2026-11-09.md](cl_error_check_2026-11-09.md)) and five immune
+hierarchy errors (I4 to I8, in
+[immune_cell_error_check_2026-11-09.md](immune_cell_error_check_2026-11-09.md)).
+For each: **file** it, **change the fix**, or **drop** it. Nothing is in
+Next meeting yet: it already holds its cap.
+
+| # | Term | Error | Note |
+|---|---|---|---|
+| E5 | `CL:0002008 CD34-positive, CD38-positive eosinophil progenitor cell` | Defined CD45RA-negative; axiom says CD45RA-positive | The cited paper (PMID:19114669) says CD45RA-negative. High confidence |
+| E6 | `CL:0002044 Kit-positive, integrin beta7-high basophil mast progenitor cell` | Label and definition say Kit-positive; axiom says it lacks Kit | Mouse term. No source paper cited. High confidence |
+| E7 | `CL:0002184 basal proper cell of olfactory epithelium` | `PMID:0517223651` is a valid ISBN-10, not a PMID | Fix: `ISBN:` prefix. Which book was meant is unknown |
+| E8 | `CL:4033044 deuterosomal cell` | `PMID:331922198` does not exist | Probably PMID:31922198 |
+| E9 | 5 terms, from `CL:0000547 proerythroblast` | "hematopoeitic" (5 terms) and "erythropoeisis" (1) | Plain misspellings |
+| I4 | `CL:0002123 B220-low CD38-positive IgG-negative class switched memory B cell` | Definition says "lacks IgG" and ends "IgG-positive" | One-word fix. High confidence |
+| I5 | `CL:0000582 neutrophilic metamyelocyte` | Defined CD13-negative; axiom says CD13-positive | Which side is wrong is your call |
+| I6 | `CL:0000560 band form neutrophil` | Defined CD35-negative; axiom says CD35-positive | Which side is wrong is your call |
+| I7 | `CL:0002218 immature dendritic epithelial T cell precursor` and `CL:0002378 immature Vgamma2-positive fetal thymocyte` | Defined as double negative thymocytes, but not under that term | Add the parent or reword |
+| I8 | `CL:4033086 lipid-associated macrophage` | Defined as tissue-resident macrophage, but not under that term | Add the parent or reword |
+
+Also found and **not** reported: `CL:0002466 small intestine serosal dendritic cell`
+(CD11c low vs high) is already open CL issue
+[#3411](https://github.com/obophenotype/cell-ontology/issues/3411).
 
 #### On hold (raise when he is ready)
 
