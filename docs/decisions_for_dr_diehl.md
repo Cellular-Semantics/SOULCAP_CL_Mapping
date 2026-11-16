@@ -11,7 +11,7 @@ Every decision this project needs from Dr. Diehl, in two parts:
 The details and evidence stay in the linked documents; this page says what is
 being decided, what has been decided, and what happens next.
 
-Last updated: 9 November 2026 (item B9 added). Next meeting with Dr. Diehl: not yet set (he
+Last updated: 13 November 2026 (I1 to I3 fixed in CL; I4 to I6 moved up). Next meeting with Dr. Diehl: not yet set (he
 will miss the 9 November project meeting with Dr. Osumi-Sutherland because
 of a faculty meeting).
 
@@ -33,20 +33,19 @@ Ask for each: **include it in the batch?**
 | N8 | "NK call markers" to "NK cell markers" in the definition of `CL:0000922 type II NK T cell` | High confidence. [NKT review](nkt_hierarchy_review_2026-10.md) |
 | B6b | PMID:1994922 to PMID:19949422 on `CL:0002348 CD27-low, CD11b-high natural killer cell, mouse` and `CL:0002349 CD27-high, CD11b-low natural killer cell, mouse` | He confirmed the typo on 26 Oct and said he would fix it himself; no CL pull request yet (checked 2 Nov). Batch it, or is he still doing it? [Details](#b6b-wrong-pmid-in-two-definitions) |
 
-### Immune hierarchy fixes (I1 to I3)
+### Immune hierarchy fixes (I4 to I6)
 
-Definitions that disagree with the term's place in the CL hierarchy, found
-3 November 2026. Evidence in
-[immune_cell_error_check_2026-11.md](immune_cell_error_check_2026-11.md).
-Ask for each: **file it (and with which fix), or drop it?** Any he approves
-can join the batch above; with I1 to I3 it would be about six fixes, the size
-he suggested.
+Definitions that disagree with CL's own axioms or hierarchy, found 9 November
+2026. Evidence in
+[immune_cell_error_check_2026-11-09.md](immune_cell_error_check_2026-11-09.md).
+Ask for each: **file it (and with which fix), or drop it?** I7 and I8 wait in
+the backlog (B9). I1 to I3 are done (section 5).
 
 | # | Problem | Choice for him |
 |---|---|---|
-| I1 | `CL:0002475 lymphoid MHC-II-negative non-classical monocyte` is defined as "A MHC-II-negative classical monocyte" | One-word fix: "classical" to "non-classical" |
-| I2 | `CL:0000818 transitional stage B cell` is defined as an immature B cell, but CL asserts that it *develops from* `CL:0000816 immature B cell` | Reword the definition, or make immature B cell its parent and drop "develops from" |
-| I3 | `CL:0002507 langerin-positive lymph node dendritic cell` and `CL:0002508 langerin-negative, CD103-negative lymph node dendritic cell` are defined as dermal dendritic cells but are not under `CL:0001006 dermal dendritic cell` | Add dermal dendritic cell as their parent, or reword both definitions |
+| I4 | `CL:0002123 B220-low CD38-positive IgG-negative class switched memory B cell` is defined as "lacks IgG" but ends "IgG-positive" | One-word fix: "IgG-positive" to "IgG-negative". High confidence |
+| I5 | `CL:0000582 neutrophilic metamyelocyte` is defined CD13-negative, but its axiom says CD13-positive | Which side is wrong: the text or the axiom? |
+| I6 | `CL:0000560 band form neutrophil` is defined CD35-negative, but its axiom says CD35-positive | Which side is wrong: the text or the axiom? |
 
 Also, no discussion needed: [CL#3835](https://github.com/obophenotype/cell-ontology/issues/3835)
 is fixed (PR #3836 merged) but still open. Only he or the CL editors can
@@ -172,14 +171,24 @@ Open questions in
 
 R2 was answered on 2 November 2026 (section 5).
 
+#### I3b: `CL:0002508` still has the old definition (13 Nov 2026)
+
+`CL:0002508 langerin-negative, CD103-negative lymph node dendritic cell` has the
+same problem as I3: "A dermal dendritic cell isolated from skin draining lymph
+nodes that is langerin-negative, ...". Dr. Diehl only gave new wording for
+`CL:0002507` on 9 Nov, so Alex left it out of CL#3861. Ask: **apply the same
+rewording** ("A dendritic cell originating in the dermis and isolated from skin
+draining lymph nodes that is langerin-negative, MHC-II-positive, and
+CD4-negative and CD8a-negative.")? It can join the next batch.
+
 #### New CL errors from the 9 November 2026 error check (B9)
 
 A manual run of the error check found five general errors (E5 to E9, in
 [cl_error_check_2026-11-09.md](cl_error_check_2026-11-09.md)) and five immune
 hierarchy errors (I4 to I8, in
 [immune_cell_error_check_2026-11-09.md](immune_cell_error_check_2026-11-09.md)).
-For each: **file** it, **change the fix**, or **drop** it. Nothing is in
-Next meeting yet: it already holds its cap.
+For each: **file** it, **change the fix**, or **drop** it. I4 to I6 are in
+Next meeting; the rest wait here.
 
 | # | Term | Error | Note |
 |---|---|---|---|
@@ -265,6 +274,9 @@ the decision, the date and the exact next step, for example: file with the
 | — | Fold his CD27/CD11b fix into the group 1 ILC proposal | Done 26 Oct 2026 ([proposal](group1_ilc_species_hierarchy_proposal.md)) |
 | — | Add CD56 to `CL:0000623 natural killer cell` | Withdrawn: species-agnostic NK terms keep only lack statements |
 | B8 | Three wrong or nonexistent definition PMIDs (`CL:0001023`, `CL:0002005`, `CL:0000097`) and three definition typos (E1 to E4 in [cl_error_check_2026-11.md](cl_error_check_2026-11.md)) | 2 Nov 2026: he rechecked each corrected paper in the meeting ("clearly the correct article") and filed all six as one issue, [CL#3835](https://github.com/obophenotype/cell-ontology/issues/3835). CL's bot opened [PR #3836](https://github.com/obophenotype/cell-ontology/pull/3836), which he merged the same day. E1, E3, E4 archived in [archive/2026-11_cl_error_check_fixed/](../archive/2026-11_cl_error_check_fixed/README.md). E2's species question is on hold (section 1) |
+| I1 | `CL:0002475` defined as a "classical" monocyte | 9 Nov 2026: typo, fix it ("classical" to "non-classical"). Missing references for this term and its siblings come later. Filed by Alex as [CL#3861](https://github.com/obophenotype/cell-ontology/issues/3861); bot PR [#3864](https://github.com/obophenotype/cell-ontology/pull/3864) merged 12 Nov 2026 |
+| I2 | `CL:0000818 transitional stage B cell` defined as an immature B cell | 9 Nov 2026: remove "immature" ("A B cell of an intermediate stage..."); hierarchy unchanged. Fixed in the same PR #3864 |
+| I3 (`CL:0002507`) | `CL:0002507 langerin-positive lymph node dendritic cell` defined as a dermal dendritic cell | 9 Nov 2026: the hierarchy is right (the cells left the dermis, so they can't be under dermal dendritic cell); reword to "A dendritic cell originating in the dermis and isolated from skin draining lymph nodes that is langerin-positive...". Fixed in the same PR #3864. Write-ups archived in [archive/2026-11_immune_cell_error_check_fixed/](../archive/2026-11_immune_cell_error_check_fixed/README.md) |
 | R2 | How to explain species-agnostic vs species-specific terms to single-cell users (request D8) | 2 Nov 2026: call them **species-agnostic terms**, not "generic terms" ("they're generic, but I think it's better to say species agnostic, because that's really what's going on"). Species-agnostic terms can still carry markers that are fundamental to the cell type across species, for example CD4-positive, alpha-beta T cell; where a marker's status outside mammals is unknown (CD19 on B cells), the marker goes on a qualified term such as "mature B cell, CD19-positive". Recorded in [curation_principles.md](curation_principles.md). Follow-ups on hold (section 1) |
 | R3 | How small CL fixes get made | 2 Nov 2026: one batch issue (CL's "Typos/Bugs/Errors" template) linking our write-up, which he files after rechecking the papers; Dr. Osumi-Sutherland asks CL's bot (`@ai4c-agent please fix`) to open the pull request, and Dr. Diehl reviews and merges it. About six fixes per issue is a good size. For new error checks, focus on the immune cell hierarchy terms for now |
 | R4 | How the error-check files are kept | 6 Nov 2026: each run of the error check writes its own new files (`docs/cl_error_check_<YYYY-MM-DD>.md`, `docs/immune_cell_error_check_<YYYY-MM-DD>.md`). A file is never edited once written; status goes only in this doc. Once all its errors are fixed (items he drops count as done), the whole file moves unchanged to `archive/`. Recorded in the [cl-error-check skill](../.claude/skills/cl-error-check/SKILL.md) |
