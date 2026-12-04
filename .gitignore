@@ -12,6 +12,8 @@ data/
 # Citation-traversal snippet caches + generated reports (regenerable; see the
 # `citation-traversal` skill).
 reports/citation_traversal/
+# Dated .tar.gz packs of that cache for a GitHub release (soulcap-archive-snippets).
+reports/citation_traversal_archives/
 
 # Byte-compiled / optimized / DLL files
 __pycache__/

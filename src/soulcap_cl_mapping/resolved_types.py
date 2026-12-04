@@ -1,8 +1,10 @@
-"""List SOULCAP cell types whose markers all resolve to a single PRO term.
+"""List SOULCAP cell types whose markers all resolve to a single PRO or GO term.
 
 A marker token is *resolved* when the explicit policy in
 ``marker_mappings/marker_resolution.tsv`` classifies it as ``single_protein``
-with ``allow`` and the token is not an ambiguous alias. Two rules:
+with ``allow`` and the token is not an ambiguous alias, or when it is a
+withheld complex token (TCRab, TCRgd, the Ig classes) with an approved GO
+complex in ``marker_mappings/marker_go_complexes.tsv``. Two rules:
 
 - ``strict``: every token in all four marker columns resolves.
 - ``lenient``: every token in the two *Required* columns resolves; the
@@ -23,7 +25,13 @@ import sys
 from collections import Counter
 from pathlib import Path
 
-from soulcap_cl_mapping import cl_match, mapping_evidence, marker_resolution, registry
+from soulcap_cl_mapping import (
+    cl_go,
+    cl_match,
+    mapping_evidence,
+    marker_resolution,
+    registry,
+)
 from soulcap_cl_mapping.marker_syntax import (
     MARKER_COLUMNS,
     extract_markers,
@@ -68,11 +76,15 @@ TERM_FIELDS = [
 ]
 
 
-def resolve_token(token: str, resolver: dict) -> tuple[str, str]:
-    """Return (pro_id, "") if resolved, else ("", reason)."""
+def resolve_token(
+    token: str, resolver: dict, go_tokens: dict[str, str] | None = None
+) -> tuple[str, str]:
+    """Return (pro_id or GO ID, "") if resolved, else ("", reason)."""
     name = token.strip().upper()
     if name in resolver["conflicts"]:
         return "", "ambiguous_alias"
+    if go_tokens and name in go_tokens:
+        return go_tokens[name], ""
     owners = resolver["owners"].get(name)
     if not owners:
         return "", "not_in_registry"
@@ -88,7 +100,9 @@ def resolve_token(token: str, resolver: dict) -> tuple[str, str]:
     return pro_ids.pop(), ""
 
 
-def assess_profile(profile: dict, resolver: dict) -> dict:
+def assess_profile(
+    profile: dict, resolver: dict, go_tokens: dict[str, str] | None = None
+) -> dict:
     """Resolve every token per column; report which rules the profile meets."""
     columns: dict[str, dict] = {}
     for column in MARKER_COLUMNS:
@@ -96,7 +110,7 @@ def assess_profile(profile: dict, resolver: dict) -> dict:
         error = validate_expression(expr) if expr else None
         tokens = {}
         for token in sorted(extract_markers(expr)):
-            tokens[token] = resolve_token(token, resolver)
+            tokens[token] = resolve_token(token, resolver, go_tokens)
         columns[column] = {"error": error, "tokens": tokens}
     rules = {}
     blockers: dict[str, set[str]] = {}
@@ -129,8 +143,10 @@ def build(
     mappings: list[dict],
     axiom_rows: list[dict],
     resolver: dict,
+    go: tuple[list[dict], dict[str, set[str]]] | None = None,
 ) -> dict:
     by_subject = {m["subject_id"]: m for m in mappings}
+    go_tokens = {t: g for g, ts in (go[1] if go else {}).items() for t in ts}
     axioms = axiom_counts(axiom_rows)
     types: list[dict] = []
     blockers: Counter[str] = Counter()
@@ -141,7 +157,7 @@ def build(
         profile = profiles.get(sid)
         if profile is None:
             continue
-        result = assess_profile(profile, resolver)
+        result = assess_profile(profile, resolver, go_tokens)
         if result["vacuous"]:
             vacuous += 1
             continue
@@ -171,7 +187,7 @@ def build(
         }
         if mapping:
             evidence = mapping_evidence.assess(
-                mapping, profile, axiom_rows, resolver=resolver
+                mapping, profile, axiom_rows, resolver=resolver, go=go
             )
             cl_id = mapping["cl_id"]
             row.update(
@@ -264,7 +280,9 @@ def render_summary(data: dict, n_profiles: int) -> str:
         "",
         "A cell type is **fully resolved** when every marker token in scope maps to",
         "exactly one PRO term under an explicit `single_protein` / `allow` policy in",
-        "`marker_mappings/marker_resolution.tsv`. **Strict** covers all four marker",
+        "`marker_mappings/marker_resolution.tsv`, or is a TCR or immunoglobulin",
+        "token with an approved GO complex in `marker_mappings/marker_go_complexes.tsv`.",
+        "**Strict** covers all four marker",
         "columns; **lenient** covers only the two *Required* columns. The `live/`",
         "gate is never counted. Marker evidence is computed with the same policies",
         "(`--marker-map` mode). All proposals are `needs_review`; nothing here is a",
@@ -343,6 +361,7 @@ def main(argv: list[str] | None = None) -> int:
             registry.load_mappings(args.mappings),
             registry.read_table(args.tsv),
             resolver,
+            go=cl_go.load_inputs(),
         )
     except Exception as exc:
         print(f"error: {exc}", file=sys.stderr)

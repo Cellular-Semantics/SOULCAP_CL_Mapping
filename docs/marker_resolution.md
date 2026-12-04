@@ -233,6 +233,12 @@ intraepithelial branch.
 
 ### Hypothetical: accepting GO complex terms
 
+**Adopted 4 Dec 2026, differently from the plan below.** The tokens stay
+`withhold`; CL's GO axioms come from a separate table
+(`soulcap-cl-go`, `reports/cl_go_relationships.tsv`) and the token → GO map
+is `marker_mappings/marker_go_complexes.tsv`, with verified literature for
+each row. See the [trial write-up](../archive/2026-12_go_complex_trial/README.md).
+
 Computed 2026-09-28 on scratch copies only; no policy or code was changed.
 Starting from CD3 → CD3ε and CD8 → CD8α (both allowed), TCRαβ/TCRγδ were
 mapped to GO:0042105 / GO:0042106 and the Ig classes to the GO immunoglobulin

@@ -229,7 +229,8 @@ profiles to map marker strings from experiments and papers onto CL.
 
 1. **Profile list.** Every cell type that is fully resolved, with a confident
    CL match ([fully_resolved_summary.md](reports/fully_resolved_summary.md)).
-   Currently 0, waiting on the CD3 / CD8 / GO complex decisions in
+   Currently 0, waiting on the CD3 / CD8 decisions (GO complexes were adopted
+   on 4 Dec 2026; CD3 is now the only blocker for 35 cell types) in
    [docs/marker_resolution.md](docs/marker_resolution.md#decisions-for-david).
 2. **JSON design** ⬜ on hold until step 1 has entries. To settle: fields,
    validation (a JSON Schema checked in tests), versioning and provenance

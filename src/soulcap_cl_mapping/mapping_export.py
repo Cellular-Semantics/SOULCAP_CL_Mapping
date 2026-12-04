@@ -9,7 +9,6 @@ from __future__ import annotations
 
 import argparse
 import csv
-import hashlib
 import json
 import sys
 from pathlib import Path
@@ -19,7 +18,15 @@ from curies import Converter
 from sssom.util import MappingSetDataFrame
 from sssom.writers import write_table
 
-from soulcap_cl_mapping import cl_match, mapping_evidence, marker_resolution, registry
+from soulcap_cl_mapping import (
+    cl_go,
+    cl_match,
+    cl_pro,
+    mapping_evidence,
+    marker_resolution,
+    registry,
+    repro,
+)
 
 REPO_ROOT = Path(__file__).resolve().parents[2]
 DEFAULT_TSV = REPO_ROOT / "reports" / "cl_pro_relationships.tsv"
@@ -40,6 +47,23 @@ _PREDICATE_BY_MATCH_TYPE = {
     "Narrow": "skos:narrowMatch",
     "Related": "skos:relatedMatch",
 }
+
+
+def ontology_versions(reports_dir: Path) -> dict[str, str]:
+    """CL and PRO versions behind the marker table, from its provenance sidecar.
+
+    ``"unrecorded"`` when the sidecar (``cl_pro_relationships.provenance.json``,
+    written by ``soulcap-cl-pro``) is absent or has no version.
+    """
+    try:
+        sidecar = cl_pro.load_provenance(reports_dir) or {}
+    except (OSError, ValueError):
+        sidecar = {}
+    out = {}
+    for key in ("cl", "pro"):
+        entry = sidecar.get(f"{key}_version") or {}
+        out[key] = entry.get("version_iri") or cl_pro.UNRECORDED
+    return out
 
 
 def load_assertion_status(tsv_path: Path = DEFAULT_TSV) -> dict[str, bool]:
@@ -68,6 +92,7 @@ def build_mapping_rows(
     profiles: dict[str, dict] | None = None,
     axiom_rows: list[dict] | None = None,
     resolver: dict | None = None,
+    go: tuple[list[dict], dict[str, set[str]]] | None = None,
 ) -> list[dict]:
     """Build proposed mappings. A term-wide assertion flag cannot confer support."""
     objects: dict[str, set[str]] = {}
@@ -80,7 +105,11 @@ def build_mapping_rows(
     for entry in curated:
         sid = entry["subject_id"]
         evidence = mapping_evidence.assess(
-            entry, (profiles or {}).get(sid), axiom_rows or [], resolver=resolver
+            entry,
+            (profiles or {}).get(sid),
+            axiom_rows or [],
+            resolver=resolver,
+            go=go,
         )
         comment = json.dumps(
             {
@@ -100,19 +129,31 @@ def build_mapping_rows(
             + ":"
             + ("n" if len(subjects[sid]) > 1 else "1")
         )
-        rows.append(
-            {
-                "subject_id": sid,
-                "subject_label": entry["subject_label"],
-                "predicate_id": _PREDICATE_BY_MATCH_TYPE[entry["match_type"]],
-                "object_id": entry["cl_id"],
-                "object_label": entry["cl_label"],
-                "mapping_justification": "semapv:ManualMappingCuration",
-                "mapping_cardinality": cardinality,
-                "comment": comment,
-                "mapping_tool": "soulcap-sssom",
-            }
-        )
+        row = {
+            "subject_id": sid,
+            "subject_label": entry["subject_label"],
+            "predicate_id": _PREDICATE_BY_MATCH_TYPE[entry["match_type"]],
+            "object_id": entry["cl_id"],
+            "object_label": entry["cl_label"],
+            "mapping_justification": "semapv:ManualMappingCuration",
+            "mapping_cardinality": cardinality,
+            "comment": comment,
+        }
+        # SSSOM provenance slots, only when recorded (blank = not recorded).
+        for slot in (
+            "mapping_date",
+            "author_id",
+            "reviewer_id",
+            "mapping_tool",
+            "mapping_tool_version",
+        ):
+            if (entry.get(slot) or "").strip():
+                row[slot] = entry[slot].strip()
+        # SSSOM has no AI-model slot; ``other`` takes pipe-separated key=value
+        # pairs for properties outside the spec.
+        if (entry.get("ai_model") or "").strip():
+            row["other"] = "ai_model=" + entry["ai_model"].strip()
+        rows.append(row)
     return rows
 
 
@@ -247,28 +288,30 @@ def main(argv: list[str] | None = None) -> int:
         curated = registry.load_mappings(args.mappings)
         with args.source.open(encoding="utf-8-sig", newline="") as fh:
             profiles = mapping_evidence.profile_index(list(csv.DictReader(fh)))
+        go = cl_go.load_inputs()
         rows = build_mapping_rows(
             curated,
             profiles=profiles,
             axiom_rows=registry.read_table(args.tsv),
             resolver=resolver,
+            go=go,
         )
         write_sssom(args.out, rows)
         review = args.review_out or args.out.with_suffix(".md")
         if args.out == DEFAULT_OUT and args.review_out is None:
             review = REPO_ROOT / "reports" / "candidate_cl_mappings.md"
         write_review(review, rows)
-        manifest = {
-            str(
-                p.relative_to(REPO_ROOT) if p.is_relative_to(REPO_ROOT) else p
-            ): hashlib.sha256(p.read_bytes()).hexdigest()
+        manifest: dict = {
+            repro.posix_rel(p, REPO_ROOT): repro.sha256_file(p)
             for p in [args.source, args.tsv, args.mappings, registry.DEFAULT_IDENTITIES]
             + (
                 [args.marker_map, marker_resolution.policy_path(args.marker_map)]
                 if args.marker_map
                 else []
             )
+            + ([cl_go.DEFAULT_GO_TSV, cl_go.DEFAULT_GO_MAP] if go is not None else [])
         }
+        manifest["ontology_versions"] = ontology_versions(args.tsv.parent)
         args.out.with_suffix(".provenance.json").write_text(
             json.dumps(manifest, indent=2, sort_keys=True) + "\n", encoding="utf-8"
         )

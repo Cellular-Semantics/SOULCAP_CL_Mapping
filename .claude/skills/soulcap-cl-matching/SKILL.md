@@ -144,6 +144,19 @@ for the column rules.
   `verified = yes`); leave it blank rather than invent a citation.
 - `evidence_source`: where the evidence lives (file path or URL).
 - Leave `evidence_override` blank; it is historical provenance only.
+- Provenance columns (exported as SSSOM slots by `soulcap-sssom`; see
+  [mappings/README.md](../../../mappings/README.md)): fill these on every new
+  or changed row.
+  - `mapping_date`: today's date, `YYYY-MM-DD`.
+  - `mapping_tool`: `soulcap-cl-matching` (this skill's name).
+  - `mapping_tool_version`: the repo commit the work was done on
+    (`git rev-parse --short HEAD`; add `-dirty` if there are uncommitted
+    changes to `src/`).
+  - `ai_model`: the model ID that proposed the row (the ID shown in the session
+    header). Leave it blank for a row a person proposed without an AI agent.
+  - `author_id`, `reviewer_id`: ORCIDs (or other identifying URIs), `|`-separated.
+    Leave blank unless the person gave theirs; never invent one. Only a
+    human reviewer fills `reviewer_id`, when they sign the row off.
 
 Marker evidence (matches, contradictions, unknowns) is computed by
 `soulcap-sssom` from the source profile — don't write it by hand.

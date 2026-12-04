@@ -13,7 +13,14 @@ from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import quote, urlsplit
 
-from soulcap_cl_mapping import mapping_evidence, marker_resolution, phenotype, registry
+from soulcap_cl_mapping import (
+    cl_go,
+    mapping_evidence,
+    marker_resolution,
+    phenotype,
+    registry,
+    repro,
+)
 from soulcap_cl_mapping import pro_species_support as species
 from soulcap_cl_mapping.marker_syntax import (
     MARKER_COLUMNS,
@@ -34,6 +41,8 @@ INPUTS = {
     "agreement": "reports/candidate_cl_mappings_agreement.tsv",
     "ontology_report": "reports/cl_pro_relationships.md",
     "narrative": "reports/candidate_cl_mappings_narrative.md",
+    "go_axioms": "reports/cl_go_relationships.tsv",
+    "go_map": "marker_mappings/marker_go_complexes.tsv",
 }
 REQUIRED = {"source", "entities", "mappings", "axioms", "markers"}
 SCHEMAS = {
@@ -113,6 +122,7 @@ def build_audit(
     now = now or datetime.now(timezone.utc)
     root = root.resolve()
     resolver = marker_resolution.load(marker_map) if marker_map else None
+    go = cl_go.load_inputs(root)
     findings: list[dict] = []
 
     def issue(severity: str, code: str, subject: str, message: str) -> None:
@@ -137,10 +147,12 @@ def build_audit(
             meta.update(
                 status="available",
                 sha256=hashlib.sha256(raw).hexdigest(),
-                modified_utc=datetime.fromtimestamp(
-                    path.stat().st_mtime, timezone.utc
-                ).isoformat(),
             )
+            if not repro.is_deterministic():
+                # File mtimes differ on every checkout; a deterministic rebuild omits them.
+                meta["modified_utc"] = datetime.fromtimestamp(
+                    path.stat().st_mtime, timezone.utc
+                ).isoformat()
             if name in SCHEMAS:
                 lines = texts[name].splitlines(keepends=True)
                 if name == "export":
@@ -317,7 +329,7 @@ def build_audit(
         rows = source_ids.get(sid, [])
         profile = rows[0]["profile"] if len(rows) == 1 else None
         evidence = mapping_evidence.assess(
-            entry, profile, tables.get("axioms", []), resolver=resolver
+            entry, profile, tables.get("axioms", []), resolver=resolver, go=go
         )
         if "axioms" not in tables and profile is not None:
             evidence["status"] = "unavailable_axioms"
@@ -509,7 +521,11 @@ def build_audit(
             expected_paths = {
                 INPUTS[k] for k in ("source", "entities", "mappings", "axioms")
             }
-            normalized = {k.replace("\\", "/"): v for k, v in manifest.items()}
+            normalized = {
+                k.replace("\\", "/"): v
+                for k, v in manifest.items()
+                if isinstance(v, str)  # skip metadata blocks such as ontology_versions
+            }
             for recorded_path in sorted(expected_paths | normalized.keys()):
                 if (
                     recorded_path not in actual
@@ -623,7 +639,9 @@ def build_audit(
             day = datetime.strptime(match[1], "%Y-%m-%d").date()
             provenance.update(
                 ontology_snapshot_date=day.isoformat(),
-                ontology_age_days=(now.date() - day).days,
+                ontology_age_days=None
+                if repro.is_deterministic()
+                else (now.date() - day).days,
             )
         except ValueError:
             issue(
@@ -686,12 +704,12 @@ def build_audit(
         schema_version=1,
         resolution_mode="explicit_marker_policy" if resolver is not None else "legacy",
         resolution_inputs={
-            str(p): hashlib.sha256(p.read_bytes()).hexdigest()
+            repro.posix_rel(p, root): hashlib.sha256(p.read_bytes()).hexdigest()
             for p in [marker_map, marker_resolution.policy_path(marker_map)]
         }
         if marker_map
         else {},
-        generated_utc=now.isoformat(),
+        generated_utc=repro.generated_utc(now),
         summary=summary,
         sources=sources,
         mappings=mappings,

@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import csv
 import hashlib
+import re
 from pathlib import Path
 
 from soulcap_cl_mapping.marker_syntax import MARKER_COLUMNS
@@ -19,6 +20,19 @@ if not REGISTRY_DIR.exists():
 DEFAULT_IDENTITIES = REGISTRY_DIR / "soulcap_entities.tsv"
 DEFAULT_MAPPINGS = REGISTRY_DIR / "curated_mappings.tsv"
 IDENTITY_COLUMNS = ("Abbreviation", "Parent", "WB or PBMC")
+# SSSOM provenance columns of curated_mappings.tsv. All optional; blank means
+# "not recorded", never "none". ``author_id`` / ``reviewer_id`` hold ORCIDs or
+# other identifying URIs/CURIEs, ``|``-separated; ``ai_model`` is the model ID
+# when an AI agent proposed the row.
+PROVENANCE_COLUMNS = (
+    "mapping_date",
+    "author_id",
+    "reviewer_id",
+    "mapping_tool",
+    "mapping_tool_version",
+    "ai_model",
+)
+_ISO_DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 
 
 def read_table(path: Path) -> list[dict]:
@@ -73,6 +87,12 @@ def load_mappings(path: Path = DEFAULT_MAPPINGS) -> list[dict]:
             raise ValueError(f"Duplicate mapping or unknown subject: {pair}")
         if row["match_type"] not in ("Exact", "Broad", "Narrow", "Related"):
             raise ValueError(f"Unknown match type: {row['match_type']}")
+        for column in PROVENANCE_COLUMNS:
+            row[column] = (row.get(column) or "").strip()
+        if row["mapping_date"] and not _ISO_DATE.match(row["mapping_date"]):
+            raise ValueError(
+                f"mapping_date must be YYYY-MM-DD for {pair}: {row['mapping_date']}"
+            )
         row["uncertain"] = row.get("uncertain", "").lower() == "true"
         seen.add(pair)
     return rows

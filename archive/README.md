@@ -11,6 +11,7 @@ here is a current output, and no command regenerates it. Current results live in
 | [2026-09_literature_narratives/](2026-09_literature_narratives/README.md) | The seven Milestone 2 narrative literature reports, superseded by `literature/evidence.tsv` (all quotes migrated) |
 | [2026-10_asta_cd27_cd11b_quote_check/](2026-10_asta_cd27_cd11b_quote_check/README.md) | Check of the 58 quotes in the Asta report on mouse CD27/CD11b NK subsets that Dr. Diehl shared on 26 Oct 2026: sources real, but no quote is verbatim as given (Oct 26, 2026) |
 | [cl_errors_fixed.md](cl_errors_fixed.md) | CL errors from `docs/cl_errors_simple.md` and `docs/cl_errors_for_decision.md` that CL has fixed or Dr. Diehl dropped, in two sections (simple fixes, decisions). Holds E1 to E4 (PR #3836, 2 Nov 2026) and I1, I2 and the `CL:0002507` half of I3 (PR #3864, 12 Nov 2026), which were in two `2026-11_*error_check_fixed/` folders until 4 Dec 2026 |
+| [2026-12_go_complex_trial/](2026-12_go_complex_trial/README.md) | Trial of matching TCRab, TCRgd and the Ig tokens to the GO complexes CL uses, with verified literature support: top-5 agreement 16 → 20 of 80, MRR 0.108 → 0.156. Approved by Alex the same day (F9) and switched on by default (Dec 4, 2026) |
 
 ## Archiving something
 

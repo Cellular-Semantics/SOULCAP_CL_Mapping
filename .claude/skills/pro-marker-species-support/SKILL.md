@@ -75,6 +75,9 @@ refreshing rather than re-running everything.
 
 For each pair (or each CL cell type's group of pairs, sharing a seed set):
 
+> If you add a quote to `literature/evidence.tsv`, fill `extracted_by` with the
+> model ID you are running as (or `not_recorded` only if you truly cannot tell).
+
 1. **Search `literature/evidence.tsv`** (`marker_token`, `cell_type_label`)
    for the marker's CD synonym or PR label. If a `verified = yes` row covers
    it, reuse that quote and citation directly —

@@ -270,3 +270,19 @@ Do not edit by hand.
 > "CD3+/CD8+/CD4−/CCR7+/CD45RA+"
 
 — Finak G et al. 2016 (PMID:26861911; DOI:10.1038/srep20686; PMCID:PMC4748244) · `EV00207` · verified: yes
+
+## TCRab
+
+**Candidate SOULCAP cell types (unreviewed):** SOULCAP:SC000049 (CD56+ alpha/beta T cell), SOULCAP:SC000050 (CD56+ CD4+ alpha/beta T cell), SOULCAP:SC000051 (CD56+ CD8+ alpha/beta T cell), SOULCAP:SC000052 (CD56+ CD4+/CD8+ alpha/beta T cell), SOULCAP:SC000053 (CD56+ CD4-/CD8- alpha/beta T cell), SOULCAP:SC000054 (CD56+ gamma/delta T cell), SOULCAP:SC000055 (CD56+ CD4+ gamma/delta T cell), SOULCAP:SC000056 (CD56+ CD8+ gamma/delta T cell), SOULCAP:SC000057 (CD56+ CD4+/CD8+ gamma/delta T cell), SOULCAP:SC000058 (CD56+ CD8-/CD8- gamma/delta T cell), SOULCAP:SC000059 (Invariant Natural Killer T cell), SOULCAP:SC000060 (alpha/beta T cell), SOULCAP:SC000061 (gamma/delta T cell), SOULCAP:SC000066 (CD4+ alpha/beta T cell), SOULCAP:SC000067 (CD8+ alpha/beta T cell), SOULCAP:SC000068 (CD4+ and CD8+ alpha/beta T cell), SOULCAP:SC000069 (CD4- and CD8- alpha/beta T cell), SOULCAP:SC000070 (CD4+ gamma/delta T cell), SOULCAP:SC000071 (CD8+ gamma/delta T cell), SOULCAP:SC000072 (CD4+/CD8+ gamma/delta T cell), SOULCAP:SC000073 (CD4-/CD8- gamma/delta T cell), SOULCAP:SC000074 (Mucosal-associated Invariant T cell), SOULCAP:SC000075 (Conv TCRab), SOULCAP:SC000076 (CD4+ Conv TCRab), SOULCAP:SC000077 (CD8+ Conv TCRab), SOULCAP:SC000078 (CD4+/CD8+ Conv TCRab), SOULCAP:SC000079 (CD4-/CD8- Conv TCRab), SOULCAP:SC000107 (T helper), SOULCAP:SC000109 (ConT Treg-like), SOULCAP:SC000110 (ConT Tfh-like), SOULCAP:SC000111 (Th1-like), SOULCAP:SC000112 (Th2-like), SOULCAP:SC000113 (Th9-like), SOULCAP:SC000114 (Th17-like), SOULCAP:SC000122 (Vg9 Vd2), SOULCAP:SC000123 (Vd2), SOULCAP:SC000124 (Vd3), SOULCAP:SC000125 (Vg9 Vd1), SOULCAP:SC000126 (Vd1), SOULCAP:SC000127 (Vg9 )
+
+> "we generated a newly humanized variant (binding-optimized variant termed BMhanced) of the BMA031 antibody" … "binding to an epitope formed by the constant regions of αβ TCRs and the CD3 chains."
+
+— Hofmann et al. 2026 (PMID:42680712; DOI:10.1080/19420862.2026.2722707; PMCID:PMC13540217) · `EV00292` · verified: yes
+
+> "the TCR complex surface expression in the transduced ZKO cell lines was also measured with IP26 and VB8 monoclonal antibodies, which recognize the alpha–beta chains or the β-chain variable region (Vβ8) of the TCR, respectively."
+
+— Briones et al. 2025 (PMID:40711587; DOI:10.1007/s10875-025-01908-9; PMCID:PMC12296992) · `EV00293` · verified: yes
+
+> "the conserved nature of these intra-membrane and membrane-proximal interactions facilitates assembly of Igα/Igβ with five different classes of mIg molecules (IgD, IgM, IgG, IgA and IgE) as well as assembly of the three conserved CD3 dimers with TCRαβ or TCRγδ."
+
+— Xie et al. 2023 (PMID:36109597; DOI:10.1038/s41422-022-00724-9; PMCID:PMC9476432) · `EV00296` · verified: yes

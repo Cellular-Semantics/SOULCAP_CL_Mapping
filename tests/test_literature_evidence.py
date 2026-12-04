@@ -236,6 +236,8 @@ def test_views_and_cli(tmp_path, narrative, monkeypatch, capsys):
     empty.mkdir()
     assert le.main(["views", "--literature", str(empty)]) == 1
     assert le.slug("TCR Vδ2") == "tcr-v-2"
+    migrated = le.read_tsv(lit / "evidence.tsv")
+    assert migrated and {r["extracted_by"] for r in migrated} == {le.NOT_RECORDED}
 
 
 def test_committed_evidence_quotes_are_copied_exactly_from_their_source():

@@ -201,3 +201,64 @@ def test_main_respects_top_flag(capsys):
     assert "CL:1" in out
     assert "CL:2" not in out
     assert "CL:3" not in out
+
+
+# --------------------------------------------------------------------------- #
+# cl_version
+# --------------------------------------------------------------------------- #
+def _sqlite_adapter(rows):
+    from types import SimpleNamespace
+
+    from sqlalchemy import create_engine, text
+
+    engine = create_engine("sqlite://")
+    with engine.begin() as conn:
+        conn.execute(
+            text(
+                "CREATE TABLE statements (subject TEXT, predicate TEXT, "
+                "object TEXT, value TEXT)"
+            )
+        )
+        for row in rows:
+            conn.execute(
+                text("INSERT INTO statements VALUES (:s, :p, :o, :v)"),
+                dict(s=row[0], p=row[1], o=row[2], v=row[3]),
+            )
+    return SimpleNamespace(engine=engine)
+
+
+def test_cl_version_reads_ontology_header():
+    adapter = _sqlite_adapter(
+        [
+            ("obo:cl.owl", "owl:versionIRI", "obo:cl/releases/2026-03-26/cl.owl", None),
+            ("obo:cl.owl", "owl:versionInfo", None, "2026-03-26"),
+        ]
+    )
+    assert om.cl_version(adapter) == {
+        "version_iri": "obo:cl/releases/2026-03-26/cl.owl",
+        "version_info": "2026-03-26",
+    }
+
+
+def test_cl_version_unrecorded_without_engine_or_header():
+    unrecorded = {"version_iri": "unrecorded", "version_info": "unrecorded"}
+    assert om.cl_version(object()) == unrecorded
+    assert om.cl_version(_sqlite_adapter([])) == unrecorded
+
+
+def test_cl_version_unrecorded_when_query_fails():
+    from types import SimpleNamespace
+
+    from sqlalchemy import create_engine
+
+    bad = SimpleNamespace(engine=create_engine("sqlite://"))  # no statements table
+    assert om.cl_version(bad)["version_iri"] == "unrecorded"
+
+
+def test_main_prints_cl_version(capsys):
+    adapter = _make_adapter(
+        exact_hits=["CL:0000623"], labels={"CL:0000623": "natural killer cell"}
+    )
+    with patch.object(om, "get_cl_adapter", return_value=adapter):
+        om.main(["natural killer cell"])
+    assert "CL version in the local OAK database" in capsys.readouterr().out

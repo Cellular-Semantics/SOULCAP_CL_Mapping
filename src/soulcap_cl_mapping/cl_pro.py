@@ -15,6 +15,9 @@ This module queries Ubergraph and writes two regenerable artifacts under
   annotated with CD synonyms and UniProt IDs, marking inferred-only edges.
 * ``cl_pro_relationships.tsv`` — one row per (cell, relation, PR) for diffing
   across CL / PRO releases.
+* ``cl_pro_relationships.provenance.json`` — sidecar recording the endpoint, the
+  query date, the CL and PRO versions Ubergraph had loaded, the SHA-256 of
+  every query text and of the TSV.
 
 Network access is isolated in :func:`run_sparql`; every other function is pure
 and takes an injectable ``query_fn`` so tests never touch the endpoint.
@@ -28,16 +31,18 @@ Usage::
 from __future__ import annotations
 
 import argparse
+import json
 import os
 import re
 import sys
 from collections import defaultdict
-from datetime import date
 from pathlib import Path
 from typing import Any, Callable
 
 import certifi
 from SPARQLWrapper import JSON, SPARQLWrapper
+
+from soulcap_cl_mapping import repro
 
 ENDPOINT = "https://ubergraph.apps.renci.org/sparql"
 
@@ -124,6 +129,7 @@ _CURIE_PREFIXES = {
     f"{OBO}NCBITaxon_": "NCBITaxon:",
     f"{OBO}RO_": "RO:",
     f"{OBO}BFO_": "BFO:",
+    f"{OBO}GO_": "GO:",
 }
 
 
@@ -232,6 +238,30 @@ SELECT DISTINCT ?sub ?super WHERE {{
   FILTER ( ?sub != ?super )
 }}
 """
+)
+
+# Versions of the CL and PRO files Ubergraph has loaded. Ubergraph exposes
+# ``owl:versionIRI`` (and, for CL, ``owl:versionInfo``) on the ontology header
+# of each loaded file, in the file's own named graph. The ontology IRIs below
+# are the headers Ubergraph holds for the import-free CL release and for PRO's
+# asserted file. This query is separate from the marker queries above and does
+# not change them.
+VERSION_ONTOLOGIES = {
+    "cl": "http://purl.obolibrary.org/obo/cl/cl-base.owl",
+    "pro": "http://purl.obolibrary.org/obo/pr/pr-asserted.owl",
+}
+UNRECORDED = "unrecorded"
+
+VERSION_QUERY = (
+    "PREFIX owl: <http://www.w3.org/2002/07/owl#>\n"
+    "SELECT DISTINCT ?o ?v ?i WHERE {\n"
+    "  VALUES ?o { "
+    + " ".join(f"<{iri}>" for iri in VERSION_ONTOLOGIES.values())
+    + " }\n"
+    "  GRAPH ?g { ?o a owl:Ontology .\n"
+    "    OPTIONAL { ?o owl:versionIRI ?v }\n"
+    "    OPTIONAL { ?o owl:versionInfo ?i } }\n"
+    "}\n"
 )
 
 # Per-PR metadata: label, taxon (mouse/human only), all synonym scopes, dbxrefs.
@@ -378,6 +408,38 @@ def fetch_relation_ancestors(query_fn: QueryFn = run_sparql) -> dict[str, set[st
     return ancestors
 
 
+def fetch_versions(query_fn: QueryFn = run_sparql) -> dict[str, dict[str, str]]:
+    """Return the CL and PRO versions Ubergraph reports, keyed ``cl`` / ``pro``.
+
+    Each value is ``{"ontology_iri", "version_iri", "version_info"}``; a field
+    Ubergraph does not expose is ``"unrecorded"``. A failing query is not
+    fatal: the versions are provenance, not data, so both come back unrecorded.
+    """
+    out = {
+        key: {
+            "ontology_iri": iri,
+            "version_iri": UNRECORDED,
+            "version_info": UNRECORDED,
+        }
+        for key, iri in VERSION_ONTOLOGIES.items()
+    }
+    try:
+        rows = query_fn(VERSION_QUERY)
+    except Exception as exc:  # noqa: BLE001 - provenance must not block the data
+        print(f"warning: could not read ontology versions: {exc}", file=sys.stderr)
+        return out
+    by_iri = {iri: key for key, iri in VERSION_ONTOLOGIES.items()}
+    for row in sorted(rows, key=lambda r: (r.get("o", ""), r.get("v", ""))):
+        key = by_iri.get(row.get("o", ""))
+        if key is None:
+            continue
+        if row.get("v"):
+            out[key]["version_iri"] = row["v"]
+        if row.get("i"):
+            out[key]["version_info"] = row["i"]
+    return out
+
+
 def _split(value: str) -> list[str]:
     """Split a ``|``-joined GROUP_CONCAT value into a clean list."""
     return [part for part in (value or "").split("|") if part]
@@ -460,7 +522,20 @@ def _marker_line(rel: dict, meta: dict, uniprot: dict) -> str:
     return "- " + " — ".join(parts)
 
 
-def render_markdown(rels: list[dict], meta: dict, uniprot: dict) -> str:
+def version_summary(versions: dict[str, dict[str, str]] | None, key: str) -> str:
+    """One-line version string for headers (``unrecorded`` when unknown)."""
+    entry = (versions or {}).get(key, {})
+    return entry.get("version_iri") or UNRECORDED
+
+
+def render_markdown(
+    rels: list[dict],
+    meta: dict,
+    uniprot: dict,
+    versions: dict[str, dict[str, str]] | None = None,
+    query_date: str | None = None,
+    endpoint: str = ENDPOINT,
+) -> str:
     """Render the CL-centric markdown report."""
     cells = sorted(
         {(r["cell"], r["cell_label"]) for r in rels},
@@ -471,7 +546,10 @@ def render_markdown(rels: list[dict], meta: dict, uniprot: dict) -> str:
     lines = [
         "# CL → PR (Cell Ontology → PRO) marker relationships",
         "",
-        f"_Generated {date.today().isoformat()} from {ENDPOINT}._",
+        f"_Generated {query_date or repro.generated_date()} from {endpoint}._",
+        "",
+        f"- CL version (Ubergraph): `{version_summary(versions, 'cl')}`",
+        f"- PRO version (Ubergraph): `{version_summary(versions, 'pro')}`",
         "",
         "Auto-generated by `soulcap-cl-pro` — **do not hand-edit**; "
         "regenerate with `uv run soulcap-cl-pro`.",
@@ -557,11 +635,96 @@ def _clean_tsv(value: str) -> str:
 # --------------------------------------------------------------------------- #
 # Orchestration + CLI
 # --------------------------------------------------------------------------- #
+QUERIES = {
+    "relationships": RELATIONSHIPS_QUERY,
+    "asserted": ASSERTED_QUERY,
+    "subproperty": SUBPROPERTY_QUERY,
+    "pr_metadata": PR_METADATA_QUERY,
+    "uniprot_species_neutral_mouse": uniprot_species_neutral_query(
+        "http://purl.obolibrary.org/obo/NCBITaxon_10090"
+    ),
+    "uniprot_species_neutral_human": uniprot_species_neutral_query(
+        "http://purl.obolibrary.org/obo/NCBITaxon_9606"
+    ),
+    "versions": VERSION_QUERY,
+}
+
+PROVENANCE_NAME = "cl_pro_relationships.provenance.json"
+
+
+def build_provenance(
+    tsv_path: Path,
+    versions: dict[str, dict[str, str]],
+    endpoint: str = ENDPOINT,
+    query_date: str | None = None,
+    note: str = "",
+) -> dict:
+    """Provenance record for a marker table (see :data:`PROVENANCE_NAME`)."""
+    record: dict[str, Any] = {
+        "endpoint": endpoint,
+        "query_date": query_date or repro.generated_date(),
+        "cl_version": versions["cl"],
+        "pro_version": versions["pro"],
+        "query_sha256": {
+            name: repro.sha256_text(text) for name, text in sorted(QUERIES.items())
+        },
+        "tsv": tsv_path.name,
+        "tsv_sha256": repro.sha256_file(tsv_path),
+    }
+    if note:
+        record["note"] = note
+    return record
+
+
+def write_provenance(path: Path, record: dict) -> None:
+    path.write_text(
+        json.dumps(record, indent=2, sort_keys=True) + "\n",
+        encoding="utf-8",
+        newline="\n",
+    )
+
+
+def record_versions_only(
+    reports_dir: Path = DEFAULT_REPORTS_DIR,
+    query_fn: QueryFn = run_sparql,
+    endpoint: str = ENDPOINT,
+) -> Path:
+    """Write the sidecar for an existing TSV without regenerating the table.
+
+    Used once to add provenance to a table made before sidecars existed. The
+    versions are those Ubergraph has loaded *now*, so the sidecar says so.
+    """
+    tsv_path = reports_dir / "cl_pro_relationships.tsv"
+    versions = fetch_versions(query_fn)
+    record = build_provenance(
+        tsv_path,
+        versions,
+        endpoint,
+        note=(
+            "Versions were read from Ubergraph when this sidecar was written, "
+            "not when the TSV was generated; the TSV predates the sidecar."
+        ),
+    )
+    out = reports_dir / PROVENANCE_NAME
+    write_provenance(out, record)
+    return out
+
+
+def load_provenance(reports_dir: Path = DEFAULT_REPORTS_DIR) -> dict | None:
+    """Read the sidecar if present, else ``None``."""
+    path = reports_dir / PROVENANCE_NAME
+    if not path.exists():
+        return None
+    data: dict = json.loads(path.read_text(encoding="utf-8"))
+    return data
+
+
 def generate(
     reports_dir: Path = DEFAULT_REPORTS_DIR,
     query_fn: QueryFn = run_sparql,
+    endpoint: str = ENDPOINT,
 ) -> tuple[Path, Path]:
-    """Fetch from Ubergraph and write the markdown + TSV reports."""
+    """Fetch from Ubergraph and write the markdown + TSV reports and sidecar."""
     reports_dir.mkdir(parents=True, exist_ok=True)
     print("Fetching CL → PR relationships ...")
     rels = fetch_relationships(query_fn)
@@ -569,16 +732,29 @@ def generate(
     meta = fetch_pr_metadata(query_fn)
     print("Mining species-neutral UniProt mappings ...")
     uniprot = fetch_uniprot_neutral(query_fn)
+    print("Reading CL and PRO versions ...")
+    versions = fetch_versions(query_fn)
+    query_date = repro.generated_date()
 
     md_path = reports_dir / "cl_pro_relationships.md"
     tsv_path = reports_dir / "cl_pro_relationships.tsv"
-    md_path.write_text(render_markdown(rels, meta, uniprot), encoding="utf-8")
-    tsv_path.write_text(render_tsv(rels, meta, uniprot), encoding="utf-8")
+    md_path.write_text(
+        render_markdown(rels, meta, uniprot, versions, query_date, endpoint),
+        encoding="utf-8",
+        newline="\n",
+    )
+    tsv_path.write_text(render_tsv(rels, meta, uniprot), encoding="utf-8", newline="\n")
+    write_provenance(
+        reports_dir / PROVENANCE_NAME,
+        build_provenance(tsv_path, versions, endpoint, query_date),
+    )
 
     n_cells = len({r["cell"] for r in rels})
     print(
         f"Wrote {md_path.name} and {tsv_path.name} "
-        f"({n_cells} cell types, {len(rels)} edges)."
+        f"({n_cells} cell types, {len(rels)} edges; "
+        f"CL {version_summary(versions, 'cl')}, "
+        f"PRO {version_summary(versions, 'pro')})."
     )
     return md_path, tsv_path
 
@@ -596,13 +772,23 @@ def main(argv: list[str] | None = None) -> int:
         default=DEFAULT_REPORTS_DIR,
         help="Output directory for the reports.",
     )
+    parser.add_argument(
+        "--record-versions-only",
+        action="store_true",
+        help="Do not regenerate the table: only write "
+        f"{PROVENANCE_NAME} for the existing TSV (versions as of now).",
+    )
     args = parser.parse_args(argv)
 
     def query_fn(query: str) -> list[dict[str, str]]:
         return run_sparql(query, endpoint=args.endpoint)
 
     try:
-        generate(args.reports_dir, query_fn=query_fn)
+        if args.record_versions_only:
+            out = record_versions_only(args.reports_dir, query_fn, args.endpoint)
+            print(f"Wrote {out}")
+            return 0
+        generate(args.reports_dir, query_fn=query_fn, endpoint=args.endpoint)
     except Exception as exc:  # noqa: BLE001 - surface a clean CLI error
         print(f"error: {exc}", file=sys.stderr)
         return 1

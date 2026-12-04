@@ -23,15 +23,38 @@ jobs:
           distribution: temurin
           java-version: "21"
 
-      - name: Install ROBOT
+      # ROBOT is pinned to one release tag, for the jar and for the wrapper
+      # script, so a new ROBOT release cannot change this audit's result.
+      # v1.9.11 was published 2026-10-01. To upgrade, change ROBOT_VERSION
+      # deliberately and check the release notes.
+      - name: Install ROBOT (pinned)
+        env:
+          ROBOT_VERSION: v1.9.11
         run: |
-          curl -sL -o robot.jar https://github.com/ontodev/robot/releases/latest/download/robot.jar
-          curl -sL -o robot https://raw.githubusercontent.com/ontodev/robot/master/bin/robot
+          curl -sSfL -o robot.jar "https://github.com/ontodev/robot/releases/download/${ROBOT_VERSION}/robot.jar"
+          curl -sSfL -o robot "https://raw.githubusercontent.com/ontodev/robot/${ROBOT_VERSION}/bin/robot"
           chmod +x robot
           echo "$PWD" >> "$GITHUB_PATH"
+          ./robot --version
 
+      # This job audits *current* upstream CL on purpose, so it downloads the
+      # moving cl-base.owl; the exact release it got is logged and kept.
       - name: Download CL (base, import-free release artifact)
-        run: curl -sL -o cl-base.owl http://purl.obolibrary.org/obo/cl/cl-base.owl
+        run: |
+          curl -sSfL -o cl-base.owl http://purl.obolibrary.org/obo/cl/cl-base.owl
+          version_iri=$(grep -a -m1 -o '<owl:versionIRI[^>]*>' cl-base.owl || true)
+          if [ -z "$version_iri" ]; then version_iri="owl:versionIRI not found"; fi
+          {
+            echo "cl-base.owl ${version_iri}"
+            echo "ROBOT $(./robot --version 2>&1 | tail -n1)"
+            echo "sha256 $(sha256sum cl-base.owl)"
+          } | tee cl-base-version.txt
+          {
+            echo "### Upstream CL audited"
+            echo '```'
+            cat cl-base-version.txt
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
 
       - name: ROBOT report — structural issues (duplicate axioms etc.)
         run: ./robot report --input cl-base.owl --fail-on ERROR --output cl-base-report.tsv
@@ -47,4 +70,5 @@ jobs:
           path: |
             cl-base-report.tsv
             cl-base-reasoned.owl
+            cl-base-version.txt
           if-no-files-found: ignore

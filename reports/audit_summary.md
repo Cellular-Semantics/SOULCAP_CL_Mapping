@@ -1,6 +1,6 @@
 # SOULCAP mapping audit
 
-Generated: 2026-10-06T00:30:46.365140+00:00
+Generated: not recorded (deterministic rebuild)
 Mapping evidence resolution: legacy
 
 [Open dashboard](audit_dashboard.html) · [Audit data](audit_data.json)
@@ -14,10 +14,10 @@ Mapping evidence resolution: legacy
 - uncertain proposals: 8
 - invalid marker cells: 26
 - invalid profile rows: 23
-- evidence statuses: {"partial_support": 54, "invalid_profile": 6, "no_marker_support": 20}
+- evidence statuses: {"partial_support": 61, "invalid_profile": 6, "no_marker_support": 13}
 - review statuses: {"needs_review": 80}
 - marker statuses: {"mapped": 55, "no_gene_mapping": 3, "documented_nonprotein_or_reagent": 3, "documented_complex_or_family": 10, "source_artifact_needs_review": 4}
-- gap records: 27
+- gap records: 29
 - species human statuses: {"supported": 33, "not_assessed": 70, "contradicted": 3, "no_evidence_found": 11, "not_applicable": 27}
 - species mouse statuses: {"no_evidence_found": 12, "not_assessed": 61, "not_applicable": 47, "contradicted": 3, "supported": 21}
 - finding severities: {"error": 23, "warning": 14, "info": 81}
@@ -31,7 +31,7 @@ Mapping evidence resolution: legacy
   "upstream_checked": false,
   "agreement": "historical_without_ids",
   "ontology_snapshot_date": "2026-06-29",
-  "ontology_age_days": 99,
+  "ontology_age_days": null,
   "export_decisions": "match",
   "export_evidence": "match"
 }

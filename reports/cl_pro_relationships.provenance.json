@@ -1,0 +1,26 @@
+{
+  "cl_version": {
+    "ontology_iri": "http://purl.obolibrary.org/obo/cl/cl-base.owl",
+    "version_info": "2026-06-08",
+    "version_iri": "http://purl.obolibrary.org/obo/cl/releases/2026-06-08/cl-base.owl"
+  },
+  "endpoint": "https://ubergraph.apps.renci.org/sparql",
+  "note": "Versions were read from Ubergraph when this sidecar was written, not when the TSV was generated; the TSV predates the sidecar.",
+  "pro_version": {
+    "ontology_iri": "http://purl.obolibrary.org/obo/pr/pr-asserted.owl",
+    "version_info": "unrecorded",
+    "version_iri": "http://purl.obolibrary.org/obo/pr/73.1/pr-asserted.owl"
+  },
+  "query_date": "2026-12-04",
+  "query_sha256": {
+    "asserted": "c6aa6f8f11677d9874057ed1e1016d73a881b7aa30f65f1c5ac5230852346b62",
+    "pr_metadata": "ce98f8ae33e0b281dd0c984410fe0351ed4553cfd60b945f0d2d98202cf147cf",
+    "relationships": "f0b3e9d75e1e88da52c2aef12790be695d734aa15450d1f0ebf11233eac9242c",
+    "subproperty": "f3e01bfa86085b3a4a749b59aacc8728fdfe16d32309a7286293af981764ca32",
+    "uniprot_species_neutral_human": "7595dbcb5729e0d2007331c1e5b80b2622cbdcdb0ee2834ee3d8345113b1721e",
+    "uniprot_species_neutral_mouse": "2aeb6b1e585dca5c674e3cbddee000d299589cd860531f380e093c1d75d7792d",
+    "versions": "0ea24ebbe002c3a7d37067916a5fe57e390ddb366a6d709697b90e0a17d8c302"
+  },
+  "tsv": "cl_pro_relationships.tsv",
+  "tsv_sha256": "293edb6a7dc435caf9d85a758425be9305eb4eb00c877074fdec4593ef0d1b3c"
+}

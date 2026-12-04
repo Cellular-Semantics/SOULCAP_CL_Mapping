@@ -61,6 +61,41 @@ def get_cl_adapter(selector: str = DEFAULT_SELECTOR) -> SearchAdapter:
     return get_adapter(selector)  # type: ignore[no-any-return]
 
 
+UNRECORDED = "unrecorded"
+
+_VERSION_SQL = (
+    "SELECT predicate, object, value FROM statements "
+    "WHERE predicate IN ('owl:versionIRI', 'owl:versionInfo') "
+    "ORDER BY predicate, object, value"
+)
+
+
+def cl_version(adapter: Any) -> dict[str, str]:
+    """Which CL release the (cached) OAK database holds.
+
+    Reads the ontology header's ``owl:versionIRI`` and ``owl:versionInfo`` from
+    the semantic-sql ``statements`` table behind a ``sqlite:`` adapter. Anything
+    that is not available is ``"unrecorded"``; this records, it never pins.
+    """
+    out = {"version_iri": UNRECORDED, "version_info": UNRECORDED}
+    engine = getattr(adapter, "engine", None)
+    if engine is None:
+        return out
+    try:
+        from sqlalchemy import text
+
+        with engine.connect() as conn:
+            rows = conn.execute(text(_VERSION_SQL)).fetchall()
+    except Exception:  # noqa: BLE001 - provenance only; a failure is not fatal
+        return out
+    for predicate, obj, value in rows:
+        if predicate == "owl:versionIRI" and obj:
+            out["version_iri"] = str(obj)
+        elif predicate == "owl:versionInfo" and value:
+            out["version_info"] = str(value)
+    return out
+
+
 # --------------------------------------------------------------------------- #
 # Matching
 # --------------------------------------------------------------------------- #
@@ -173,6 +208,11 @@ def main(argv: list[str] | None = None) -> int:
         print(f"No CL candidates found for {args.label!r}.", file=sys.stderr)
         return 1
 
+    version = cl_version(adapter)
+    print(
+        f"CL version in the local OAK database: {version['version_iri']} "
+        f"(versionInfo {version['version_info']})"
+    )
     print(f"Top {len(results)} CL candidate(s) for {args.label!r}:\n")
     for i, r in enumerate(results, 1):
         print(format_candidate(i, r))

@@ -155,3 +155,74 @@ equivalence/subclass axioms) worth reporting upstream. It never touches our
 own candidate mappings — those stay as SSSOM, a proposal for human review,
 not something this repo should unilaterally convert into OWL axioms and merge
 into CL as if already accepted.
+
+## Reproducibility
+
+What you need to get the same outputs again, and what you cannot.
+
+**Pinned environment.** `uv.lock` is committed. CI installs with `uv sync --frozen`
+and the ROBOT job pins one ROBOT release (the `ROBOT_VERSION` variable in
+`.github/workflows/robot-qc.yml`; change it on purpose, not by accident).
+
+**Recorded CL and PRO versions.** `soulcap-cl-pro` reads the `owl:versionIRI`
+(and `owl:versionInfo` where present) of the CL and PRO files Ubergraph has
+loaded, and writes them to the header of `reports/cl_pro_relationships.md` and
+to `reports/cl_pro_relationships.provenance.json` together with the endpoint,
+the query date, the SHA-256 of every query text and the SHA-256 of the TSV.
+`soulcap-sssom` copies the versions into
+`reports/candidate_cl_mappings.sssom.provenance.json` (`ontology_versions`;
+`unrecorded` when the sidecar is absent). On 4 December 2026 Ubergraph held CL
+`releases/2026-06-08/cl-base.owl` and PRO `73.1` (`pr-asserted.owl`), which is
+not the newest CL release; Ubergraph is reloaded on its own schedule. The
+local OAK database that `soulcap-oak-match` uses is a separate copy of CL;
+the command prints which release it holds.
+
+**Rebuild and check.** `uv run soulcap-rebuild` runs the offline steps in the
+order above, rebuilding from files already in the working tree.
+`uv run soulcap-rebuild --online` adds the network steps (`soulcap-sync`,
+`soulcap-cl-pro`, `soulcap-cache-terms`, the lexical OLS4 search,
+`soulcap-check-ids`). `uv run soulcap-rebuild --list` shows the steps, their
+inputs and what each writes. `uv run soulcap-rebuild --check` copies the
+working tree to a temporary folder, regenerates there, compares every output
+with the committed file, prints the differences and exits 1 if any differ; it
+changes nothing and uses no network. To make this possible, generated files
+contain no wall-clock time (a rebuild writes `not recorded (deterministic
+rebuild)`; `SOURCE_DATE_EPOCH` is honoured when set), use repo-relative paths
+with forward slashes, and are compared ignoring CRLF vs LF. CI runs
+`--check` on every PR, but `data/` (the Google Sheet snapshot) is gitignored
+until SOULCAP allows it to be redistributed, so CI checks only the outputs
+whose inputs are all committed (`literature/by_cell_type/`,
+`literature/by_marker/`) and prints which steps it skipped. Run
+`--check` locally, where `data/` exists, to cover the rest. If `--check`
+reports a difference you expected, run `uv run soulcap-rebuild` and commit the
+regenerated files with the change that caused it. Not compared:
+`reports/marker_combinations_proposed.xlsx` (binary, embedded timestamps) and
+the outputs of the online steps.
+
+**Provenance columns.** `mappings/curated_mappings.tsv` carries
+`mapping_date`, `author_id`, `reviewer_id`, `mapping_tool`,
+`mapping_tool_version` and `ai_model`, exported as SSSOM slots (`ai_model` in
+`other`). `literature/evidence.tsv` carries `added_on` and `extracted_by`.
+Blank or `not_recorded` means unknown. See
+[mappings/README.md](../mappings/README.md#provenance-columns) and
+[literature/README.md](../literature/README.md).
+
+**Snippet archive.** `reports/citation_traversal/` (ASTA snippets behind
+citation-traversal reports) is gitignored. `uv run soulcap-archive-snippets`
+packs it into `reports/citation_traversal_archives/citation_traversal_<date>.tar.gz`
+with a `.manifest.json` of SHA-256 hashes (also gitignored; the archive is
+byte-for-byte repeatable). Attach both to a GitHub release by hand; the command
+creates no release. `--verify ARCHIVE MANIFEST` checks a downloaded pair.
+
+**Still not reproducible.**
+
+- The live Google Sheet. `soulcap-sync` takes whatever the Sheet holds now;
+  `data/` is not committed, so the source snapshot is known only by its SHA-256
+  in the provenance files.
+- Ubergraph and OLS4 answer for their current loads. Only the recorded
+  versions and query hashes say what was asked and of which release.
+- LLM-assisted steps (literature extraction, match proposals) can be audited
+  through `extracted_by`, `ai_model`, `mapping_tool_version` and the quote
+  checks, but not rerun to the same answer.
+- The marker table cannot yet be rebuilt from a dated CL and PRO release;
+  it is read from Ubergraph's inferred graph.

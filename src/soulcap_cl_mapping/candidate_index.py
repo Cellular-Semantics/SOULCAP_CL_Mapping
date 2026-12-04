@@ -7,8 +7,9 @@ import hashlib
 import json
 import re
 import sqlite3
-from datetime import datetime, timezone
 from pathlib import Path
+
+from soulcap_cl_mapping import repro
 
 
 def normalize(value: str) -> str:
@@ -120,7 +121,7 @@ def cache_main(argv: list[str] | None = None) -> int:
         checksum = hashlib.file_digest(fh, "sha256").hexdigest()
     data = {
         "schema_version": 1,
-        "generated_utc": datetime.now(timezone.utc).isoformat(),
+        "generated_utc": repro.generated_utc(),
         "source_database_sha256": checksum,
         "upstream_checked": False,
         "terms": active,

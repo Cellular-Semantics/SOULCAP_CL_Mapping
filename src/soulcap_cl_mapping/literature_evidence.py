@@ -29,9 +29,9 @@ import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 from collections.abc import Callable
-from datetime import date
 from pathlib import Path
 
+from soulcap_cl_mapping import repro
 from soulcap_cl_mapping.marker_syntax import MARKER_COLUMNS
 from soulcap_cl_mapping.report_validator import _normalise_for_match
 
@@ -86,7 +86,13 @@ FIELDS = [
     "verification_note",
     "superseded_by",
     "added_on",
+    "extracted_by",
 ]
+# What ``extracted_by`` holds: the model ID (e.g. the ID shown in the session
+# header) when an AI agent extracted the quote, or a person's name or initials
+# when a human did. ``not_recorded`` marks rows made before the column existed;
+# it is never a guess.
+NOT_RECORDED = "not_recorded"
 # Rows removed from evidence.tsv (e.g. the extraction added text not in the
 # paper) are logged here with the reason; they are never silently deleted.
 REMOVED_FIELDS = ["removed_on", "reason", *FIELDS]
@@ -340,7 +346,8 @@ def emit(
                     if path.name in WEBFETCH_FILES
                     else ""
                 ),
-                added_on=date.today().isoformat(),
+                added_on=repro.generated_date(),
+                extracted_by=NOT_RECORDED,
             )
         )
 
@@ -628,6 +635,19 @@ def read_tsv(path: Path) -> list[dict]:
         return list(csv.DictReader(fh, delimiter="\t"))
 
 
+def read_evidence(path: Path) -> list[dict]:
+    """Read evidence.tsv; a file from before ``extracted_by`` gets ``not_recorded``."""
+    rows = read_tsv(path)
+    for row in rows:
+        row.setdefault("extracted_by", NOT_RECORDED)
+    return rows
+
+
+def missing_extracted_by(rows: list[dict]) -> list[str]:
+    """Evidence IDs whose ``extracted_by`` is blank (a skill forgot to fill it)."""
+    return [r["evidence_id"] for r in rows if not (r.get("extracted_by") or "").strip()]
+
+
 def write_tsv(path: Path, fields: list[str], rows: list[dict]) -> None:
     with path.open("w", encoding="utf-8", newline="") as fh:
         writer = csv.DictWriter(
@@ -669,7 +689,14 @@ def main(argv: list[str] | None = None) -> int:
     if not evidence.exists():
         print("error: run migrate first", file=sys.stderr)
         return 1
-    rows = read_tsv(evidence)
+    rows = read_evidence(evidence)
+    blank = missing_extracted_by(rows)
+    if blank:
+        print(
+            f"warning: {len(blank)} row(s) have a blank extracted_by "
+            f"(use a model ID, a name, or {NOT_RECORDED}): {', '.join(blank[:5])}",
+            file=sys.stderr,
+        )
     if args.command == "verify":
         verify(rows)
         write_tsv(evidence, FIELDS, rows)

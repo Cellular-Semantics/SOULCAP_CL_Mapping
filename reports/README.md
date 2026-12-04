@@ -52,6 +52,9 @@ These are generated, but they are inputs to other code and need network access
 | File | What it is | Produced by | Type |
 |---|---|---|---|
 | [cl_pro_relationships.tsv](cl_pro_relationships.tsv) | One row per (CL cell type, relation, PRO marker) axiom | `uv run soulcap-cl-pro` (Ubergraph SPARQL) | Generated snapshot |
+| [cl_go_relationships.tsv](cl_go_relationships.tsv) | One row per (CL cell type, marker relation, GO term) axiom, e.g. `has plasma membrane part` the alpha-beta TCR complex or an immunoglobulin complex. Kept separate from the PRO table. Used by default (since 4 Dec 2026) wherever marker evidence is computed, through `marker_mappings/marker_go_complexes.tsv`; `soulcap-match` and `soulcap-evaluate` take `--no-go-complexes` | `uv run soulcap-cl-go` (Ubergraph SPARQL) | Generated snapshot |
+| [cl_go_relationships.provenance.json](cl_go_relationships.provenance.json) | Provenance of the GO table: endpoint, query date, CL and GO versions Ubergraph had loaded, SHA-256 of each query and of the TSV | `uv run soulcap-cl-go` | Generated snapshot |
+| [cl_pro_relationships.provenance.json](cl_pro_relationships.provenance.json) | Provenance of the table above: endpoint, query date, the CL and PRO versions Ubergraph had loaded (`owl:versionIRI`), SHA-256 of every query text and of the TSV. `soulcap-sssom` copies the versions into its own provenance file. Added 2026-12-04 for a table made earlier, so its versions were read then, not when the TSV was generated (the file says so) | `uv run soulcap-cl-pro` (`--record-versions-only` writes just this file) | Generated snapshot |
 | [cl_pro_relationships.md](cl_pro_relationships.md) | Readable view: each CL cell type with its PRO markers grouped by sense | `uv run soulcap-cl-pro` | Generated snapshot |
 | [cl_lexical_cache.json](cl_lexical_cache.json) | Active CL labels and exact synonyms for offline lexical matching | `uv run soulcap-cache-terms` (local OAK database) | Generated snapshot |
 

@@ -184,7 +184,16 @@ def test_export_writes_sssom_review_and_provenance(tmp_path):
     )
     assert "SOULCAP:SC000001" in out.read_text()
     assert out.with_suffix(".md").exists()
-    assert len(json.loads(out.with_suffix(".provenance.json").read_text())) == 4
+    manifest = json.loads(out.with_suffix(".provenance.json").read_text())
+    hashes = {k: v for k, v in manifest.items() if isinstance(v, str)}
+    # 4 inputs, plus the repo's GO table and token map (GO is on by default).
+    assert len(hashes) == 6
+    assert {
+        "reports/cl_go_relationships.tsv",
+        "marker_mappings/marker_go_complexes.tsv",
+    } <= set(hashes)
+    assert set(manifest["ontology_versions"]) == {"cl", "pro"}
+    assert not any("\\" in key for key in hashes)  # POSIX paths only
 
 
 def test_export_missing_input_fails(tmp_path, capsys):

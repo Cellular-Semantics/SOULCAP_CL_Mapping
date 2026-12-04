@@ -12,7 +12,14 @@ def assess(
     axiom_rows: list[dict],
     *,
     resolver: dict | None = None,
+    go: tuple[list[dict], dict[str, set[str]]] | None = None,
 ) -> dict:
+    """Marker evidence for one proposal.
+
+    *go* is ``(GO axiom rows, token map)`` from :func:`cl_go.load_inputs`; when
+    given, CL's GO-complex axioms (TCR and immunoglobulin complexes) count
+    alongside its PRO axioms.
+    """
     result: dict = {
         "status": "missing_profile",
         "matched": [],
@@ -41,15 +48,26 @@ def assess(
         else "not_recorded"
     )
     result["sheet_notes"] = str(profile.get("CL Mapping Notes", ""))
-    selected = [r for r in axiom_rows if r.get("cell") == entry["cl_id"]]
-    full = cl_match.build_cl_index(selected, resolver=resolver).get(entry["cl_id"], {})
-    asserted = cl_match.build_cl_index(
-        [r for r in selected if r.get("asserted", "").lower() == "true"],
-        resolver=resolver,
-    ).get(entry["cl_id"], {})
-    row_indexes = [
-        (r, cl_match.build_cl_index([r], resolver=resolver).get(entry["cl_id"], {}))
-        for r in selected
+    cl_id = entry["cl_id"]
+    selected = [r for r in axiom_rows if r.get("cell") == cl_id]
+    go_rows, go_map = go if go is not None else ([], {})
+    go_selected = [r for r in go_rows if r.get("cell") == cl_id]
+
+    def index(pro: list[dict], go_part: list[dict]) -> dict:
+        return cl_match.build_cl_index(
+            pro, resolver=resolver, go_rows=go_part or None, go_map=go_map or None
+        ).get(cl_id, {})
+
+    def is_asserted(r: dict) -> bool:
+        return bool(str(r.get("asserted", "")).lower() == "true")
+
+    full = index(selected, go_selected)
+    asserted = index(
+        [r for r in selected if is_asserted(r)],
+        [r for r in go_selected if is_asserted(r)],
+    )
+    row_indexes = [(r, index([r], [])) for r in selected] + [
+        (r, index([], [r])) for r in go_selected
     ]
     parsed: dict = {}
     for column in MARKER_COLUMNS:
@@ -90,7 +108,15 @@ def assess(
                     else "inferred"
                 )
                 record["axioms"] = [
-                    {k: r.get(k, "") for k in ("pr", "relation", "sense", "asserted")}
+                    {
+                        k: r.get(k, "")
+                        for k in (
+                            "go" if "go" in r else "pr",
+                            "relation",
+                            "sense",
+                            "asserted",
+                        )
+                    }
                     for r, r_index in row_indexes
                     if any(
                         phenotype.evaluate(m, s, r_index) == "matched"

@@ -98,3 +98,19 @@ Do not edit by hand.
 > "Vδ1− cells are likely to be the predominant Vδ2+ in circulation"
 
 — Karunathilaka et al. 2022 (PMID:35193613; DOI:10.1186/s12979-022-00269-w; PMCID:PMC8862246) · `EV00093` · verified: yes
+
+## TCRgd
+
+**Candidate SOULCAP cell types (unreviewed):** SOULCAP:SC000054 (CD56+ gamma/delta T cell), SOULCAP:SC000055 (CD56+ CD4+ gamma/delta T cell), SOULCAP:SC000056 (CD56+ CD8+ gamma/delta T cell), SOULCAP:SC000057 (CD56+ CD4+/CD8+ gamma/delta T cell), SOULCAP:SC000058 (CD56+ CD8-/CD8- gamma/delta T cell), SOULCAP:SC000061 (gamma/delta T cell), SOULCAP:SC000070 (CD4+ gamma/delta T cell), SOULCAP:SC000071 (CD8+ gamma/delta T cell), SOULCAP:SC000072 (CD4+/CD8+ gamma/delta T cell), SOULCAP:SC000073 (CD4-/CD8- gamma/delta T cell), SOULCAP:SC000122 (Vg9 Vd2), SOULCAP:SC000123 (Vd2), SOULCAP:SC000124 (Vd3), SOULCAP:SC000125 (Vg9 Vd1), SOULCAP:SC000126 (Vd1), SOULCAP:SC000127 (Vg9 )
+
+> "These typically include pan γδ TCR antibodies and, more specifically, reagents for identifying the major γδ T cell subsets Vδ1 and Vδ2"
+
+— Rupnik et al. 2026 (PMID:42602202; DOI:10.3389/fimmu.2026.1829178; PMCID:PMC13473823) · `EV00294` · verified: yes
+
+> "the anti-TCRγδ antibody (clone B1.1) was added separately rather than as part of the full staining cocktail, improved staining quality and resolution, thereby enabling more reliable identification of TCRγδ+ T cells"
+
+— Rupnik et al. 2026 (PMID:42602202; DOI:10.3389/fimmu.2026.1829178; PMCID:PMC13473823) · `EV00295` · verified: yes
+
+> "the conserved nature of these intra-membrane and membrane-proximal interactions facilitates assembly of Igα/Igβ with five different classes of mIg molecules (IgD, IgM, IgG, IgA and IgE) as well as assembly of the three conserved CD3 dimers with TCRαβ or TCRγδ."
+
+— Xie et al. 2023 (PMID:36109597; DOI:10.1038/s41422-022-00724-9; PMCID:PMC9476432) · `EV00297` · verified: yes

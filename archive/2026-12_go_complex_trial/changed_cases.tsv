@@ -1,0 +1,35 @@
+subject_id	abbreviation	match_type	cl_id	cl_label	rank_without_go	rank_with_go	status_without_go	status_with_go
+SOULCAP:SC000030	T3	Exact	CL:0000960	T3 B cell	20	9	below_top_5	below_top_5
+SOULCAP:SC000032	BDN	Exact	CL:0000981	double negative memory B cell	5	1	hit_at_5	hit_at_5
+SOULCAP:SC000033	BDN1	Broad	CL:0000981	double negative memory B cell	12	2	below_top_5	hit_at_5
+SOULCAP:SC000034	BDN2	Broad	CL:0000981	double negative memory B cell	4	1	hit_at_5	hit_at_5
+SOULCAP:SC000035	BDN3	Broad	CL:0000981	double negative memory B cell	5	2	hit_at_5	hit_at_5
+SOULCAP:SC000036	BDN4	Broad	CL:0000981	double negative memory B cell	12	2	below_top_5	hit_at_5
+SOULCAP:SC000039	Unswitched	Exact	CL:0000970	unswitched memory B cell	13	7	below_top_5	below_top_5
+SOULCAP:SC000040	IgM only	Exact	CL:0000971	IgM memory B cell	33	2	below_top_5	hit_at_5
+SOULCAP:SC000041	Switched	Exact	CL:0000972	class switched memory B cell	14	13	below_top_5	below_top_5
+SOULCAP:SC000042	IgA	Exact	CL:0000973	IgA memory B cell	18	8	below_top_5	below_top_5
+SOULCAP:SC000043	IgG	Exact	CL:0000979	IgG memory B cell	18	4	below_top_5	hit_at_5
+SOULCAP:SC000044	IgE	Exact	CL:0000948	IgE memory B cell	17	8	below_top_5	below_top_5
+SOULCAP:SC000049	CD56+ TCRab	Broad	CL:4052055	mature NK T cell, human	87	44	below_top_5	below_top_5
+SOULCAP:SC000050	CD56+ CD4+ TCRab	Broad	CL:4052055	mature NK T cell, human	120	77	below_top_5	below_top_5
+SOULCAP:SC000051	CD56+ CD8+ TCRab	Broad	CL:4052055	mature NK T cell, human	120	73	below_top_5	below_top_5
+SOULCAP:SC000052	CD56+ CD4+/CD8+ TCRab	Broad	CL:4052055	mature NK T cell, human	126	83	below_top_5	below_top_5
+SOULCAP:SC000053	CD56+ CD4-/CD8- TCRab	Broad	CL:4052055	mature NK T cell, human	88	41	below_top_5	below_top_5
+SOULCAP:SC000054	CD56+ TCRgd	Broad	CL:4052055	mature NK T cell, human	87	94	below_top_5	below_top_5
+SOULCAP:SC000055	CD56+ CD4+ TCRgd	Broad	CL:4052055	mature NK T cell, human	120	126	below_top_5	below_top_5
+SOULCAP:SC000056	CD56+ CD8+ TCRgd	Broad	CL:4052055	mature NK T cell, human	120	137	below_top_5	below_top_5
+SOULCAP:SC000057	CD56+ CD4+/CD8+ TCRgd	Broad	CL:4052055	mature NK T cell, human	126	132	below_top_5	below_top_5
+SOULCAP:SC000058	CD56+ CD8-/CD8- TCRgd	Broad	CL:4052055	mature NK T cell, human	89	106	below_top_5	below_top_5
+SOULCAP:SC000060	TCRab	Exact	CL:0000789	alpha-beta T cell		289	target_not_in_index	below_top_5
+SOULCAP:SC000061	TCRgd	Exact	CL:0000798	gamma-delta T cell		217	target_not_in_index	below_top_5
+SOULCAP:SC000064	CD4+/CD8+ T cell	Broad	CL:0000789	alpha-beta T cell		308	target_not_in_index	below_top_5
+SOULCAP:SC000066	CD4+ TCRab T cell	Exact	CL:0000624	CD4-positive, alpha-beta T cell	69	16	below_top_5	below_top_5
+SOULCAP:SC000067	CD8+ TCRab T cell	Exact	CL:0000625	CD8-positive, alpha-beta T cell	60	11	below_top_5	below_top_5
+SOULCAP:SC000068	CD4+/CD8+ TCRab T cell	Broad	CL:0000789	alpha-beta T cell		204	target_not_in_index	below_top_5
+SOULCAP:SC000069	CD4-/CD8- TCRab T cell	Broad	CL:0000789	alpha-beta T cell		223	target_not_in_index	below_top_5
+SOULCAP:SC000070	CD4+ TCRgd T cell	Broad	CL:0000798	gamma-delta T cell		184	target_not_in_index	below_top_5
+SOULCAP:SC000071	CD8+ TCRgd T cell	Broad	CL:0000798	gamma-delta T cell		255	target_not_in_index	below_top_5
+SOULCAP:SC000072	CD4+/CD8+ TCRgd	Broad	CL:0000798	gamma-delta T cell		190	target_not_in_index	below_top_5
+SOULCAP:SC000073	CD4-/CD8- TCRgd	Exact	CL:0000803	CD4-negative, CD8-negative gamma-delta T cell	114	56	below_top_5	below_top_5
+SOULCAP:SC000103	CD4+ TCRab Temra	Exact	CL:4030002	effector memory CD45RA-positive, alpha-beta T cell, terminally differentiated		248	target_not_in_index	below_top_5

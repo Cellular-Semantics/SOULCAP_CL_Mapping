@@ -164,3 +164,16 @@ def test_main_writes_outputs_and_reports_errors(tmp_path, capsys):
     assert (out / "fully_resolved_summary.md").exists()
     assert rt.main([*args, "--mappings", str(tmp_path / "missing.tsv")]) == 1
     assert "error:" in capsys.readouterr().err
+
+
+def test_go_mapped_token_resolves(tmp_path):
+    r = resolver(tmp_path)
+    blocked = rt.assess_profile(profile(rp="CD4+ TCRab+"), r)
+    assert not blocked["rules"]["lenient"]
+    go_tokens = {"TCRAB": "GO:0042105"}
+    ok = rt.assess_profile(profile(rp="CD4+ TCRab+"), r, go_tokens)
+    assert ok["rules"]["lenient"]
+    assert ok["columns"]["Required phenotypic markers"]["tokens"]["TCRab"] == (
+        "GO:0042105",
+        "",
+    )

@@ -33,6 +33,7 @@ soulcap-validate = "soulcap_cl_mapping.marker_syntax:main"
 soulcap-cache = "soulcap_cl_mapping.snippet_cache:main"
 soulcap-validate-report = "soulcap_cl_mapping.report_validator:main"
 soulcap-cl-pro = "soulcap_cl_mapping.cl_pro:main"
+soulcap-cl-go = "soulcap_cl_mapping.cl_go:main"
 soulcap-lookup = "soulcap_cl_mapping.ols4_lookup:main"
 soulcap-check-ids = "soulcap_cl_mapping.id_check:main"
 soulcap-check-quotes = "soulcap_cl_mapping.quote_check:main"
@@ -45,6 +46,8 @@ soulcap-sssom = "soulcap_cl_mapping.sssom_export:main"
 soulcap-europepmc = "soulcap_cl_mapping.europepmc_search:main"
 soulcap-pubmed = "soulcap_cl_mapping.pubmed_search:main"
 soulcap-cl-error-check = "soulcap_cl_mapping.cl_error_check:main"
+soulcap-rebuild = "soulcap_cl_mapping.rebuild:main"
+soulcap-archive-snippets = "soulcap_cl_mapping.snippet_archive:main"
 
 [project.optional-dependencies]
 dev = [

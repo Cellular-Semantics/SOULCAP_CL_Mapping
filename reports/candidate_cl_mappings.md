@@ -51,8 +51,8 @@ Original detailed rationale: [narrative](candidate_cl_mappings_narrative.md).
 | SOULCAP:SC000043 | IgG-Class Switched B cell | CL:0000979 | skos:exactMatch | partial_support | needs_review |
 | SOULCAP:SC000044 | IgE-Class Switched B cell | CL:0000948 | skos:exactMatch | partial_support | needs_review |
 | SOULCAP:SC000045 | T lymphocyte | CL:0000084 | skos:exactMatch | no_marker_support | needs_review |
-| SOULCAP:SC000060 | alpha/beta T cell | CL:0000789 | skos:exactMatch | no_marker_support | needs_review |
-| SOULCAP:SC000061 | gamma/delta T cell | CL:0000798 | skos:exactMatch | no_marker_support | needs_review |
+| SOULCAP:SC000060 | alpha/beta T cell | CL:0000789 | skos:exactMatch | partial_support | needs_review |
+| SOULCAP:SC000061 | gamma/delta T cell | CL:0000798 | skos:exactMatch | partial_support | needs_review |
 | SOULCAP:SC000059 | Invariant Natural Killer T cell | CL:0000814 | skos:exactMatch | invalid_profile | needs_review |
 | SOULCAP:SC000074 | Mucosal-associated Invariant T cell | CL:0000940 | skos:exactMatch | invalid_profile | needs_review |
 | SOULCAP:SC000066 | CD4+ alpha/beta T cell | CL:0000624 | skos:exactMatch | partial_support | needs_review |
@@ -62,11 +62,11 @@ Original detailed rationale: [narrative](candidate_cl_mappings_narrative.md).
 | SOULCAP:SC000063 | alpha/beta and gamma/delta CD8+ T cells | CL:0000625 | skos:broadMatch | partial_support | needs_review |
 | SOULCAP:SC000064 | alpha/beta and gamma/delta CD4+ and CD8+ T cells | CL:0000789 | skos:broadMatch | no_marker_support | needs_review |
 | SOULCAP:SC000065 | alpha/beta and gamma/delta CD4- and CD8- T cells | CL:0000084 | skos:broadMatch | no_marker_support | needs_review |
-| SOULCAP:SC000068 | CD4+ and CD8+ alpha/beta T cell | CL:0000789 | skos:broadMatch | no_marker_support | needs_review |
-| SOULCAP:SC000069 | CD4- and CD8- alpha/beta T cell | CL:0000789 | skos:broadMatch | no_marker_support | needs_review |
-| SOULCAP:SC000070 | CD4+ gamma/delta T cell | CL:0000798 | skos:broadMatch | no_marker_support | needs_review |
-| SOULCAP:SC000071 | CD8+ gamma/delta T cell | CL:0000798 | skos:broadMatch | no_marker_support | needs_review |
-| SOULCAP:SC000072 | CD4+/CD8+ gamma/delta T cell | CL:0000798 | skos:broadMatch | no_marker_support | needs_review |
+| SOULCAP:SC000068 | CD4+ and CD8+ alpha/beta T cell | CL:0000789 | skos:broadMatch | partial_support | needs_review |
+| SOULCAP:SC000069 | CD4- and CD8- alpha/beta T cell | CL:0000789 | skos:broadMatch | partial_support | needs_review |
+| SOULCAP:SC000070 | CD4+ gamma/delta T cell | CL:0000798 | skos:broadMatch | partial_support | needs_review |
+| SOULCAP:SC000071 | CD8+ gamma/delta T cell | CL:0000798 | skos:broadMatch | partial_support | needs_review |
+| SOULCAP:SC000072 | CD4+/CD8+ gamma/delta T cell | CL:0000798 | skos:broadMatch | partial_support | needs_review |
 | SOULCAP:SC000046 | CD56+ T cell | CL:4052055 | skos:broadMatch | partial_support | needs_review |
 | SOULCAP:SC000047 | CD56+ CD4 T cell | CL:4052055 | skos:broadMatch | partial_support | needs_review |
 | SOULCAP:SC000048 | CD56+ CD8 T cell | CL:4052055 | skos:broadMatch | partial_support | needs_review |
@@ -98,7 +98,7 @@ CL:0000623 asserts only negative exclusion markers (CD14-/CD19-/CD3-/CD20-); the
 Uncertain proposal: no.
 Marker evidence: partial_support.
 Curator evidence: not recorded.
-Current sheet mapping: not_recorded .
+Current sheet mapping: agrees CL:0000623.
 Lexical evidence: not recorded.
 Literature evidence: see legacy narrative; no structured evidence recorded.
 
@@ -118,7 +118,7 @@ Proposed skos:exactMatch to CL:0000938 (CD16-negative, CD56-bright natural kille
 Uncertain proposal: no.
 Marker evidence: partial_support.
 Curator evidence: not recorded.
-Current sheet mapping: not_recorded .
+Current sheet mapping: agrees CL:0000938.
 Lexical evidence: not recorded.
 Literature evidence: see legacy narrative; no structured evidence recorded.
 
@@ -600,7 +600,7 @@ Matched: Required exclusion: CD3:negative [inferred]; Required phenotypic marker
 
 Gaps: Required exclusion: (CD14:negative OR CD33:negative OR CD64:negative); Required exclusion: CD56:negative; Ideal exclusion: CD127:negative; Ideal exclusion: CD16:negative; Ideal exclusion: (CD15:negative OR CD66B:negative); Ideal exclusion: (HLA-DR:not:positive OR CD11C:not:high); Ideal exclusion: CD123:negative; Required phenotypic markers: CD45:positive; Required phenotypic markers: CD27:negative.
 
-Untested cl markers: CD24A; CD3E.
+Untested cl markers: CD24A; CD3E; IGM.
 
 
 ## SOULCAP:SC000029 — Mature B cell
@@ -636,11 +636,11 @@ Current sheet mapping: not_recorded .
 Lexical evidence: not recorded.
 Literature evidence: see legacy narrative; no structured evidence recorded.
 
-Matched: Required exclusion: CD3:negative [inferred]; Required phenotypic markers: (CD20:positive OR CD19:positive) [inferred]; Required phenotypic markers: CD24:positive [inferred]; Ideal phenotypic markers: CD20:positive [inferred].
+Matched: Required exclusion: CD3:negative [inferred]; Required phenotypic markers: (CD20:positive OR CD19:positive) [inferred]; Required phenotypic markers: CD24:positive [inferred]; Required phenotypic markers: IGD:positive [direct]; Ideal phenotypic markers: CD20:positive [inferred].
 
-Gaps: Required exclusion: (CD14:negative OR CD33:negative OR CD64:negative); Required exclusion: CD56:negative; Ideal exclusion: CD127:negative; Ideal exclusion: CD16:negative; Ideal exclusion: (CD15:negative OR CD66B:negative); Ideal exclusion: (HLA-DR:not:positive OR CD11C:not:high); Ideal exclusion: CD123:negative; Required phenotypic markers: CD45:positive; Required phenotypic markers: CD27:negative; Required phenotypic markers: (CD38:low OR CD38:negative OR CD10:low); Required phenotypic markers: IGD:positive.
+Gaps: Required exclusion: (CD14:negative OR CD33:negative OR CD64:negative); Required exclusion: CD56:negative; Ideal exclusion: CD127:negative; Ideal exclusion: CD16:negative; Ideal exclusion: (CD15:negative OR CD66B:negative); Ideal exclusion: (HLA-DR:not:positive OR CD11C:not:high); Ideal exclusion: CD123:negative; Required phenotypic markers: CD45:positive; Required phenotypic markers: CD27:negative; Required phenotypic markers: (CD38:low OR CD38:negative OR CD10:low).
 
-Untested cl markers: CD21; CD23; CD23A; CD24A; CD3E; CD62; CD62L.
+Untested cl markers: CD21; CD23; CD23A; CD24A; CD3E; CD62; CD62L; IGM.
 
 
 ## SOULCAP:SC000031 — Naive B cell
@@ -656,11 +656,11 @@ Current sheet mapping: not_recorded .
 Lexical evidence: not recorded.
 Literature evidence: see legacy narrative; no structured evidence recorded.
 
-Matched: Required exclusion: CD3:negative [inferred]; Required phenotypic markers: (CD20:positive OR CD19:positive) [direct]; Required phenotypic markers: CD27:negative [direct]; Ideal phenotypic markers: CD20:positive [direct].
+Matched: Required exclusion: CD3:negative [inferred]; Required phenotypic markers: (CD20:positive OR CD19:positive) [direct]; Required phenotypic markers: CD27:negative [direct]; Required phenotypic markers: IGD:positive [direct]; Ideal phenotypic markers: CD20:positive [direct].
 
-Gaps: Required exclusion: (CD14:negative OR CD33:negative OR CD64:negative); Required exclusion: CD56:negative; Ideal exclusion: CD127:negative; Ideal exclusion: CD16:negative; Ideal exclusion: (CD15:negative OR CD66B:negative); Ideal exclusion: (HLA-DR:not:positive OR CD11C:not:high); Ideal exclusion: CD123:negative; Required phenotypic markers: CD45:positive; Required phenotypic markers: (CD38:low OR CD38:negative OR CD10:negative); Required phenotypic markers: CD24:negative; Required phenotypic markers: IGD:positive.
+Gaps: Required exclusion: (CD14:negative OR CD33:negative OR CD64:negative); Required exclusion: CD56:negative; Ideal exclusion: CD127:negative; Ideal exclusion: CD16:negative; Ideal exclusion: (CD15:negative OR CD66B:negative); Ideal exclusion: (HLA-DR:not:positive OR CD11C:not:high); Ideal exclusion: CD123:negative; Required phenotypic markers: CD45:positive; Required phenotypic markers: (CD38:low OR CD38:negative OR CD10:negative); Required phenotypic markers: CD24:negative.
 
-Untested cl markers: CD27L; CD3E.
+Untested cl markers: CD27L; CD3E; IGM.
 
 
 ## SOULCAP:SC000032 — Double Negative B cells
@@ -676,9 +676,9 @@ Current sheet mapping: not_recorded .
 Lexical evidence: Legacy note records OAK verification; no query artifact retained..
 Literature evidence: see legacy narrative; no structured evidence recorded.
 
-Matched: Required exclusion: CD3:negative [inferred]; Required phenotypic markers: (CD20:positive OR CD19:positive) [inferred]; Required phenotypic markers: CD27:negative [direct]; Ideal phenotypic markers: CD20:positive [inferred].
+Matched: Required exclusion: CD3:negative [inferred]; Required phenotypic markers: (CD20:positive OR CD19:positive) [inferred]; Required phenotypic markers: CD27:negative [direct]; Required phenotypic markers: IGD:negative [inferred]; Ideal phenotypic markers: CD20:positive [inferred].
 
-Gaps: Required exclusion: (CD14:negative OR CD33:negative OR CD64:negative); Required exclusion: CD56:negative; Ideal exclusion: CD127:negative; Ideal exclusion: CD16:negative; Ideal exclusion: (CD15:negative OR CD66B:negative); Ideal exclusion: (HLA-DR:not:positive OR CD11C:not:high); Ideal exclusion: CD123:negative; Required phenotypic markers: CD45:positive; Required phenotypic markers: (CD38:low OR CD38:negative OR CD10:negative); Required phenotypic markers: CD24:negative; Required phenotypic markers: IGD:negative.
+Gaps: Required exclusion: (CD14:negative OR CD33:negative OR CD64:negative); Required exclusion: CD56:negative; Ideal exclusion: CD127:negative; Ideal exclusion: CD16:negative; Ideal exclusion: (CD15:negative OR CD66B:negative); Ideal exclusion: (HLA-DR:not:positive OR CD11C:not:high); Ideal exclusion: CD123:negative; Required phenotypic markers: CD45:positive; Required phenotypic markers: (CD38:low OR CD38:negative OR CD10:negative); Required phenotypic markers: CD24:negative.
 
 Untested cl markers: CD138; CD27L; CD3E.
 
@@ -696,9 +696,9 @@ Current sheet mapping: not_recorded .
 Lexical evidence: not recorded.
 Literature evidence: see legacy narrative; no structured evidence recorded.
 
-Matched: Required exclusion: CD3:negative [inferred]; Required phenotypic markers: (CD20:positive OR CD19:positive) [inferred]; Required phenotypic markers: CD27:negative [direct]; Ideal phenotypic markers: CD20:positive [inferred].
+Matched: Required exclusion: CD3:negative [inferred]; Required phenotypic markers: (CD20:positive OR CD19:positive) [inferred]; Required phenotypic markers: CD27:negative [direct]; Required phenotypic markers: IGD:negative [inferred]; Ideal phenotypic markers: CD20:positive [inferred].
 
-Gaps: Required exclusion: (CD14:negative OR CD33:negative OR CD64:negative); Required exclusion: CD56:negative; Ideal exclusion: CD127:negative; Ideal exclusion: CD16:negative; Ideal exclusion: (CD15:negative OR CD66B:negative); Ideal exclusion: (HLA-DR:not:positive OR CD11C:not:high); Ideal exclusion: CD123:negative; Required phenotypic markers: CD45:positive; Required phenotypic markers: (CD38:low OR CD38:negative OR CD10:negative); Required phenotypic markers: CD24:positive; Required phenotypic markers: IGD:negative; Required phenotypic markers: CD21:positive; Required phenotypic markers: CD11C:negative; Required phenotypic markers: CD185:positive; Required phenotypic markers: IGE:negative.
+Gaps: Required exclusion: (CD14:negative OR CD33:negative OR CD64:negative); Required exclusion: CD56:negative; Ideal exclusion: CD127:negative; Ideal exclusion: CD16:negative; Ideal exclusion: (CD15:negative OR CD66B:negative); Ideal exclusion: (HLA-DR:not:positive OR CD11C:not:high); Ideal exclusion: CD123:negative; Required phenotypic markers: CD45:positive; Required phenotypic markers: (CD38:low OR CD38:negative OR CD10:negative); Required phenotypic markers: CD24:positive; Required phenotypic markers: CD21:positive; Required phenotypic markers: CD11C:negative; Required phenotypic markers: CD185:positive; Required phenotypic markers: IGE:negative.
 
 Untested cl markers: CD138; CD27L; CD3E.
 
@@ -716,9 +716,9 @@ Current sheet mapping: not_recorded .
 Lexical evidence: not recorded.
 Literature evidence: see legacy narrative; no structured evidence recorded.
 
-Matched: Required exclusion: CD3:negative [inferred]; Required phenotypic markers: (CD20:positive OR CD19:positive) [inferred]; Required phenotypic markers: CD27:negative [direct]; Ideal phenotypic markers: CD20:positive [inferred].
+Matched: Required exclusion: CD3:negative [inferred]; Required phenotypic markers: (CD20:positive OR CD19:positive) [inferred]; Required phenotypic markers: CD27:negative [direct]; Required phenotypic markers: IGD:negative [inferred]; Ideal phenotypic markers: CD20:positive [inferred].
 
-Gaps: Required exclusion: (CD14:negative OR CD33:negative OR CD64:negative); Required exclusion: CD56:negative; Ideal exclusion: CD127:negative; Ideal exclusion: CD16:negative; Ideal exclusion: (CD15:negative OR CD66B:negative); Ideal exclusion: (HLA-DR:not:positive OR CD11C:not:high); Ideal exclusion: CD123:negative; Required phenotypic markers: CD45:positive; Required phenotypic markers: (CD38:low OR CD38:negative OR CD10:negative); Required phenotypic markers: CD24:negative; Required phenotypic markers: IGD:negative; Required phenotypic markers: CD21:negative; Required phenotypic markers: CD11C:positive; Required phenotypic markers: CD185:negative.
+Gaps: Required exclusion: (CD14:negative OR CD33:negative OR CD64:negative); Required exclusion: CD56:negative; Ideal exclusion: CD127:negative; Ideal exclusion: CD16:negative; Ideal exclusion: (CD15:negative OR CD66B:negative); Ideal exclusion: (HLA-DR:not:positive OR CD11C:not:high); Ideal exclusion: CD123:negative; Required phenotypic markers: CD45:positive; Required phenotypic markers: (CD38:low OR CD38:negative OR CD10:negative); Required phenotypic markers: CD24:negative; Required phenotypic markers: CD21:negative; Required phenotypic markers: CD11C:positive; Required phenotypic markers: CD185:negative.
 
 Untested cl markers: CD138; CD27L; CD3E.
 
@@ -736,9 +736,9 @@ Current sheet mapping: not_recorded .
 Lexical evidence: not recorded.
 Literature evidence: see legacy narrative; no structured evidence recorded.
 
-Matched: Required exclusion: CD3:negative [inferred]; Required phenotypic markers: (CD20:positive OR CD19:positive) [inferred]; Required phenotypic markers: CD27:negative [direct]; Ideal phenotypic markers: CD20:positive [inferred].
+Matched: Required exclusion: CD3:negative [inferred]; Required phenotypic markers: (CD20:positive OR CD19:positive) [inferred]; Required phenotypic markers: CD27:negative [direct]; Required phenotypic markers: IGD:negative [inferred]; Ideal phenotypic markers: CD20:positive [inferred].
 
-Gaps: Required exclusion: (CD14:negative OR CD33:negative OR CD64:negative); Required exclusion: CD56:negative; Ideal exclusion: CD127:negative; Ideal exclusion: CD16:negative; Ideal exclusion: (CD15:negative OR CD66B:negative); Ideal exclusion: (HLA-DR:not:positive OR CD11C:not:high); Ideal exclusion: CD123:negative; Required phenotypic markers: CD45:positive; Required phenotypic markers: (CD38:low OR CD38:negative OR CD10:negative); Required phenotypic markers: CD24:positive; Required phenotypic markers: IGD:negative; Required phenotypic markers: CD21:negative; Required phenotypic markers: CD11C:negative; Required phenotypic markers: CD185:negative.
+Gaps: Required exclusion: (CD14:negative OR CD33:negative OR CD64:negative); Required exclusion: CD56:negative; Ideal exclusion: CD127:negative; Ideal exclusion: CD16:negative; Ideal exclusion: (CD15:negative OR CD66B:negative); Ideal exclusion: (HLA-DR:not:positive OR CD11C:not:high); Ideal exclusion: CD123:negative; Required phenotypic markers: CD45:positive; Required phenotypic markers: (CD38:low OR CD38:negative OR CD10:negative); Required phenotypic markers: CD24:positive; Required phenotypic markers: CD21:negative; Required phenotypic markers: CD11C:negative; Required phenotypic markers: CD185:negative.
 
 Untested cl markers: CD138; CD27L; CD3E.
 
@@ -756,9 +756,9 @@ Current sheet mapping: not_recorded .
 Lexical evidence: not recorded.
 Literature evidence: see legacy narrative; no structured evidence recorded.
 
-Matched: Required exclusion: CD3:negative [inferred]; Required phenotypic markers: (CD20:positive OR CD19:positive) [inferred]; Required phenotypic markers: CD27:negative [direct]; Ideal phenotypic markers: CD20:positive [inferred].
+Matched: Required exclusion: CD3:negative [inferred]; Required phenotypic markers: (CD20:positive OR CD19:positive) [inferred]; Required phenotypic markers: CD27:negative [direct]; Required phenotypic markers: IGD:negative [inferred]; Ideal phenotypic markers: CD20:positive [inferred].
 
-Gaps: Required exclusion: (CD14:negative OR CD33:negative OR CD64:negative); Required exclusion: CD56:negative; Ideal exclusion: CD127:negative; Ideal exclusion: CD16:negative; Ideal exclusion: (CD15:negative OR CD66B:negative); Ideal exclusion: (HLA-DR:not:positive OR CD11C:not:high); Ideal exclusion: CD123:negative; Required phenotypic markers: CD45:positive; Required phenotypic markers: (CD38:low OR CD38:negative OR CD10:negative); Required phenotypic markers: CD24:positive; Required phenotypic markers: IGD:negative; Required phenotypic markers: CD21:positive; Required phenotypic markers: CD11C:negative; Required phenotypic markers: CD185:positive; Required phenotypic markers: IGE:positive.
+Gaps: Required exclusion: (CD14:negative OR CD33:negative OR CD64:negative); Required exclusion: CD56:negative; Ideal exclusion: CD127:negative; Ideal exclusion: CD16:negative; Ideal exclusion: (CD15:negative OR CD66B:negative); Ideal exclusion: (HLA-DR:not:positive OR CD11C:not:high); Ideal exclusion: CD123:negative; Required phenotypic markers: CD45:positive; Required phenotypic markers: (CD38:low OR CD38:negative OR CD10:negative); Required phenotypic markers: CD24:positive; Required phenotypic markers: CD21:positive; Required phenotypic markers: CD11C:negative; Required phenotypic markers: CD185:positive; Required phenotypic markers: IGE:positive.
 
 Untested cl markers: CD138; CD27L; CD3E.
 
@@ -796,11 +796,11 @@ Current sheet mapping: not_recorded .
 Lexical evidence: not recorded.
 Literature evidence: see legacy narrative; no structured evidence recorded.
 
-Matched: Required exclusion: CD3:negative [inferred]; Required phenotypic markers: (CD20:positive OR CD19:positive) [inferred]; Required phenotypic markers: CD27:positive [direct]; Ideal phenotypic markers: CD20:positive [inferred].
+Matched: Required exclusion: CD3:negative [inferred]; Required phenotypic markers: (CD20:positive OR CD19:positive) [inferred]; Required phenotypic markers: CD27:positive [direct]; Required phenotypic markers: IGD:positive [direct]; Required phenotypic markers: IGM:positive [direct]; Ideal phenotypic markers: CD20:positive [inferred].
 
-Gaps: Required exclusion: (CD14:negative OR CD33:negative OR CD64:negative); Required exclusion: CD56:negative; Ideal exclusion: CD127:negative; Ideal exclusion: CD16:negative; Ideal exclusion: (CD15:negative OR CD66B:negative); Ideal exclusion: (HLA-DR:not:positive OR CD11C:not:high); Ideal exclusion: CD123:negative; Required phenotypic markers: CD45:positive; Required phenotypic markers: (CD38:low OR CD38:negative); Required phenotypic markers: IGD:positive; Required phenotypic markers: IGM:positive.
+Gaps: Required exclusion: (CD14:negative OR CD33:negative OR CD64:negative); Required exclusion: CD56:negative; Ideal exclusion: CD127:negative; Ideal exclusion: CD16:negative; Ideal exclusion: (CD15:negative OR CD66B:negative); Ideal exclusion: (HLA-DR:not:positive OR CD11C:not:high); Ideal exclusion: CD123:negative; Required phenotypic markers: CD45:positive; Required phenotypic markers: (CD38:low OR CD38:negative).
 
-Untested cl markers: CD138; CD27L; CD3E.
+Untested cl markers: CD138; CD27L; CD3E; IGA; IGE; IGG.
 
 
 ## SOULCAP:SC000040 — IgM-only Memory B cell
@@ -816,9 +816,9 @@ Current sheet mapping: not_recorded .
 Lexical evidence: not recorded.
 Literature evidence: see legacy narrative; no structured evidence recorded.
 
-Matched: Required exclusion: CD3:negative [inferred]; Required phenotypic markers: (CD20:positive OR CD19:positive) [inferred]; Ideal phenotypic markers: CD20:positive [inferred].
+Matched: Required exclusion: CD3:negative [inferred]; Required phenotypic markers: (CD20:positive OR CD19:positive) [inferred]; Required phenotypic markers: IGD:negative [inferred]; Required phenotypic markers: IGM:positive [direct]; Ideal phenotypic markers: CD20:positive [inferred].
 
-Gaps: Required exclusion: (CD14:negative OR CD33:negative OR CD64:negative); Required exclusion: CD56:negative; Ideal exclusion: CD127:negative; Ideal exclusion: CD16:negative; Ideal exclusion: (CD15:negative OR CD66B:negative); Ideal exclusion: (HLA-DR:not:positive OR CD11C:not:high); Ideal exclusion: CD123:negative; Required phenotypic markers: CD45:positive; Required phenotypic markers: CD27:positive; Required phenotypic markers: (CD38:low OR CD38:negative); Required phenotypic markers: IGD:negative; Required phenotypic markers: IGM:positive.
+Gaps: Required exclusion: (CD14:negative OR CD33:negative OR CD64:negative); Required exclusion: CD56:negative; Ideal exclusion: CD127:negative; Ideal exclusion: CD16:negative; Ideal exclusion: (CD15:negative OR CD66B:negative); Ideal exclusion: (HLA-DR:not:positive OR CD11C:not:high); Ideal exclusion: CD123:negative; Required phenotypic markers: CD45:positive; Required phenotypic markers: CD27:positive; Required phenotypic markers: (CD38:low OR CD38:negative).
 
 Untested cl markers: CD138; CD3E.
 
@@ -836,9 +836,9 @@ Current sheet mapping: not_recorded .
 Lexical evidence: Legacy note records OAK verification; no query artifact retained..
 Literature evidence: see legacy narrative; no structured evidence recorded.
 
-Matched: Required exclusion: CD3:negative [inferred]; Required phenotypic markers: (CD20:positive OR CD19:positive) [inferred]; Required phenotypic markers: CD27:positive [direct]; Ideal phenotypic markers: CD20:positive [inferred].
+Matched: Required exclusion: CD3:negative [inferred]; Required phenotypic markers: (CD20:positive OR CD19:positive) [inferred]; Required phenotypic markers: CD27:positive [direct]; Required phenotypic markers: IGM:negative [direct]; Ideal phenotypic markers: CD20:positive [inferred].
 
-Gaps: Required exclusion: (CD14:negative OR CD33:negative OR CD64:negative); Required exclusion: CD56:negative; Ideal exclusion: CD127:negative; Ideal exclusion: CD16:negative; Ideal exclusion: (CD15:negative OR CD66B:negative); Ideal exclusion: (HLA-DR:not:positive OR CD11C:not:high); Ideal exclusion: CD123:negative; Required phenotypic markers: CD45:positive; Required phenotypic markers: (CD38:low OR CD38:negative); Required phenotypic markers: IGD:negative; Required phenotypic markers: IGM:negative.
+Gaps: Required exclusion: (CD14:negative OR CD33:negative OR CD64:negative); Required exclusion: CD56:negative; Ideal exclusion: CD127:negative; Ideal exclusion: CD16:negative; Ideal exclusion: (CD15:negative OR CD66B:negative); Ideal exclusion: (HLA-DR:not:positive OR CD11C:not:high); Ideal exclusion: CD123:negative; Required phenotypic markers: CD45:positive; Required phenotypic markers: (CD38:low OR CD38:negative); Required phenotypic markers: IGD:negative.
 
 Untested cl markers: CD138; CD27L; CD3E.
 
@@ -856,9 +856,9 @@ Current sheet mapping: not_recorded .
 Lexical evidence: not recorded.
 Literature evidence: see legacy narrative; no structured evidence recorded.
 
-Matched: Required exclusion: CD3:negative [inferred]; Required phenotypic markers: (CD20:positive OR CD19:positive) [inferred]; Required phenotypic markers: CD27:positive [inferred]; Ideal phenotypic markers: CD20:positive [inferred].
+Matched: Required exclusion: CD3:negative [inferred]; Required phenotypic markers: (CD20:positive OR CD19:positive) [inferred]; Required phenotypic markers: CD27:positive [inferred]; Required phenotypic markers: IGD:negative [inferred]; Required phenotypic markers: IGM:negative [inferred]; Required phenotypic markers: IGA:positive [direct]; Ideal phenotypic markers: CD20:positive [inferred].
 
-Gaps: Required exclusion: (CD14:negative OR CD33:negative OR CD64:negative); Required exclusion: CD56:negative; Ideal exclusion: CD127:negative; Ideal exclusion: CD16:negative; Ideal exclusion: (CD15:negative OR CD66B:negative); Ideal exclusion: (HLA-DR:not:positive OR CD11C:not:high); Ideal exclusion: CD123:negative; Required phenotypic markers: CD45:positive; Required phenotypic markers: (CD38:low OR CD38:negative); Required phenotypic markers: IGD:negative; Required phenotypic markers: IGM:negative; Required phenotypic markers: IGA:positive; Required phenotypic markers: IGG:negative; Required phenotypic markers: IGE:negative.
+Gaps: Required exclusion: (CD14:negative OR CD33:negative OR CD64:negative); Required exclusion: CD56:negative; Ideal exclusion: CD127:negative; Ideal exclusion: CD16:negative; Ideal exclusion: (CD15:negative OR CD66B:negative); Ideal exclusion: (HLA-DR:not:positive OR CD11C:not:high); Ideal exclusion: CD123:negative; Required phenotypic markers: CD45:positive; Required phenotypic markers: (CD38:low OR CD38:negative); Required phenotypic markers: IGG:negative; Required phenotypic markers: IGE:negative.
 
 Untested cl markers: CD138; CD27L; CD3E.
 
@@ -876,9 +876,9 @@ Current sheet mapping: not_recorded .
 Lexical evidence: Legacy note records OAK verification; no query artifact retained..
 Literature evidence: see legacy narrative; no structured evidence recorded.
 
-Matched: Required exclusion: CD3:negative [inferred]; Required phenotypic markers: (CD20:positive OR CD19:positive) [inferred]; Required phenotypic markers: CD27:positive [inferred]; Ideal phenotypic markers: CD20:positive [inferred].
+Matched: Required exclusion: CD3:negative [inferred]; Required phenotypic markers: (CD20:positive OR CD19:positive) [inferred]; Required phenotypic markers: CD27:positive [inferred]; Required phenotypic markers: IGM:negative [inferred]; Required phenotypic markers: IGG:positive [direct]; Ideal phenotypic markers: CD20:positive [inferred].
 
-Gaps: Required exclusion: (CD14:negative OR CD33:negative OR CD64:negative); Required exclusion: CD56:negative; Ideal exclusion: CD127:negative; Ideal exclusion: CD16:negative; Ideal exclusion: (CD15:negative OR CD66B:negative); Ideal exclusion: (HLA-DR:not:positive OR CD11C:not:high); Ideal exclusion: CD123:negative; Required phenotypic markers: CD45:positive; Required phenotypic markers: (CD38:low OR CD38:negative); Required phenotypic markers: IGD:negative; Required phenotypic markers: IGM:negative; Required phenotypic markers: IGA:negative; Required phenotypic markers: IGG:positive; Required phenotypic markers: IGE:negative.
+Gaps: Required exclusion: (CD14:negative OR CD33:negative OR CD64:negative); Required exclusion: CD56:negative; Ideal exclusion: CD127:negative; Ideal exclusion: CD16:negative; Ideal exclusion: (CD15:negative OR CD66B:negative); Ideal exclusion: (HLA-DR:not:positive OR CD11C:not:high); Ideal exclusion: CD123:negative; Required phenotypic markers: CD45:positive; Required phenotypic markers: (CD38:low OR CD38:negative); Required phenotypic markers: IGD:negative; Required phenotypic markers: IGA:negative; Required phenotypic markers: IGE:negative.
 
 Untested cl markers: CD138; CD27L; CD3E.
 
@@ -896,9 +896,9 @@ Current sheet mapping: not_recorded .
 Lexical evidence: not recorded.
 Literature evidence: see legacy narrative; no structured evidence recorded.
 
-Matched: Required exclusion: CD3:negative [inferred]; Required phenotypic markers: (CD20:positive OR CD19:positive) [inferred]; Required phenotypic markers: CD27:positive [inferred]; Ideal phenotypic markers: CD20:positive [inferred].
+Matched: Required exclusion: CD3:negative [inferred]; Required phenotypic markers: (CD20:positive OR CD19:positive) [inferred]; Required phenotypic markers: CD27:positive [inferred]; Required phenotypic markers: IGD:negative [inferred]; Required phenotypic markers: IGM:negative [inferred]; Required phenotypic markers: IGE:positive [direct]; Ideal phenotypic markers: CD20:positive [inferred].
 
-Gaps: Required exclusion: (CD14:negative OR CD33:negative OR CD64:negative); Required exclusion: CD56:negative; Ideal exclusion: CD127:negative; Ideal exclusion: CD16:negative; Ideal exclusion: (CD15:negative OR CD66B:negative); Ideal exclusion: (HLA-DR:not:positive OR CD11C:not:high); Ideal exclusion: CD123:negative; Required phenotypic markers: CD45:positive; Required phenotypic markers: (CD38:low OR CD38:negative); Required phenotypic markers: IGD:negative; Required phenotypic markers: IGM:negative; Required phenotypic markers: IGA:negative; Required phenotypic markers: IGG:negative; Required phenotypic markers: IGE:positive.
+Gaps: Required exclusion: (CD14:negative OR CD33:negative OR CD64:negative); Required exclusion: CD56:negative; Ideal exclusion: CD127:negative; Ideal exclusion: CD16:negative; Ideal exclusion: (CD15:negative OR CD66B:negative); Ideal exclusion: (HLA-DR:not:positive OR CD11C:not:high); Ideal exclusion: CD123:negative; Required phenotypic markers: CD45:positive; Required phenotypic markers: (CD38:low OR CD38:negative); Required phenotypic markers: IGA:negative; Required phenotypic markers: IGG:negative.
 
 Untested cl markers: CD138; CD27L; CD3E.
 
@@ -926,13 +926,15 @@ Proposed skos:exactMatch to CL:0000789 (alpha-beta T cell).
 OAK-verified; marker scoring returned unrelated myeloid terms.
 
 Uncertain proposal: no.
-Marker evidence: no_marker_support.
+Marker evidence: partial_support.
 Curator evidence: not recorded.
 Current sheet mapping: not_recorded .
 Lexical evidence: Legacy note records OAK verification; no query artifact retained..
 Literature evidence: see legacy narrative; no structured evidence recorded.
 
-Gaps: Required exclusion: (CD14:negative OR CD33:negative OR CD64:negative); Required exclusion: (CD19:negative OR CD20:negative); Required exclusion: CD123:negative; Ideal exclusion: (HLA-DR:not:positive OR CD11C:not:high); Ideal exclusion: (CD15:negative OR CD66B:negative); Ideal exclusion: CD16:negative; Required phenotypic markers: CD45:positive; Required phenotypic markers: CD3:positive; Required phenotypic markers: (TCRAB:positive OR TCRGD:negative).
+Matched: Required phenotypic markers: (TCRAB:positive OR TCRGD:negative) [direct].
+
+Gaps: Required exclusion: (CD14:negative OR CD33:negative OR CD64:negative); Required exclusion: (CD19:negative OR CD20:negative); Required exclusion: CD123:negative; Ideal exclusion: (HLA-DR:not:positive OR CD11C:not:high); Ideal exclusion: (CD15:negative OR CD66B:negative); Ideal exclusion: CD16:negative; Required phenotypic markers: CD45:positive; Required phenotypic markers: CD3:positive.
 
 
 ## SOULCAP:SC000061 — gamma/delta T cell
@@ -942,13 +944,15 @@ Proposed skos:exactMatch to CL:0000798 (gamma-delta T cell).
 OAK-verified; marker scoring returned unrelated myeloid terms.
 
 Uncertain proposal: no.
-Marker evidence: no_marker_support.
+Marker evidence: partial_support.
 Curator evidence: not recorded.
 Current sheet mapping: not_recorded .
 Lexical evidence: Legacy note records OAK verification; no query artifact retained..
 Literature evidence: see legacy narrative; no structured evidence recorded.
 
-Gaps: Required exclusion: (CD14:negative OR CD33:negative OR CD64:negative); Required exclusion: (CD19:negative OR CD20:negative); Required exclusion: CD123:negative; Ideal exclusion: (HLA-DR:not:positive OR CD11C:not:high); Ideal exclusion: (CD15:negative OR CD66B:negative); Ideal exclusion: CD16:negative; Required phenotypic markers: CD45:positive; Required phenotypic markers: CD3:positive; Required phenotypic markers: (TCRAB:negative OR TCRGD:positive).
+Matched: Required phenotypic markers: (TCRAB:negative OR TCRGD:positive) [direct].
+
+Gaps: Required exclusion: (CD14:negative OR CD33:negative OR CD64:negative); Required exclusion: (CD19:negative OR CD20:negative); Required exclusion: CD123:negative; Ideal exclusion: (HLA-DR:not:positive OR CD11C:not:high); Ideal exclusion: (CD15:negative OR CD66B:negative); Ideal exclusion: CD16:negative; Required phenotypic markers: CD45:positive; Required phenotypic markers: CD3:positive.
 
 
 ## SOULCAP:SC000059 — Invariant Natural Killer T cell
@@ -996,9 +1000,9 @@ Current sheet mapping: not_recorded .
 Lexical evidence: Legacy note records OAK verification; no query artifact retained..
 Literature evidence: see legacy narrative; no structured evidence recorded.
 
-Matched: Required phenotypic markers: CD4:positive [direct]; Required phenotypic markers: CD8:negative [direct].
+Matched: Required phenotypic markers: (TCRAB:positive OR TCRGD:negative) [inferred]; Required phenotypic markers: CD4:positive [direct]; Required phenotypic markers: CD8:negative [direct].
 
-Gaps: Required exclusion: (CD14:negative OR CD33:negative OR CD64:negative); Required exclusion: (CD19:negative OR CD20:negative); Required exclusion: CD123:negative; Ideal exclusion: (HLA-DR:not:positive OR CD11C:not:high); Ideal exclusion: (CD15:negative OR CD66B:negative); Ideal exclusion: CD16:negative; Required phenotypic markers: CD45:positive; Required phenotypic markers: CD3:positive; Required phenotypic markers: (TCRAB:positive OR TCRGD:negative).
+Gaps: Required exclusion: (CD14:negative OR CD33:negative OR CD64:negative); Required exclusion: (CD19:negative OR CD20:negative); Required exclusion: CD123:negative; Ideal exclusion: (HLA-DR:not:positive OR CD11C:not:high); Ideal exclusion: (CD15:negative OR CD66B:negative); Ideal exclusion: CD16:negative; Required phenotypic markers: CD45:positive; Required phenotypic markers: CD3:positive.
 
 
 ## SOULCAP:SC000067 — CD8+ alpha/beta T cell
@@ -1014,9 +1018,9 @@ Current sheet mapping: not_recorded .
 Lexical evidence: Legacy note records OAK verification; no query artifact retained..
 Literature evidence: see legacy narrative; no structured evidence recorded.
 
-Matched: Required phenotypic markers: CD4:negative [direct]; Required phenotypic markers: CD8:positive [direct].
+Matched: Required phenotypic markers: (TCRAB:positive OR TCRGD:negative) [inferred]; Required phenotypic markers: CD4:negative [direct]; Required phenotypic markers: CD8:positive [direct].
 
-Gaps: Required exclusion: (CD14:negative OR CD33:negative OR CD64:negative); Required exclusion: (CD19:negative OR CD20:negative); Required exclusion: CD123:negative; Ideal exclusion: (HLA-DR:not:positive OR CD11C:not:high); Ideal exclusion: (CD15:negative OR CD66B:negative); Ideal exclusion: CD16:negative; Required phenotypic markers: CD45:positive; Required phenotypic markers: CD3:positive; Required phenotypic markers: (TCRAB:positive OR TCRGD:negative).
+Gaps: Required exclusion: (CD14:negative OR CD33:negative OR CD64:negative); Required exclusion: (CD19:negative OR CD20:negative); Required exclusion: CD123:negative; Ideal exclusion: (HLA-DR:not:positive OR CD11C:not:high); Ideal exclusion: (CD15:negative OR CD66B:negative); Ideal exclusion: CD16:negative; Required phenotypic markers: CD45:positive; Required phenotypic markers: CD3:positive.
 
 Untested cl markers: CD8A.
 
@@ -1034,9 +1038,9 @@ Current sheet mapping: not_recorded .
 Lexical evidence: Legacy note records OAK verification; no query artifact retained..
 Literature evidence: see legacy narrative; no structured evidence recorded.
 
-Matched: Required phenotypic markers: CD4:negative [direct]; Required phenotypic markers: CD8:negative [direct].
+Matched: Required phenotypic markers: (TCRAB:negative OR TCRGD:positive) [inferred]; Required phenotypic markers: CD4:negative [direct]; Required phenotypic markers: CD8:negative [direct].
 
-Gaps: Required exclusion: (CD14:negative OR CD33:negative OR CD64:negative); Required exclusion: (CD19:negative OR CD20:negative); Required exclusion: CD123:negative; Ideal exclusion: (HLA-DR:not:positive OR CD11C:not:high); Ideal exclusion: (CD15:negative OR CD66B:negative); Ideal exclusion: CD16:negative; Required phenotypic markers: CD45:positive; Required phenotypic markers: CD3:positive; Required phenotypic markers: (TCRAB:negative OR TCRGD:positive).
+Gaps: Required exclusion: (CD14:negative OR CD33:negative OR CD64:negative); Required exclusion: (CD19:negative OR CD20:negative); Required exclusion: CD123:negative; Ideal exclusion: (HLA-DR:not:positive OR CD11C:not:high); Ideal exclusion: (CD15:negative OR CD66B:negative); Ideal exclusion: CD16:negative; Required phenotypic markers: CD45:positive; Required phenotypic markers: CD3:positive.
 
 Untested cl markers: CD8A.
 
@@ -1058,6 +1062,8 @@ Matched: Required phenotypic markers: CD4:positive [direct]; Required phenotypic
 
 Gaps: Required exclusion: (CD14:negative OR CD33:negative OR CD64:negative); Required exclusion: (CD19:negative OR CD20:negative); Required exclusion: CD123:negative; Ideal exclusion: (HLA-DR:not:positive OR CD11C:not:high); Ideal exclusion: (CD15:negative OR CD66B:negative); Ideal exclusion: CD16:negative; Required phenotypic markers: CD45:positive; Required phenotypic markers: CD3:positive.
 
+Untested cl markers: TCRAB.
+
 
 ## SOULCAP:SC000063 — alpha/beta and gamma/delta CD8+ T cells
 
@@ -1076,7 +1082,7 @@ Matched: Required phenotypic markers: CD4:negative [direct]; Required phenotypic
 
 Gaps: Required exclusion: (CD14:negative OR CD33:negative OR CD64:negative); Required exclusion: (CD19:negative OR CD20:negative); Required exclusion: CD123:negative; Ideal exclusion: (HLA-DR:not:positive OR CD11C:not:high); Ideal exclusion: (CD15:negative OR CD66B:negative); Ideal exclusion: CD16:negative; Required phenotypic markers: CD45:positive; Required phenotypic markers: CD3:positive.
 
-Untested cl markers: CD8A.
+Untested cl markers: CD8A; TCRAB.
 
 
 ## SOULCAP:SC000064 — alpha/beta and gamma/delta CD4+ and CD8+ T cells
@@ -1093,6 +1099,8 @@ Lexical evidence: not recorded.
 Literature evidence: see legacy narrative; no structured evidence recorded.
 
 Gaps: Required exclusion: (CD14:negative OR CD33:negative OR CD64:negative); Required exclusion: (CD19:negative OR CD20:negative); Required exclusion: CD123:negative; Ideal exclusion: (HLA-DR:not:positive OR CD11C:not:high); Ideal exclusion: (CD15:negative OR CD66B:negative); Ideal exclusion: CD16:negative; Required phenotypic markers: CD45:positive; Required phenotypic markers: CD3:positive; Required phenotypic markers: CD4:positive; Required phenotypic markers: CD8:positive.
+
+Untested cl markers: TCRAB.
 
 
 ## SOULCAP:SC000065 — alpha/beta and gamma/delta CD4- and CD8- T cells
@@ -1118,13 +1126,15 @@ Proposed skos:broadMatch to CL:0000789 (alpha-beta T cell).
 No CD4+CD8+ double-positive alpha-beta term found.
 
 Uncertain proposal: yes.
-Marker evidence: no_marker_support.
+Marker evidence: partial_support.
 Curator evidence: not recorded.
 Current sheet mapping: not_recorded .
 Lexical evidence: not recorded.
 Literature evidence: see legacy narrative; no structured evidence recorded.
 
-Gaps: Required exclusion: (CD14:negative OR CD33:negative OR CD64:negative); Required exclusion: (CD19:negative OR CD20:negative); Required exclusion: CD123:negative; Ideal exclusion: (HLA-DR:not:positive OR CD11C:not:high); Ideal exclusion: (CD15:negative OR CD66B:negative); Ideal exclusion: CD16:negative; Required phenotypic markers: CD45:positive; Required phenotypic markers: CD3:positive; Required phenotypic markers: (TCRAB:positive OR TCRGD:negative); Required phenotypic markers: CD4:positive; Required phenotypic markers: CD8:positive.
+Matched: Required phenotypic markers: (TCRAB:positive OR TCRGD:negative) [direct].
+
+Gaps: Required exclusion: (CD14:negative OR CD33:negative OR CD64:negative); Required exclusion: (CD19:negative OR CD20:negative); Required exclusion: CD123:negative; Ideal exclusion: (HLA-DR:not:positive OR CD11C:not:high); Ideal exclusion: (CD15:negative OR CD66B:negative); Ideal exclusion: CD16:negative; Required phenotypic markers: CD45:positive; Required phenotypic markers: CD3:positive; Required phenotypic markers: CD4:positive; Required phenotypic markers: CD8:positive.
 
 
 ## SOULCAP:SC000069 — CD4- and CD8- alpha/beta T cell
@@ -1134,13 +1144,15 @@ Proposed skos:broadMatch to CL:0000789 (alpha-beta T cell).
 Only CL:0002489 'double negative thymocyte' found — wrong tissue/maturity stage for a blood/PBMC panel.
 
 Uncertain proposal: yes.
-Marker evidence: no_marker_support.
+Marker evidence: partial_support.
 Curator evidence: not recorded.
 Current sheet mapping: not_recorded .
 Lexical evidence: not recorded.
 Literature evidence: see legacy narrative; no structured evidence recorded.
 
-Gaps: Required exclusion: (CD14:negative OR CD33:negative OR CD64:negative); Required exclusion: (CD19:negative OR CD20:negative); Required exclusion: CD123:negative; Ideal exclusion: (HLA-DR:not:positive OR CD11C:not:high); Ideal exclusion: (CD15:negative OR CD66B:negative); Ideal exclusion: CD16:negative; Required phenotypic markers: CD45:positive; Required phenotypic markers: CD3:positive; Required phenotypic markers: (TCRAB:positive OR TCRGD:negative); Required phenotypic markers: CD4:negative; Required phenotypic markers: CD8:negative.
+Matched: Required phenotypic markers: (TCRAB:positive OR TCRGD:negative) [direct].
+
+Gaps: Required exclusion: (CD14:negative OR CD33:negative OR CD64:negative); Required exclusion: (CD19:negative OR CD20:negative); Required exclusion: CD123:negative; Ideal exclusion: (HLA-DR:not:positive OR CD11C:not:high); Ideal exclusion: (CD15:negative OR CD66B:negative); Ideal exclusion: CD16:negative; Required phenotypic markers: CD45:positive; Required phenotypic markers: CD3:positive; Required phenotypic markers: CD4:negative; Required phenotypic markers: CD8:negative.
 
 
 ## SOULCAP:SC000070 — CD4+ gamma/delta T cell
@@ -1150,13 +1162,15 @@ Proposed skos:broadMatch to CL:0000798 (gamma-delta T cell).
 CD4+ gamma-delta T cells are atypical/rare; no CL term found.
 
 Uncertain proposal: yes.
-Marker evidence: no_marker_support.
+Marker evidence: partial_support.
 Curator evidence: not recorded.
 Current sheet mapping: not_recorded .
 Lexical evidence: not recorded.
 Literature evidence: see legacy narrative; no structured evidence recorded.
 
-Gaps: Required exclusion: (CD14:negative OR CD33:negative OR CD64:negative); Required exclusion: (CD19:negative OR CD20:negative); Required exclusion: CD123:negative; Ideal exclusion: (HLA-DR:not:positive OR CD11C:not:high); Ideal exclusion: (CD15:negative OR CD66B:negative); Ideal exclusion: CD16:negative; Required phenotypic markers: CD45:positive; Required phenotypic markers: CD3:positive; Required phenotypic markers: (TCRAB:negative OR TCRGD:positive); Required phenotypic markers: CD4:positive; Required phenotypic markers: CD8:negative.
+Matched: Required phenotypic markers: (TCRAB:negative OR TCRGD:positive) [direct].
+
+Gaps: Required exclusion: (CD14:negative OR CD33:negative OR CD64:negative); Required exclusion: (CD19:negative OR CD20:negative); Required exclusion: CD123:negative; Ideal exclusion: (HLA-DR:not:positive OR CD11C:not:high); Ideal exclusion: (CD15:negative OR CD66B:negative); Ideal exclusion: CD16:negative; Required phenotypic markers: CD45:positive; Required phenotypic markers: CD3:positive; Required phenotypic markers: CD4:positive; Required phenotypic markers: CD8:negative.
 
 
 ## SOULCAP:SC000071 — CD8+ gamma/delta T cell
@@ -1166,13 +1180,15 @@ Proposed skos:broadMatch to CL:0000798 (gamma-delta T cell).
 No CD8+-specific gamma-delta CL term found.
 
 Uncertain proposal: yes.
-Marker evidence: no_marker_support.
+Marker evidence: partial_support.
 Curator evidence: not recorded.
 Current sheet mapping: not_recorded .
 Lexical evidence: not recorded.
 Literature evidence: see legacy narrative; no structured evidence recorded.
 
-Gaps: Required exclusion: (CD14:negative OR CD33:negative OR CD64:negative); Required exclusion: (CD19:negative OR CD20:negative); Required exclusion: CD123:negative; Ideal exclusion: (HLA-DR:not:positive OR CD11C:not:high); Ideal exclusion: (CD15:negative OR CD66B:negative); Ideal exclusion: CD16:negative; Required phenotypic markers: CD45:positive; Required phenotypic markers: CD3:positive; Required phenotypic markers: (TCRAB:negative OR TCRGD:positive); Required phenotypic markers: CD4:negative; Required phenotypic markers: CD8:positive.
+Matched: Required phenotypic markers: (TCRAB:negative OR TCRGD:positive) [direct].
+
+Gaps: Required exclusion: (CD14:negative OR CD33:negative OR CD64:negative); Required exclusion: (CD19:negative OR CD20:negative); Required exclusion: CD123:negative; Ideal exclusion: (HLA-DR:not:positive OR CD11C:not:high); Ideal exclusion: (CD15:negative OR CD66B:negative); Ideal exclusion: CD16:negative; Required phenotypic markers: CD45:positive; Required phenotypic markers: CD3:positive; Required phenotypic markers: CD4:negative; Required phenotypic markers: CD8:positive.
 
 
 ## SOULCAP:SC000072 — CD4+/CD8+ gamma/delta T cell
@@ -1182,13 +1198,15 @@ Proposed skos:broadMatch to CL:0000798 (gamma-delta T cell).
 No CD4+CD8+ double-positive gamma-delta term found.
 
 Uncertain proposal: yes.
-Marker evidence: no_marker_support.
+Marker evidence: partial_support.
 Curator evidence: not recorded.
 Current sheet mapping: not_recorded .
 Lexical evidence: not recorded.
 Literature evidence: see legacy narrative; no structured evidence recorded.
 
-Gaps: Required exclusion: (CD14:negative OR CD33:negative OR CD64:negative); Required exclusion: (CD19:negative OR CD20:negative); Required exclusion: CD123:negative; Ideal exclusion: (HLA-DR:not:positive OR CD11C:not:high); Ideal exclusion: (CD15:negative OR CD66B:negative); Ideal exclusion: CD16:negative; Required phenotypic markers: CD45:positive; Required phenotypic markers: CD3:positive; Required phenotypic markers: (TCRAB:negative OR TCRGD:positive); Required phenotypic markers: CD4:positive; Required phenotypic markers: CD8:positive.
+Matched: Required phenotypic markers: (TCRAB:negative OR TCRGD:positive) [direct].
+
+Gaps: Required exclusion: (CD14:negative OR CD33:negative OR CD64:negative); Required exclusion: (CD19:negative OR CD20:negative); Required exclusion: CD123:negative; Ideal exclusion: (HLA-DR:not:positive OR CD11C:not:high); Ideal exclusion: (CD15:negative OR CD66B:negative); Ideal exclusion: CD16:negative; Required phenotypic markers: CD45:positive; Required phenotypic markers: CD3:positive; Required phenotypic markers: CD4:positive; Required phenotypic markers: CD8:positive.
 
 
 ## SOULCAP:SC000046 — CD56+ T cell
@@ -1208,6 +1226,8 @@ Matched: Required phenotypic markers: CD56:positive [direct].
 
 Gaps: Required exclusion: (CD14:negative OR CD33:negative OR CD64:negative); Required exclusion: (CD19:negative OR CD20:negative); Required exclusion: CD123:negative; Ideal exclusion: (HLA-DR:not:positive OR CD11C:not:high); Ideal exclusion: (CD15:negative OR CD66B:negative); Ideal exclusion: CD16:negative; Required phenotypic markers: CD45:positive; Required phenotypic markers: CD3:positive.
 
+Untested cl markers: TCRAB.
+
 
 ## SOULCAP:SC000047 — CD56+ CD4 T cell
 
@@ -1225,6 +1245,8 @@ Literature evidence: see legacy narrative; no structured evidence recorded.
 Matched: Required phenotypic markers: CD56:positive [direct].
 
 Gaps: Required exclusion: (CD14:negative OR CD33:negative OR CD64:negative); Required exclusion: (CD19:negative OR CD20:negative); Required exclusion: CD123:negative; Ideal exclusion: (HLA-DR:not:positive OR CD11C:not:high); Ideal exclusion: (CD15:negative OR CD66B:negative); Ideal exclusion: CD16:negative; Required phenotypic markers: CD45:positive; Required phenotypic markers: CD3:positive; Required phenotypic markers: CD4:positive; Required phenotypic markers: CD8:positive.
+
+Untested cl markers: TCRAB.
 
 
 ## SOULCAP:SC000048 — CD56+ CD8 T cell
@@ -1244,6 +1266,8 @@ Matched: Required phenotypic markers: CD56:positive [direct].
 
 Gaps: Required exclusion: (CD14:negative OR CD33:negative OR CD64:negative); Required exclusion: (CD19:negative OR CD20:negative); Required exclusion: CD123:negative; Ideal exclusion: (HLA-DR:not:positive OR CD11C:not:high); Ideal exclusion: (CD15:negative OR CD66B:negative); Ideal exclusion: CD16:negative; Required phenotypic markers: CD45:positive; Required phenotypic markers: CD3:positive; Required phenotypic markers: CD4:negative; Required phenotypic markers: CD8:positive.
 
+Untested cl markers: TCRAB.
+
 
 ## SOULCAP:SC000049 — CD56+ alpha/beta T cell
 
@@ -1258,9 +1282,9 @@ Current sheet mapping: not_recorded .
 Lexical evidence: not recorded.
 Literature evidence: see legacy narrative; no structured evidence recorded.
 
-Matched: Required phenotypic markers: CD56:positive [direct].
+Matched: Required phenotypic markers: (TCRAB:positive OR TCRGD:negative) [inferred]; Required phenotypic markers: CD56:positive [direct].
 
-Gaps: Required exclusion: (CD14:negative OR CD33:negative OR CD64:negative); Required exclusion: (CD19:negative OR CD20:negative); Required exclusion: CD123:negative; Ideal exclusion: (HLA-DR:not:positive OR CD11C:not:high); Ideal exclusion: (CD15:negative OR CD66B:negative); Ideal exclusion: CD16:negative; Required phenotypic markers: CD45:positive; Required phenotypic markers: CD3:positive; Required phenotypic markers: (TCRAB:positive OR TCRGD:negative).
+Gaps: Required exclusion: (CD14:negative OR CD33:negative OR CD64:negative); Required exclusion: (CD19:negative OR CD20:negative); Required exclusion: CD123:negative; Ideal exclusion: (HLA-DR:not:positive OR CD11C:not:high); Ideal exclusion: (CD15:negative OR CD66B:negative); Ideal exclusion: CD16:negative; Required phenotypic markers: CD45:positive; Required phenotypic markers: CD3:positive.
 
 
 ## SOULCAP:SC000050 — CD56+ CD4+ alpha/beta T cell
@@ -1276,9 +1300,9 @@ Current sheet mapping: not_recorded .
 Lexical evidence: not recorded.
 Literature evidence: see legacy narrative; no structured evidence recorded.
 
-Matched: Required phenotypic markers: CD56:positive [direct].
+Matched: Required phenotypic markers: (TCRAB:positive OR TCRGD:negative) [inferred]; Required phenotypic markers: CD56:positive [direct].
 
-Gaps: Required exclusion: (CD14:negative OR CD33:negative OR CD64:negative); Required exclusion: (CD19:negative OR CD20:negative); Required exclusion: CD123:negative; Ideal exclusion: (HLA-DR:not:positive OR CD11C:not:high); Ideal exclusion: (CD15:negative OR CD66B:negative); Ideal exclusion: CD16:negative; Required phenotypic markers: CD45:positive; Required phenotypic markers: CD3:positive; Required phenotypic markers: (TCRAB:positive OR TCRGD:negative); Required phenotypic markers: CD4:positive; Required phenotypic markers: CD8:negative.
+Gaps: Required exclusion: (CD14:negative OR CD33:negative OR CD64:negative); Required exclusion: (CD19:negative OR CD20:negative); Required exclusion: CD123:negative; Ideal exclusion: (HLA-DR:not:positive OR CD11C:not:high); Ideal exclusion: (CD15:negative OR CD66B:negative); Ideal exclusion: CD16:negative; Required phenotypic markers: CD45:positive; Required phenotypic markers: CD3:positive; Required phenotypic markers: CD4:positive; Required phenotypic markers: CD8:negative.
 
 
 ## SOULCAP:SC000051 — CD56+ CD8+ alpha/beta T cell
@@ -1294,9 +1318,9 @@ Current sheet mapping: not_recorded .
 Lexical evidence: not recorded.
 Literature evidence: see legacy narrative; no structured evidence recorded.
 
-Matched: Required phenotypic markers: CD56:positive [direct].
+Matched: Required phenotypic markers: (TCRAB:positive OR TCRGD:negative) [inferred]; Required phenotypic markers: CD56:positive [direct].
 
-Gaps: Required exclusion: (CD14:negative OR CD33:negative OR CD64:negative); Required exclusion: (CD19:negative OR CD20:negative); Required exclusion: CD123:negative; Ideal exclusion: (HLA-DR:not:positive OR CD11C:not:high); Ideal exclusion: (CD15:negative OR CD66B:negative); Ideal exclusion: CD16:negative; Required phenotypic markers: CD45:positive; Required phenotypic markers: CD3:positive; Required phenotypic markers: (TCRAB:positive OR TCRGD:negative); Required phenotypic markers: CD4:negative; Required phenotypic markers: CD8:positive.
+Gaps: Required exclusion: (CD14:negative OR CD33:negative OR CD64:negative); Required exclusion: (CD19:negative OR CD20:negative); Required exclusion: CD123:negative; Ideal exclusion: (HLA-DR:not:positive OR CD11C:not:high); Ideal exclusion: (CD15:negative OR CD66B:negative); Ideal exclusion: CD16:negative; Required phenotypic markers: CD45:positive; Required phenotypic markers: CD3:positive; Required phenotypic markers: CD4:negative; Required phenotypic markers: CD8:positive.
 
 
 ## SOULCAP:SC000052 — CD56+ CD4+/CD8+ alpha/beta T cell
@@ -1312,9 +1336,9 @@ Current sheet mapping: not_recorded .
 Lexical evidence: not recorded.
 Literature evidence: see legacy narrative; no structured evidence recorded.
 
-Matched: Required phenotypic markers: CD56:positive [direct].
+Matched: Required phenotypic markers: (TCRAB:positive OR TCRGD:negative) [inferred]; Required phenotypic markers: CD56:positive [direct].
 
-Gaps: Required exclusion: (CD14:negative OR CD33:negative OR CD64:negative); Required exclusion: (CD19:negative OR CD20:negative); Required exclusion: CD123:negative; Ideal exclusion: (HLA-DR:not:positive OR CD11C:not:high); Ideal exclusion: (CD15:negative OR CD66B:negative); Ideal exclusion: CD16:negative; Required phenotypic markers: CD45:positive; Required phenotypic markers: CD3:positive; Required phenotypic markers: (TCRAB:positive OR TCRGD:negative); Required phenotypic markers: CD4:positive; Required phenotypic markers: CD8:positive.
+Gaps: Required exclusion: (CD14:negative OR CD33:negative OR CD64:negative); Required exclusion: (CD19:negative OR CD20:negative); Required exclusion: CD123:negative; Ideal exclusion: (HLA-DR:not:positive OR CD11C:not:high); Ideal exclusion: (CD15:negative OR CD66B:negative); Ideal exclusion: CD16:negative; Required phenotypic markers: CD45:positive; Required phenotypic markers: CD3:positive; Required phenotypic markers: CD4:positive; Required phenotypic markers: CD8:positive.
 
 
 ## SOULCAP:SC000053 — CD56+ CD4-/CD8- alpha/beta T cell
@@ -1330,9 +1354,9 @@ Current sheet mapping: not_recorded .
 Lexical evidence: not recorded.
 Literature evidence: see legacy narrative; no structured evidence recorded.
 
-Matched: Required phenotypic markers: CD56:positive [direct].
+Matched: Required phenotypic markers: (TCRAB:positive OR TCRGD:negative) [inferred]; Required phenotypic markers: CD56:positive [direct].
 
-Gaps: Required exclusion: (CD14:negative OR CD33:negative OR CD64:negative); Required exclusion: (CD19:negative OR CD20:negative); Required exclusion: CD123:negative; Ideal exclusion: (HLA-DR:not:positive OR CD11C:not:high); Ideal exclusion: (CD15:negative OR CD66B:negative); Ideal exclusion: CD16:negative; Required phenotypic markers: CD45:positive; Required phenotypic markers: CD3:positive; Required phenotypic markers: (TCRAB:positive OR TCRGD:negative); Required phenotypic markers: CD4:negative; Required phenotypic markers: CD8:negative.
+Gaps: Required exclusion: (CD14:negative OR CD33:negative OR CD64:negative); Required exclusion: (CD19:negative OR CD20:negative); Required exclusion: CD123:negative; Ideal exclusion: (HLA-DR:not:positive OR CD11C:not:high); Ideal exclusion: (CD15:negative OR CD66B:negative); Ideal exclusion: CD16:negative; Required phenotypic markers: CD45:positive; Required phenotypic markers: CD3:positive; Required phenotypic markers: CD4:negative; Required phenotypic markers: CD8:negative.
 
 
 ## SOULCAP:SC000054 — CD56+ gamma/delta T cell
@@ -1458,7 +1482,7 @@ Literature evidence: see legacy narrative; no structured evidence recorded.
 
 Gaps: Required exclusion: (CD14:negative OR CD33:negative OR CD64:negative); Required exclusion: (CD19:negative OR CD20:negative); Required exclusion: CD123:negative; Ideal exclusion: (HLA-DR:not:positive OR CD11C:not:high); Ideal exclusion: (CD15:negative OR CD66B:negative); Ideal exclusion: CD16:negative.
 
-Untested cl markers: CD127; CD197; CD25; CD4; CD44; CD45; CD45RA; CD62; CD62L; CD8; CDW127; CDW197; CDW44.
+Untested cl markers: CD127; CD197; CD25; CD4; CD44; CD45; CD45RA; CD62; CD62L; CD8; CDW127; CDW197; CDW44; TCRAB.
 
 
 ## SOULCAP:SC000092 — CD8+ naive alpha/beta T cell
@@ -1476,7 +1500,7 @@ Literature evidence: see legacy narrative; no structured evidence recorded.
 
 Gaps: Required exclusion: (CD14:negative OR CD33:negative OR CD64:negative); Required exclusion: (CD19:negative OR CD20:negative); Required exclusion: CD123:negative; Ideal exclusion: (HLA-DR:not:positive OR CD11C:not:high); Ideal exclusion: (CD15:negative OR CD66B:negative); Ideal exclusion: CD16:negative.
 
-Untested cl markers: CD127; CD197; CD25; CD4; CD44; CD45; CD45RA; CD62; CD62L; CD8; CD8A; CDW127; CDW197; CDW44.
+Untested cl markers: CD127; CD197; CD25; CD4; CD44; CD45; CD45RA; CD62; CD62L; CD8; CD8A; CDW127; CDW197; CDW44; TCRAB.
 
 
 ## SOULCAP:SC000082 — CD4+ central memory alpha/beta T cell
@@ -1494,7 +1518,7 @@ Literature evidence: see legacy narrative; no structured evidence recorded.
 
 Gaps: Required exclusion: (CD14:negative OR CD33:negative OR CD64:negative); Required exclusion: (CD19:negative OR CD20:negative); Required exclusion: CD123:negative; Ideal exclusion: (HLA-DR:not:positive OR CD11C:not:high); Ideal exclusion: (CD15:negative OR CD66B:negative); Ideal exclusion: CD16:negative.
 
-Untested cl markers: CD127; CD197; CD25; CD4; CD45; CD45RA; CD45RO; CD8; CDW127; CDW197.
+Untested cl markers: CD127; CD197; CD25; CD4; CD45; CD45RA; CD45RO; CD8; CDW127; CDW197; TCRAB.
 
 
 ## SOULCAP:SC000085 — CD8+ central memory alpha/beta T cell
@@ -1512,7 +1536,7 @@ Literature evidence: see legacy narrative; no structured evidence recorded.
 
 Gaps: Required exclusion: (CD14:negative OR CD33:negative OR CD64:negative); Required exclusion: (CD19:negative OR CD20:negative); Required exclusion: CD123:negative; Ideal exclusion: (HLA-DR:not:positive OR CD11C:not:high); Ideal exclusion: (CD15:negative OR CD66B:negative); Ideal exclusion: CD16:negative.
 
-Untested cl markers: CD127; CD197; CD25; CD4; CD45; CD45RA; CD45RO; CD8; CD8A; CDW127; CDW197.
+Untested cl markers: CD127; CD197; CD25; CD4; CD45; CD45RA; CD45RO; CD8; CD8A; CDW127; CDW197; TCRAB.
 
 
 ## SOULCAP:SC000096 — CD4+ effector memory alpha/beta T cell
@@ -1530,7 +1554,7 @@ Literature evidence: see legacy narrative; no structured evidence recorded.
 
 Gaps: Required exclusion: (CD14:negative OR CD33:negative OR CD64:negative); Required exclusion: (CD19:negative OR CD20:negative); Required exclusion: CD123:negative; Ideal exclusion: (HLA-DR:not:positive OR CD11C:not:high); Ideal exclusion: (CD15:negative OR CD66B:negative); Ideal exclusion: CD16:negative.
 
-Untested cl markers: CD127; CD197; CD25; CD4; CD45; CD45RA; CD45RO; CD8; CDW127; CDW197.
+Untested cl markers: CD127; CD197; CD25; CD4; CD45; CD45RA; CD45RO; CD8; CDW127; CDW197; TCRAB.
 
 
 ## SOULCAP:SC000099 — CD8+ effector memory alpha/beta T cell
@@ -1548,7 +1572,7 @@ Literature evidence: see legacy narrative; no structured evidence recorded.
 
 Gaps: Required exclusion: (CD14:negative OR CD33:negative OR CD64:negative); Required exclusion: (CD19:negative OR CD20:negative); Required exclusion: CD123:negative; Ideal exclusion: (HLA-DR:not:positive OR CD11C:not:high); Ideal exclusion: (CD15:negative OR CD66B:negative); Ideal exclusion: CD16:negative.
 
-Untested cl markers: CD127; CD197; CD25; CD4; CD45; CD45RA; CD45RO; CD8; CD8A; CDW127; CDW197.
+Untested cl markers: CD127; CD197; CD25; CD4; CD45; CD45RA; CD45RO; CD8; CD8A; CDW127; CDW197; TCRAB.
 
 
 ## SOULCAP:SC000103 — CD4+ CD45RA+ effector memory alpha/beta T cell
@@ -1565,4 +1589,6 @@ Lexical evidence: Legacy note records OAK verification; no query artifact retain
 Literature evidence: see legacy narrative; no structured evidence recorded.
 
 Gaps: Required exclusion: (CD14:negative OR CD33:negative OR CD64:negative); Required exclusion: (CD19:negative OR CD20:negative); Required exclusion: CD123:negative; Ideal exclusion: (HLA-DR:not:positive OR CD11C:not:high); Ideal exclusion: (CD15:negative OR CD66B:negative); Ideal exclusion: CD16:negative.
+
+Untested cl markers: TCRAB.
 

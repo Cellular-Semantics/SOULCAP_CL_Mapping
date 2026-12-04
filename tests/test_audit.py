@@ -509,3 +509,26 @@ def test_missing_species_table_reports_unavailable(snapshot):
     data = audit.build_audit(snapshot, NOW)
     assert data["summary"]["species_human_statuses"] is None
     assert data["species_support"] == []
+
+
+def test_manifest_metadata_blocks_are_not_treated_as_paths(snapshot):
+    save_manifest(snapshot)
+    path = snapshot / audit.INPUTS["manifest"]
+    values = json.loads(path.read_text())
+    values["ontology_versions"] = {"cl": "unrecorded", "pro": "unrecorded"}
+    path.write_text(json.dumps(values))
+    data = audit.build_audit(snapshot, NOW)
+    assert data["provenance"]["export_inputs"] == "match"
+
+
+def test_deterministic_mode_drops_clock_and_mtime(snapshot, monkeypatch):
+    monkeypatch.delenv("SOURCE_DATE_EPOCH", raising=False)
+    monkeypatch.setenv("SOULCAP_DETERMINISTIC", "1")
+    data = audit.build_audit(snapshot, NOW)
+    assert data["generated_utc"] == "not recorded (deterministic rebuild)"
+    assert data["provenance"]["ontology_age_days"] is None
+    assert all("modified_utc" not in item for item in data["inputs"])
+    monkeypatch.delenv("SOULCAP_DETERMINISTIC")
+    data = audit.build_audit(snapshot, NOW)
+    assert data["generated_utc"] == NOW.isoformat()
+    assert any("modified_utc" in item for item in data["inputs"])

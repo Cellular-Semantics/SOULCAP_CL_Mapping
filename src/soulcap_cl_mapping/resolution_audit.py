@@ -7,7 +7,6 @@ import csv
 import hashlib
 import json
 from collections import Counter
-from datetime import datetime, timezone
 from pathlib import Path
 
 from soulcap_cl_mapping import (
@@ -16,6 +15,7 @@ from soulcap_cl_mapping import (
     cl_match,
     mapping_evidence,
     marker_resolution,
+    repro,
 )
 
 
@@ -96,8 +96,11 @@ def build_report(root: Path, marker_map: Path) -> dict:
     ] + [marker_map, marker_resolution.policy_path(marker_map)]
     return dict(
         schema_version=1,
-        generated_utc=datetime.now(timezone.utc).isoformat(),
-        inputs={str(p): hashlib.sha256(p.read_bytes()).hexdigest() for p in paths},
+        generated_utc=repro.generated_utc(),
+        inputs={
+            repro.posix_rel(p, root): hashlib.sha256(p.read_bytes()).hexdigest()
+            for p in paths
+        },
         note="Same source and axiom snapshots; no lexical expansion. Counts describe computational evidence, not biological accuracy. Source usage comes from valid cells only.",
         summary={
             "normalized_markers": len(per_marker),

@@ -54,3 +54,47 @@ constraints are separate future matching improvements.
 The SSSOM `comment` contains structured JSON evidence and retained provenance.
 All exports remain proposals. The generated Markdown is a readable view of
 the same rows, not a second decision source.
+
+## Provenance columns
+
+The last six columns of `curated_mappings.tsv` record who made each mapping,
+when, with what. `soulcap-sssom` exports them as SSSOM mapping slots.
+
+| Column | SSSOM slot | Content |
+|---|---|---|
+| `mapping_date` | `mapping_date` | Date the mapping was asserted, `YYYY-MM-DD`. |
+| `author_id` | `author_id` | ORCID(s) or other identifying URIs/CURIEs of whoever proposed it, `\|`-separated. |
+| `reviewer_id` | `reviewer_id` | Same, for whoever reviewed and confirmed it. Only a human fills this. |
+| `mapping_tool` | `mapping_tool` | Tool or skill that produced the proposal, e.g. `soulcap-cl-matching`. |
+| `mapping_tool_version` | `mapping_tool_version` | Version of that tool; for a skill, the repo commit. |
+| `ai_model` | `other`, as `ai_model=<model id>` | Model ID when an AI agent proposed the row. SSSOM has no AI-model slot; `other` holds pipe-separated key-value pairs for properties outside the spec. |
+
+Blank means "not recorded", never "none". Only recorded values are exported.
+The loader (`registry.load_mappings`) rejects a `mapping_date` that is not
+`YYYY-MM-DD`. Before this change `soulcap-sssom` stamped every row with
+`mapping_tool: soulcap-sssom`, which names the exporter, not the tool that made
+the decision; the export now carries only what the row records.
+
+### `mapping_date` backfill (4 December 2026)
+
+All 80 rows were backfilled from git history, with nothing guessed:
+
+1. Before the registry existed (until commit `f1e0772`, 11 September 2026) the
+   decisions lived in the Python list `CURATED_MAPPINGS` in
+   `src/soulcap_cl_mapping/sssom_export.py`.
+2. For each row, the history of that file was walked commit by commit; the
+   module was executed at each commit and the list read, and the row's
+   `(abbreviation, cl_id)` pair was looked up. `mapping_date` is the author date
+   (`git log --format=%as`) of the earliest commit in which the pair appears.
+3. A row not found there would have been looked up by `(subject_id, cl_id)` in
+   the history of `mappings/curated_mappings.tsv` itself. None were needed.
+
+All 80 proposals first appear on 2026-07-24. `author_id`, `reviewer_id`,
+`mapping_tool`, `mapping_tool_version` and `ai_model` stay blank: git history
+does not state them unambiguously (commit authors are accounts, not ORCIDs,
+and commits do not record which model proposed a mapping). The date is when a
+proposal first entered the repo, not a review date.
+
+Adding these columns changed the bytes of `curated_mappings.tsv` but not the
+set of subject IDs, so the benchmark reserve partition is unchanged; only the
+file's SHA-256 recorded in `benchmark_reserve.json` was updated (4 December 2026).

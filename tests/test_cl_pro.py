@@ -446,7 +446,7 @@ def test_generate_writes_both_reports(tmp_path):
 def test_main_success(tmp_path, monkeypatch):
     captured = {}
 
-    def fake_generate(reports_dir, query_fn):
+    def fake_generate(reports_dir, query_fn, endpoint=None):
         captured["dir"] = reports_dir
         # Exercise the injected query_fn wiring without hitting the network.
         captured["rows"] = query_fn("anything")

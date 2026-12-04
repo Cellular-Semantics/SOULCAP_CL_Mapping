@@ -108,6 +108,8 @@ def build_cl_index(
     term_cache: Path | None = None,
     *,
     resolver: dict | None = None,
+    go_rows: list[dict] | None = None,
+    go_map: dict[str, set[str]] | None = None,
 ) -> dict[str, dict]:
     """Return ``{cl_id: {label, positive, negative, high, low}}`` from TSV rows.
 
@@ -115,6 +117,11 @@ def build_cl_index(
     separately from plain ``positive``/``negative`` — both still mean the
     marker is *expressed* (just at a given level), so they are never treated
     as equivalent to ``negative`` (marker absent) during scoring.
+
+    *go_rows* (from ``reports/cl_go_relationships.tsv``) and *go_map* (GO CURIE
+    → SOULCAP tokens, from :func:`cl_go.load_go_map`) are opt-in: a CL axiom on
+    a mapped GO complex adds that token to the axiom's sense, with a
+    ``go_complex`` evidence path. Both must be given for either to apply.
     """
     from soulcap_cl_mapping import candidate_index
 
@@ -153,6 +160,8 @@ def build_cl_index(
             )
         if sense in ("positive", "negative", "high", "low", "intermediate"):
             index[cl_id][sense].update(cd_tokens)
+    if go_rows and go_map:
+        _add_go_axioms(index, go_rows, go_map, resolver)
     if term_cache:
         for cl_id, term in candidate_index.load_terms(term_cache).items():
             entry = index.setdefault(
@@ -168,6 +177,48 @@ def build_cl_index(
             if resolver is not None:
                 entry["resolver"] = resolver
     return index
+
+
+_SENSES = ("positive", "negative", "high", "low", "intermediate")
+
+
+def _add_go_axioms(
+    index: dict[str, dict],
+    go_rows: list[dict],
+    go_map: dict[str, set[str]],
+    resolver: dict | None,
+) -> None:
+    """Add mapped GO-complex axioms to *index* in place (see build_cl_index)."""
+    for row in go_rows:
+        tokens = go_map.get(row.get("go", ""), set())
+        sense = row.get("sense", "")
+        if not tokens or sense not in _SENSES:
+            continue
+        if resolver is not None:
+            # Same-token registry aliases only (e.g. a Greek-letter spelling).
+            tokens = tokens | {
+                alias for t in tokens for alias in resolver["aliases"].get(t, ())
+            }
+        entry = index.setdefault(
+            row["cell"],
+            {"label": row.get("cell_label", ""), **{s: set() for s in _SENSES}},
+        )
+        for s in _SENSES:
+            entry.setdefault(s, set())
+        entry[sense].update(tokens)
+        if resolver is not None:
+            entry["resolver"] = resolver
+        entry.setdefault("resolution_evidence", []).append(
+            {
+                "sense": sense,
+                "go": row["go"],
+                "relation": row.get("relation", ""),
+                "asserted": row.get("asserted", ""),
+                "paths": [
+                    {"via": "go_complex", "go": row["go"], "tokens": sorted(tokens)}
+                ],
+            }
+        )
 
 
 # --------------------------------------------------------------------------- #
@@ -734,6 +785,25 @@ def format_result(rank: int, r: dict) -> str:
 # --------------------------------------------------------------------------- #
 # CLI
 # --------------------------------------------------------------------------- #
+def go_inputs(
+    go_tsv: Path | None = None, go_map_path: Path | None = None
+) -> tuple[list[dict], dict[str, set[str]]]:
+    """Load the GO-complex axiom table and the checked token map."""
+    from soulcap_cl_mapping import cl_go
+
+    return (
+        load_tsv(go_tsv or cl_go.DEFAULT_GO_TSV),
+        cl_go.load_go_map(go_map_path or cl_go.DEFAULT_GO_MAP),
+    )
+
+
+def _index_from_args(rows: list[dict], args: argparse.Namespace) -> dict[str, dict]:
+    go_rows, go_map = go_inputs() if args.go_complexes else (None, None)
+    return build_cl_index(
+        rows, args.marker_map, args.term_cache, go_rows=go_rows, go_map=go_map
+    )
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(
         prog="soulcap-match",
@@ -832,6 +902,14 @@ def main(argv: list[str] | None = None) -> int:
         type=Path,
         help="Add candidates from a local CL label/exact-synonym JSON cache",
     )
+    parser.add_argument(
+        "--go-complexes",
+        action=argparse.BooleanOptionalAction,
+        default=True,
+        help="Also match TCR and immunoglobulin tokens to CL's GO-complex axioms "
+        "(reports/cl_go_relationships.tsv via "
+        "marker_mappings/marker_go_complexes.tsv). On by default.",
+    )
     args = parser.parse_args(argv)
 
     if args.batch is None and not any(
@@ -858,7 +936,7 @@ def main(argv: list[str] | None = None) -> int:
         top_n = args.top if args.top is not None else DEFAULT_BATCH_TOP
         try:
             rows = load_tsv(args.tsv)
-            cl_index = build_cl_index(rows, args.marker_map, args.term_cache)
+            cl_index = _index_from_args(rows, args)
             combo_rows = load_marker_combinations(combos_path)
             results = run_batch(
                 combo_rows, cl_index, top_n=top_n, ready_only=args.ready_only
@@ -893,7 +971,7 @@ def main(argv: list[str] | None = None) -> int:
 
     try:
         rows = load_tsv(args.tsv)
-        cl_index = build_cl_index(rows, args.marker_map, args.term_cache)
+        cl_index = _index_from_args(rows, args)
         if args.term_cache:
             from soulcap_cl_mapping.candidate_index import lexical_candidates
 

@@ -7,10 +7,9 @@ import copy
 import csv
 import itertools
 import json
-from datetime import datetime, timezone
 from pathlib import Path
 
-from soulcap_cl_mapping import audit, cl_match, evaluation, marker_resolution
+from soulcap_cl_mapping import audit, cl_match, evaluation, marker_resolution, repro
 
 LEVELS = ("positive", "negative", "high", "low", "intermediate")
 MODES = {"".join(map(str, bits)): bits for bits in itertools.product((0, 1), repeat=3)}
@@ -217,7 +216,7 @@ def build(root: Path) -> dict:
     }
     return dict(
         schema_version=1,
-        generated_utc=datetime.now(timezone.utc).isoformat(),
+        generated_utc=repro.generated_utc(),
         inputs=inputs,
         code_hashes={
             **baseline["matcher"]["source_hashes"],

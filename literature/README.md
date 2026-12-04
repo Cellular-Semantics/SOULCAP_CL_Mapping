@@ -40,7 +40,13 @@ phenotyping in a disease or functional context), `review`, or `atlas`
 as a Review, otherwise `proposed; …` with PubMed's types for reference;
 proposed types still need a curator's check), `source_file`, `source_line`, `section`, `notes`
 (e.g. "Table 1"), `verified`, `verification_note`, `superseded_by` (the
-`evidence_id` of the exact replacement row, if any), `added_on`.
+`evidence_id` of the exact replacement row, if any), `added_on`, and
+`extracted_by`: who or what pulled the quote out of the paper. Use the model ID
+(for example the ID shown in the session header) when an AI agent extracted it,
+or a person's name or initials when a human did. Rows made before the column
+existed hold `not_recorded`; that is an honest "unknown", never a guess, and
+nobody should fill it in retrospectively without evidence. `soulcap-evidence`
+warns about a blank `extracted_by`.
 
 ## Verification
 

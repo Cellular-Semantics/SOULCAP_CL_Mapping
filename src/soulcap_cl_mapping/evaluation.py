@@ -8,11 +8,10 @@ import hashlib
 import json
 import re
 from collections import Counter, defaultdict
-from datetime import datetime, timezone
 from importlib.metadata import version
 from pathlib import Path
 
-from soulcap_cl_mapping import candidate_index, cl_match, marker_resolution
+from soulcap_cl_mapping import candidate_index, cl_match, marker_resolution, repro
 
 FIELDS = [
     "subject_id",
@@ -26,6 +25,11 @@ INPUTS = {
     "entities": "mappings/soulcap_entities.tsv",
     "mappings": "mappings/curated_mappings.tsv",
     "axioms": "reports/cl_pro_relationships.tsv",
+}
+# GO-complex inputs (on by default; ``--no-go-complexes`` turns them off); see cl_go.py.
+GO_INPUTS = {
+    "go_axioms": "reports/cl_go_relationships.tsv",
+    "go_map": "marker_mappings/marker_go_complexes.tsv",
 }
 MODULES = (
     "cl_match.py",
@@ -206,6 +210,7 @@ def evaluate(
     benchmark: Path,
     marker_map: Path | None = None,
     term_cache: Path | None = None,
+    go_complexes: bool = True,
 ) -> dict:
     from soulcap_cl_mapping import audit
 
@@ -291,8 +296,18 @@ def evaluate(
                 evidence_reference="mappings/curated_mappings.tsv",
                 uncertain=any(m["uncertain"] for m in proposals),
             )
+    from soulcap_cl_mapping import cl_go
+
+    # Off when asked, or when the root has no GO table/map (e.g. a test fixture).
+    go = cl_go.load_inputs(root) if go_complexes else None
+    go_complexes = go is not None
+    go_rows, go_map = go if go is not None else (None, None)
     index = cl_match.build_cl_index(
-        cl_match.load_tsv(root / INPUTS["axioms"]), marker_map, term_cache
+        cl_match.load_tsv(root / INPUTS["axioms"]),
+        marker_map,
+        term_cache,
+        go_rows=go_rows,
+        go_map=go_map,
     )
     results = [
         score_case(c, sources.get(c["subject_id"]), index)
@@ -300,6 +315,8 @@ def evaluate(
     ]
     inputs = {path: digest(root / path) for path in INPUTS.values()}
     inputs["benchmark"] = digest(benchmark)
+    if go_complexes:
+        inputs.update({path: digest(root / path) for path in GO_INPUTS.values()})
     if marker_map:
         inputs["marker_policy"] = digest(marker_resolution.policy_path(marker_map))
     for input_name, path in (("marker_map", marker_map), ("term_cache", term_cache)):
@@ -313,15 +330,16 @@ def evaluate(
     }
     return dict(
         schema_version=1,
-        generated_utc=datetime.now(timezone.utc).isoformat(),
+        generated_utc=repro.generated_utc(),
         inputs=inputs,
-        benchmark_path=str(benchmark.resolve()),
+        benchmark_path=repro.posix_rel(benchmark, root),
         matcher=matcher,
         config={
             **CONFIG,
             "marker_resolution": bool(marker_map),
             "resolution_policy": "explicit_v1" if marker_map else "legacy",
             "local_lexical": bool(term_cache),
+            "go_complexes": go_complexes,
             "lexical_limit": 20,
             "lexical_min_jaccard": 0.5,
         },
@@ -422,6 +440,12 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--baseline", type=Path)
     parser.add_argument("--marker-map", type=Path)
     parser.add_argument("--term-cache", type=Path)
+    parser.add_argument(
+        "--go-complexes",
+        action=argparse.BooleanOptionalAction,
+        default=True,
+        help="Use CL's GO-complex axioms for TCR and Ig tokens (on by default).",
+    )
     args = parser.parse_args(argv)
     root = args.root.resolve()
     try:
@@ -430,6 +454,7 @@ def main(argv: list[str] | None = None) -> int:
             args.benchmark or root / "mappings/matcher_benchmark.tsv",
             args.marker_map,
             args.term_cache,
+            args.go_complexes,
         )
         if args.baseline:
             data["comparison"] = compare(
