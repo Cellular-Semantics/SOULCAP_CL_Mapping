@@ -28,12 +28,12 @@ Reads ``cl-edit.owl`` (OWL functional syntax) from CL ``master`` and flags:
 
 Each candidate is marked ``immune_hierarchy = yes`` if the term is under
 ``CL:0000738 leukocyte`` (asserted parents), so immune-cell finds can be
-written up in their own document.
+worked first.
 
 Every row is a *candidate*, not a finding. The ``cl-error-check`` skill
 verifies each one (OLS4, PubMed, Europe PMC, existing CL issues) before it
-goes in that run's ``docs/cl_error_check_<YYYY-MM-DD>.md`` or, for immune
-cells, ``docs/immune_cell_error_check_<YYYY-MM-DD>.md``. Candidates already in
+goes in ``docs/cl_errors_simple.md`` (easy fixes) or
+``docs/cl_errors_for_decision.md`` (fixes that need a decision). Candidates already in
 ``reports/cl_error_check_ledger.tsv`` (reported or rejected) are skipped.
 
 Usage::
