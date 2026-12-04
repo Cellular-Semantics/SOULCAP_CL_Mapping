@@ -6,7 +6,7 @@
     "mappings/soulcap_entities.tsv": "b7d312081b5279669599ead19d3d201a1003ff4978eb814302f16c9783b659a8",
     "mappings/curated_mappings.tsv": "dbaea5e39ed41f4c57cd30378dd897a4a19b444507e4f115a6b16292e1d99ced",
     "reports/cl_pro_relationships.tsv": "293edb6a7dc435caf9d85a758425be9305eb4eb00c877074fdec4593ef0d1b3c",
-    "marker_mappings/marker_protein_gene.csv": "4d1982db77c57a9a9e43b1fc883c5b0b32f0d69184e081764880baacb37992b7",
+    "marker_mappings/marker_protein_gene.csv": "6d04885e750b43a3f08c02cf939f29c4f94e54777a0068c1242cbac5673cf4fc",
     "marker_mappings/marker_resolution.tsv": "4ca9b47f84f2b24744812bf945237d969bb90a9c1dc312154ec643bb33b57a50"
   },
   "note": "Same source and axiom snapshots; no lexical expansion. Counts describe computational evidence, not biological accuracy. Source usage comes from valid cells only.",

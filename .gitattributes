@@ -1,2 +1,7 @@
 # The benchmark reserve test hashes these files; keep LF on every OS.
 mappings/*.tsv text eol=lf
+# Generated reports record the SHA-256 of these inputs; keep LF so the hash is
+# the same on every OS (Windows core.autocrlf would otherwise change it).
+marker_mappings/*.tsv text eol=lf
+marker_mappings/*.csv text eol=lf
+literature/*.tsv text eol=lf

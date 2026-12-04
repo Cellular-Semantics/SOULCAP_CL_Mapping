@@ -41659,7 +41659,7 @@
       "path": "marker_mappings/marker_protein_gene.csv",
       "status": "available",
       "required": true,
-      "sha256": "4d1982db77c57a9a9e43b1fc883c5b0b32f0d69184e081764880baacb37992b7",
+      "sha256": "6d04885e750b43a3f08c02cf939f29c4f94e54777a0068c1242cbac5673cf4fc",
       "rows": 75,
       "href": "../marker_mappings/marker_protein_gene.csv"
     },
@@ -45975,7 +45975,7 @@
       "reports/cl_go_relationships.tsv": "4291ae0bbee722a11296dd0f6804e9205a1c5a8b9c4a9ed1387ecdc749af607f",
       "marker_mappings/marker_go_complexes.tsv": "e7d110ae5739cd0ef40aba3fc2edf2cc5384dc681356ce66e67fd21d09f95770",
       "marker_policy": "4ca9b47f84f2b24744812bf945237d969bb90a9c1dc312154ec643bb33b57a50",
-      "marker_map": "4d1982db77c57a9a9e43b1fc883c5b0b32f0d69184e081764880baacb37992b7"
+      "marker_map": "6d04885e750b43a3f08c02cf939f29c4f94e54777a0068c1242cbac5673cf4fc"
     },
     "benchmark_path": "mappings/matcher_benchmark.tsv",
     "matcher": {
