@@ -33,3 +33,87 @@ CL:0000549	basophilic erythroblast	typo	hematopoeitic	reported	docs/cl_error_che
 CL:0000550	polychromatophilic erythroblast	typo	hematopoeitic	reported	docs/cl_error_check_2026-11-09.md	2026-11-09	E9
 CL:0001060	hematopoietic oligopotent progenitor cell, lineage-negative	typo	hematopoeitic	reported	docs/cl_error_check_2026-11-09.md	2026-11-09	E9
 CL:0002246	peripheral blood stem cell	typo	hematopoeitic	reported	docs/cl_error_check_2026-11-09.md	2026-11-09	E9
+CL:0002425	early T lineage precursor	marker_conflict	definition "CD127-negative" vs PR:000001869 positive	reported	docs/cl_error_check_2026-12-04.md	2026-12-04	E10: which side is wrong is Dr. Diehl's call (possibly species)
+CL:0000049	common myeloid progenitor	genus_mismatch	CL:0011026 progenitor cell	reported	docs/cl_error_check_2026-12-04.md	2026-12-04	E11: not under progenitor cell or myeloid cell; its child and sibling are
+CL:0002026	CD34-negative, CD41-positive, CD42-positive megakaryocyte cell	genus_mismatch	CL:0000553 megakaryocyte progenitor cell	reported	docs/cl_error_check_2026-12-04.md	2026-12-04	E12: logic and label say megakaryocyte
+CL:0002192	metamyelocyte	genus_mismatch	CL:0000771 eosinophil	reported	docs/cl_error_check_2026-12-04.md	2026-12-04	E13: general term copied from the eosinophilic one
+CL:0011023	CD25+ mast cell	genus_mismatch	CL:0000097 mast cell	reported	docs/cl_error_check_2026-12-04.md	2026-12-04	E14: logic says neoplastic cell derived from a mast cell
+CL:0000037	hematopoietic stem cell	genus_mismatch	CL:0000034 stem cell	rejected		2026-12-04	genus is an inferred ancestor in OLS4
+CL:0000038	erythroid progenitor cell	genus_mismatch	CL:0011026 progenitor cell	rejected		2026-12-04	genus is an inferred ancestor in OLS4
+CL:0000048	multi fate stem cell	genus_mismatch	CL:0000034 stem cell	rejected		2026-12-04	genus is an inferred ancestor in OLS4
+CL:0000050	megakaryocyte-erythroid progenitor cell	genus_mismatch	CL:0011026 progenitor cell	rejected		2026-12-04	genus is an inferred ancestor in OLS4
+CL:0000175	luteal cell	genus_mismatch	CL:0000179 progesterone secreting cell	rejected		2026-12-04	genus is an inferred ancestor in OLS4
+CL:0000180	estradiol secreting cell	genus_mismatch	CL:0000174 steroid hormone secreting cell	rejected		2026-12-04	genus is an inferred ancestor in OLS4
+CL:0000193	cardiac muscle cell (sensu Arthopoda)	genus_mismatch	CL:0000737 striated muscle cell	rejected		2026-12-04	genus is an inferred ancestor in OLS4
+CL:0000295	somatotropin secreting cell	genus_mismatch	CL:0000167 peptide hormone secreting cell	rejected		2026-12-04	genus is an inferred ancestor in OLS4
+CL:0000467	adrenocorticotropic hormone secreting cell	genus_mismatch	CL:0000167 peptide hormone secreting cell	rejected		2026-12-04	genus is an inferred ancestor in OLS4
+CL:0000593	androgen secreting cell	genus_mismatch	CL:0000174 steroid hormone secreting cell	rejected		2026-12-04	genus is an inferred ancestor in OLS4
+CL:0000613	basophil progenitor cell	genus_mismatch	CL:0011026 progenitor cell	rejected		2026-12-04	genus is an inferred ancestor in OLS4
+CL:0000622	acinar cell	genus_mismatch	CL:0000151 secretory cell	rejected		2026-12-04	genus is an inferred ancestor in OLS4
+CL:0000826	pro-B cell	genus_mismatch	CL:0011026 progenitor cell	rejected		2026-12-04	genus is an inferred ancestor in OLS4
+CL:0000828	thromboblast	genus_mismatch	CL:0011026 progenitor cell	rejected		2026-12-04	genus is an inferred ancestor in OLS4
+CL:0000831	mast cell progenitor	genus_mismatch	CL:0011026 progenitor cell	rejected		2026-12-04	genus is an inferred ancestor in OLS4
+CL:0000834	neutrophil progenitor cell	genus_mismatch	CL:0011026 progenitor cell	rejected		2026-12-04	genus is an inferred ancestor in OLS4
+CL:0000838	lymphoid lineage restricted progenitor cell	genus_mismatch	CL:0011026 progenitor cell	rejected		2026-12-04	genus is an inferred ancestor in OLS4
+CL:0000839	myeloid lineage restricted progenitor cell	genus_mismatch	CL:0011026 progenitor cell	rejected		2026-12-04	genus is an inferred ancestor in OLS4
+CL:0000857	slow muscle myoblast	genus_mismatch	CL:0000515 skeletal muscle myoblast	rejected		2026-12-04	genus is an inferred ancestor in OLS4
+CL:0000858	fast muscle myoblast	genus_mismatch	CL:0000515 skeletal muscle myoblast	rejected		2026-12-04	genus is an inferred ancestor in OLS4
+CL:0001059	common myeloid progenitor, CD34-positive	genus_mismatch	CL:0011026 progenitor cell	rejected		2026-12-04	genus is an inferred ancestor in OLS4
+CL:0001066	erythroid progenitor cell, mammalian	genus_mismatch	CL:0011026 progenitor cell	rejected		2026-12-04	genus is an inferred ancestor in OLS4
+CL:0002009	macrophage dendritic cell progenitor	genus_mismatch	CL:0011026 progenitor cell	rejected		2026-12-04	genus is an inferred ancestor in OLS4
+CL:0002011	Kit-positive macrophage dendritic cell progenitor	genus_mismatch	CL:0011026 progenitor cell	rejected		2026-12-04	genus is an inferred ancestor in OLS4
+CL:0002064	pancreatic acinar cell	genus_mismatch	CL:0000151 secretory cell	rejected		2026-12-04	genus is an inferred ancestor in OLS4
+CL:0002195	hepatic stem cell	genus_mismatch	CL:0000034 stem cell	rejected		2026-12-04	genus is an inferred ancestor in OLS4
+CL:0002307	brush border cell of the proximal tubule	genus_mismatch	CL:0000239 brush border epithelial cell	rejected		2026-12-04	genus is an inferred ancestor in OLS4
+CL:0002337	keratinocyte stem cell	genus_mismatch	CL:0000034 stem cell	rejected		2026-12-04	genus is an inferred ancestor in OLS4
+CL:0002664	cardioblast	genus_mismatch	CL:0000034 stem cell	rejected		2026-12-04	genus is an inferred ancestor in OLS4
+CL:0002666	type II spiral ligament fibrocyte	genus_mismatch	CL:0020005 spiral ligament fibrocyte	rejected		2026-12-04	genus is an inferred ancestor in OLS4
+CL:0002667	type V spiral ligament fibrocyte	genus_mismatch	CL:0020005 spiral ligament fibrocyte	rejected		2026-12-04	genus is an inferred ancestor in OLS4
+CL:0002668	type IV spiral ligament fibrocyte	genus_mismatch	CL:0020005 spiral ligament fibrocyte	rejected		2026-12-04	genus is an inferred ancestor in OLS4
+CL:0002669	type III spiral ligament fibrocyte	genus_mismatch	CL:0020005 spiral ligament fibrocyte	rejected		2026-12-04	genus is an inferred ancestor in OLS4
+CL:0002670	type I spiral ligament fibrocyte	genus_mismatch	CL:0020005 spiral ligament fibrocyte	rejected		2026-12-04	genus is an inferred ancestor in OLS4
+CL:0003004	G3 retinal ganglion cell	genus_mismatch	CL:0003001 bistratified retinal ganglion cell	rejected		2026-12-04	genus is an inferred ancestor in OLS4
+CL:0003010	G7 retinal ganglion cell	genus_mismatch	CL:0003001 bistratified retinal ganglion cell	rejected		2026-12-04	genus is an inferred ancestor in OLS4
+CL:0003026	retinal ganglion cell D1	genus_mismatch	CL:0003001 bistratified retinal ganglion cell	rejected		2026-12-04	genus is an inferred ancestor in OLS4
+CL:0003027	retinal ganglion cell D2	genus_mismatch	CL:0003001 bistratified retinal ganglion cell	rejected		2026-12-04	genus is an inferred ancestor in OLS4
+CL:0004246	monostratified cell	genus_mismatch	CL:2000029 central nervous system neuron	rejected		2026-12-04	genus is an inferred ancestor in OLS4
+CL:0005013	single ciliated epithelial cell	genus_mismatch	CL:0000067 ciliated epithelial cell	rejected		2026-12-04	genus is an inferred ancestor in OLS4
+CL:0008003	somatic muscle myotube	genus_mismatch	CL:0002372 myotube	rejected		2026-12-04	genus is an inferred ancestor in OLS4
+CL:0008017	adult skeletal muscle myoblast	genus_mismatch	CL:0000515 skeletal muscle myoblast	rejected		2026-12-04	genus is an inferred ancestor in OLS4
+CL:0008032	rosehip neuron	genus_mismatch	CL:0011005 GABAergic interneuron	rejected		2026-12-04	genus is an inferred ancestor in OLS4
+CL:0010010	cerebellar stellate cell	genus_mismatch	CL:0011005 GABAergic interneuron	rejected		2026-12-04	genus is an inferred ancestor in OLS4
+CL:0020068	CA3 pyramidal cell	genus_mismatch	CL:1001571 hippocampal pyramidal neuron	rejected		2026-12-04	genus is an inferred ancestor in OLS4
+CL:0020069	hilar mossy cell	genus_mismatch	CL:4023062 dentate gyrus neuron	rejected		2026-12-04	genus is an inferred ancestor in OLS4
+CL:0020070	CA2 pyramidal cell	genus_mismatch	CL:1001571 hippocampal pyramidal neuron	rejected		2026-12-04	genus is an inferred ancestor in OLS4
+CL:0020072	CA1 pyramidal cell	genus_mismatch	CL:1001571 hippocampal pyramidal neuron	rejected		2026-12-04	genus is an inferred ancestor in OLS4
+CL:0020074	Oriens-Lacunosum Moleculare neuron	genus_mismatch	CL:0011005 GABAergic interneuron	rejected		2026-12-04	genus is an inferred ancestor in OLS4
+CL:0020075	hippocampal bistratified interneuron	genus_mismatch	CL:1001569 hippocampal interneuron	rejected		2026-12-04	genus is an inferred ancestor in OLS4
+CL:2000096	fibroblast of the reticular layer of dermis	genus_mismatch	CL:0002551 fibroblast of dermis	rejected		2026-12-04	genus is an inferred ancestor in OLS4
+CL:4023066	horizontal pyramidal neuron	genus_mismatch	CL:0000598 pyramidal neuron	rejected		2026-12-04	genus is an inferred ancestor in OLS4
+CL:4023069	medial ganglionic eminence derived GABAergic interneuron	genus_mismatch	CL:0011005 GABAergic interneuron	rejected		2026-12-04	genus is an inferred ancestor in OLS4
+CL:4023086	T Martinotti neuron	genus_mismatch	CL:4023076 Martinotti neuron	rejected		2026-12-04	genus is an inferred ancestor in OLS4
+CL:4023087	fan Martinotti neuron	genus_mismatch	CL:4023076 Martinotti neuron	rejected		2026-12-04	genus is an inferred ancestor in OLS4
+CL:4023088	large basket cell	genus_mismatch	CL:0000118 basket cell	rejected		2026-12-04	genus is an inferred ancestor in OLS4
+CL:4023089	nest basket cell	genus_mismatch	CL:0000118 basket cell	rejected		2026-12-04	genus is an inferred ancestor in OLS4
+CL:4023090	small basket cell	genus_mismatch	CL:0000118 basket cell	rejected		2026-12-04	genus is an inferred ancestor in OLS4
+CL:4023092	inverted pyramidal neuron	genus_mismatch	CL:0000598 pyramidal neuron	rejected		2026-12-04	genus is an inferred ancestor in OLS4
+CL:4023093	stellate pyramidal neuron	genus_mismatch	CL:0000598 pyramidal neuron	rejected		2026-12-04	genus is an inferred ancestor in OLS4
+CL:4023094	tufted pyramidal neuron	genus_mismatch	CL:0000598 pyramidal neuron	rejected		2026-12-04	genus is an inferred ancestor in OLS4
+CL:4023095	untufted pyramidal neuron	genus_mismatch	CL:0000598 pyramidal neuron	rejected		2026-12-04	genus is an inferred ancestor in OLS4
+CL:4023171	trigeminal motor neuron	genus_mismatch	CL:4023169 trigeminal neuron	rejected		2026-12-04	genus is an inferred ancestor in OLS4
+CL:4030034	respiratory tract multiciliated cell	genus_mismatch	CL:0005012 multiciliated epithelial cell	rejected		2026-12-04	genus is an inferred ancestor in OLS4
+CL:4030041	luminal endometrial multiciliated epithelial cell	genus_mismatch	CL:0000064 ciliated cell	rejected		2026-12-04	genus is an inferred ancestor in OLS4
+CL:4030042	glandular endometrial multiciliated epithelial cell	genus_mismatch	CL:0000064 ciliated cell	rejected		2026-12-04	genus is an inferred ancestor in OLS4
+CL:4032001	reelin GABAergic cortical interneuron	genus_mismatch	CL:0011005 GABAergic interneuron	rejected		2026-12-04	genus is an inferred ancestor in OLS4
+CL:4042025	substantia nigra dopaminergic neuron	genus_mismatch	CL:2000097 midbrain dopaminergic neuron	rejected		2026-12-04	genus is an inferred ancestor in OLS4
+CL:4042030	candelabrum cell	genus_mismatch	CL:0011005 GABAergic interneuron	rejected		2026-12-04	genus is an inferred ancestor in OLS4
+CL:4052001	multiciliated ependymal cell	genus_mismatch	CL:0000065 ependymal cell	rejected		2026-12-04	genus is an inferred ancestor in OLS4
+CL:4052002	syncytial cell	genus_mismatch	CL:0000228 multinucleate cell	rejected		2026-12-04	genus is an inferred ancestor in OLS4
+CL:4052065	serous acinar cell of salivary gland	genus_mismatch	CL:0000622 acinar cell	rejected		2026-12-04	genus is an inferred ancestor in OLS4
+CL:4052069	excretory duct cell of salivary gland	genus_mismatch	CL:0000068 duct epithelial cell	rejected		2026-12-04	genus is an inferred ancestor in OLS4
+CL:0002001	CD34-positive, CD38-positive granulocyte monocyte progenitor	genus_mismatch	CL:0000094 granulocyte	rejected		2026-12-04	checker read only the start of a longer genus phrase (definition opens with the asserted parent's name)
+CL:0002002	Kit-positive granulocyte monocyte progenitor	genus_mismatch	CL:0000094 granulocyte	rejected		2026-12-04	checker read only the start of a longer genus phrase (definition opens with the asserted parent's name)
+CL:0002005	CD34-positive, CD38-positive megakaryocyte erythroid progenitor cell	genus_mismatch	CL:0000556 megakaryocyte	rejected		2026-12-04	checker read only the start of a longer genus phrase (definition opens with the asserted parent's name)
+CL:0002006	Kit-positive, CD34-negative megakaryocyte erythroid progenitor cell	genus_mismatch	CL:0000556 megakaryocyte	rejected		2026-12-04	checker read only the start of a longer genus phrase (definition opens with the asserted parent's name)
+CL:0000476	thyrotroph	genus_mismatch	CL:0000767 basophil	rejected		2026-12-04	checker read only the start of a longer genus phrase (definition opens with the asserted parent's name)
+CL:0020085	sublingual gland demilune acinar cell	near_miss_pmid	PMID:3389305	rejected		2026-12-04	PubMed title (human sublingual gland) fits the term; one-digit neighbour PMID:33893305 is a kidney paper

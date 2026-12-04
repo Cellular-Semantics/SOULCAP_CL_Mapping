@@ -207,6 +207,24 @@ Also found and **not** reported: `CL:0002466 small intestine serosal dendritic c
 (CD11c low vs high) is already open CL issue
 [#3411](https://github.com/obophenotype/cell-ontology/issues/3411).
 
+#### New CL errors from the 4 December 2026 error check (B10)
+
+A manual run of the error check found five errors in hematopoietic and mast
+cell terms (E10 to E14, in
+[cl_error_check_2026-12-04.md](cl_error_check_2026-12-04.md)). None is under
+`CL:0000738 leukocyte`, so there is no immune file this run. The scheduled
+routine could not report on 28 November (no GitHub access, NCBI, Europe PMC
+and OLS4 blocked), so this run replaces it. For each: **file** it,
+**change the fix**, or **drop** it.
+
+| # | Term | Error | Note |
+|---|---|---|---|
+| E10 | `CL:0002425 early T lineage precursor` | Defined CD127-negative; axiom says CD127-positive | Which side is wrong is your call; may be a human vs mouse question |
+| E11 | `CL:0000049 common myeloid progenitor` | Defined as a progenitor cell, but not under progenitor cell or myeloid cell | Its child (`CL:0001059 common myeloid progenitor, CD34-positive`) and sibling are. Add parents or a logical definition |
+| E12 | `CL:0002026 CD34-negative, CD41-positive, CD42-positive megakaryocyte cell` | Defined as a megakaryocyte progenitor; label and logic say megakaryocyte | Fix: "A megakaryocyte that is ...". High confidence |
+| E13 | `CL:0002192 metamyelocyte` | The general term is defined as "A eosinophil precursor" | Copied from the eosinophilic one. Fix: "A granulocyte precursor ..." |
+| E14 | `CL:0011023 CD25+ mast cell` | Defined as a mast cell; logic says a neoplastic cell derived from a mast cell | Reword the text to match the logic |
+
 #### On hold (raise when he is ready)
 
 - Pre-NK markers on `CL:0000937 pre-natural killer cell`: move CD34/CD117/CD122 to a human child?
