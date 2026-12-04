@@ -1,0 +1,5 @@
+subject_id	abbreviation	column	current_value	proposed_value	reason	needs_kelly
+SOULCAP:SC000017	Mono	Required exclusion	CD56- CD19- ([CD123hi]- CD303-) ([CD123hi|CD193-)	CD56- CD19- ([CD123hi]- CD303-) ([CD123hi]-|CD193-)	The second group has an unclosed '[' and can't be parsed. Our guess, from the '|' and the first group: exclude CD123hi CD193+ cells (basophils), i.e. ([CD123hi]-|CD193-). If both conditions must hold instead, it would be ([CD123hi]- CD193-).	yes
+SOULCAP:SC000018	CMo	Required exclusion	CD56- CD19- ([CD123hi]- CD303-) ([CD123hi|CD193-)	CD56- CD19- ([CD123hi]- CD303-) ([CD123hi]-|CD193-)	Same bracket problem and guess as Mono (row above).	yes
+SOULCAP:SC000019	NCMo	Required exclusion	CD56- CD19- ([CD123hi]- CD303-) ([CD123hi|CD193-)	CD56- CD19- ([CD123hi]- CD303-) ([CD123hi]-|CD193-)	Same bracket problem and guess as Mono.	yes
+SOULCAP:SC000020	IntMo	Required exclusion	CD56- CD19- ([CD123hi]- CD303-) ([CD123hi|CD193-)	CD56- CD19- ([CD123hi]- CD303-) ([CD123hi]-|CD193-)	Same bracket problem and guess as Mono.	yes

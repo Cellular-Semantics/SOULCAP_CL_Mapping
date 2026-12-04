@@ -30,8 +30,9 @@ MARKER_COLUMNS = (
 
 GATE = "live/"  # live-cell selection prefix (not a marker)
 
-# marker = letter , { letter | digit | "-" | "." }
-_MARKER_RE = re.compile(r"^[A-Za-z][A-Za-z0-9.\-]*$")
+# marker = letter , { letter | digit | "-" | "." | "_" }
+# ("_" joins multi-word names such as MR1_Tetramer, agreed with SOULCAP 2026-10-20)
+_MARKER_RE = re.compile(r"^[A-Za-z][A-Za-z0-9.\-_]*$")
 # qualifier = level , { "/" , level } ;  level = + | - | lo | hi | int
 _QUALIFIER_RE = re.compile(r"^(?:lo|hi|int|[+\-])(?:/(?:lo|hi|int|[+\-]))*$")
 

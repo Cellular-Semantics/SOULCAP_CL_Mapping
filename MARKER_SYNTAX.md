@@ -155,8 +155,12 @@ level        = "+" | "-" | "lo" | "hi" | "int" ;
 
 (* ─── lexical ──────────────────────────────────────────────── *)
 name_start   = letter ;
-name_char    = letter | digit | "-" | "." ;  (* hyphen/dot allowed *inside* names:
-                                                HLA-DR, IL-4, TCRVa7.2, CD1d-a-GalCer *)
+name_char    = letter | digit | "-" | "." | "_" ;
+                                           (* hyphen/dot allowed *inside* names:
+                                              HLA-DR, IL-4, TCRVa7.2, CD1d-a-GalCer;
+                                              underscore joins multi-word names:
+                                              MR1_Tetramer (agreed with SOULCAP,
+                                              20 Oct 2026) *)
 letter       = "A" | ... | "Z" | "a" | ... | "z" ;
 digit        = "0" | ... | "9" ;
 WS           = " " , { " " } ;

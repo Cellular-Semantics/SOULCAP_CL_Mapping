@@ -28,6 +28,8 @@ from soulcap_cl_mapping import marker_syntax as ms
         "HLA-DR+",  # hyphen inside name
         "TCRVa24-Ja18+",  # hyphen inside name + trailing qualifier
         "CD123int",
+        "(TCRVa7.2+|MR1_Tetramer+) CD161+",  # underscore joins a multi-word name
+        "CD1d-a-GalCer_Tetramer-",  # underscore + hyphen + trailing qualifier
     ],
 )
 def test_valid(expr):

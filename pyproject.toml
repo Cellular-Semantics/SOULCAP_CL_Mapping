@@ -46,6 +46,7 @@ soulcap-sssom = "soulcap_cl_mapping.sssom_export:main"
 soulcap-europepmc = "soulcap_cl_mapping.europepmc_search:main"
 soulcap-pubmed = "soulcap_cl_mapping.pubmed_search:main"
 soulcap-cl-error-check = "soulcap_cl_mapping.cl_error_check:main"
+soulcap-propose-sheet = "soulcap_cl_mapping.sheet_proposal:main"
 soulcap-rebuild = "soulcap_cl_mapping.rebuild:main"
 soulcap-archive-snippets = "soulcap_cl_mapping.snippet_archive:main"
 
@@ -84,5 +85,5 @@ warn_return_any = true
 warn_unused_ignores = true
 
 [[tool.mypy.overrides]]
-module = ["oaklib.*", "sssom.*", "sssom_schema.*", "curies.*"]
+module = ["oaklib.*", "sssom.*", "sssom_schema.*", "curies.*", "openpyxl.*"]
 ignore_missing_imports = true

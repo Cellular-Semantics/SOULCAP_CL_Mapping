@@ -37,6 +37,7 @@ and must keep coverage at or above 80%.
 | | `snippet_archive.py` (packs the gitignored `reports/citation_traversal/` cache into a dated `.tar.gz` with a SHA-256 manifest, for a GitHub release made by hand) | `soulcap-archive-snippets` |
 | Checks | `id_check.py` (every ontology, UniProt and HGNC ID in curated tables and hand-written Markdown checked against OLS4, UniProt and HGNC: missing, obsolete or mislabelled IDs fail; reviewed exceptions in `reports/id_check_reviewed.tsv`) | `soulcap-check-ids` |
 | | `cl_error_check.py` (candidate errors in CL terms from `cl-edit.owl`: malformed, nonexistent or one-digit-off PMIDs, typos, definitions that disagree with the hierarchy, and marker conflicts between labels, definitions and marker axioms (names from `reports/cl_pro_relationships.tsv`); flags the immune cell hierarchy; skips `reports/cl_error_check_ledger.tsv`) | `soulcap-cl-error-check` |
+| | `sheet_proposal.py` (proposed copy of the `Marker Combinations` sheet for SOULCAP sign-off: adds SOULCAP IDs, rewrites marker strings with general rules plus `reports/proposed_sheet_overrides.tsv`, fills CL IDs that match by name, lists changes and questions for Kelly) | `soulcap-propose-sheet` |
 | | `quote_check.py` (freezes verified quotes in `literature/evidence.tsv` with fingerprints in `evidence_quote_lock.tsv`; checks PMID-cited doc quotes against verified rows) | `soulcap-check-quotes` |
 
 See [docs/pipeline.md](../docs/pipeline.md) for how the stages connect.
