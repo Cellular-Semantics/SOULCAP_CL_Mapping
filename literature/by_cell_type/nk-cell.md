@@ -17,7 +17,7 @@ Do not edit by hand.
 
 ## CD127
 
-**Candidate SOULCAP cell types (unreviewed):** SOULCAP:SC000004 (Natural Killer Cell 1), SOULCAP:SC000005 (Natural Killer Cell 3)
+**Candidate SOULCAP cell types (unreviewed):** SOULCAP:SC000001 (Natural Killer Cell), SOULCAP:SC000004 (Natural Killer Cell 1), SOULCAP:SC000005 (Natural Killer Cell 3)
 
 > "In humans, all non-NK ILCs express CD127 (IL-7Rα) and CD161 (NKRP1A) (13–16), and they may be further distinguished according to the expression of other subset-associated surface antigens including CXCR3, CD294 (CRTH2), and CD117 (c-Kit) for ILC1s, ILC2s, and ILC3s, respectively (10, 17). Human NK cells can also express the pan-ILC markers CD127 and CD161 (18–20), but NK cells are typically distinguished by their surface expression of CD16 (FcγRIIIA), CD94/NKG2 heterodimers, killer immunoglobulin-like receptors (KIRs), NKG2D, and NKp80 (21)."
 
@@ -26,6 +26,10 @@ Do not edit by hand.
 > "They demonstrated that a minute CD127− fraction preferentially gave rise to NK cells whereas the predominant CD127+ fraction mostly retained ILC3 features. Thus CD127 has since been touted as a critical marker distinguishing human stage 3 NK cell precursors from ILC3s"
 
 — Scoville SD et al. 2017 (PMID:28396671; DOI:10.3389/fimmu.2017.00360; PMCID:PMC5366880) · `EV00185` · verified: yes
+
+> "staining of CD94 (alternatively, NKG2A), CD56 and CD127 enables the identification of NK cells as CD56+ CD94+/lo CD127neg/lo cells, which express high levels of T-bet and Eomes, and of other ILCs enriched among Lin− CD127hi CD94− cells"
+
+— Cossarizza et al. 2021 (PMID:34910301; DOI:10.1002/eji.202170126; PMCID:PMC11115438) · `EV00316` · verified: yes
 
 ## CD14
 
@@ -54,6 +58,14 @@ Do not edit by hand.
 > "Expression of the classic NK cell markers CD57 and CD16 was reduced or absent on NK2 cells compared with NK1 and NK3 cells, indicating that the NK2 population comprised CD56bright and early-stage CD56dim NK cells."
 
 — Rebuffet L et al. 2024 (PMID:38956378; DOI:10.1038/s41590-024-01883-0; PMCID:PMC11291291) · `EV00194` · verified: yes
+
+> "Regarding activating NK receptors, CD56bright cells express higher levels of NKp46 and NKp30 than CD56dim cells, while CD56bright cells lack or express low amounts of CD16."
+
+— Cossarizza et al. 2021 (PMID:34910301; DOI:10.1002/eji.202170126; PMCID:PMC11115438) · `EV00318` · verified: yes
+
+> "Analogously to human NK cells for which the levels of CD56 and CD16 expression are used to define the maturation from immature CD56bright CD16− NK cells to mature CD56dim CD16bright cells"
+
+— Cossarizza et al. 2021 (PMID:34910301; DOI:10.1002/eji.202170126; PMCID:PMC11115438) · `EV00320` · verified: yes
 
 ## CD19
 
@@ -125,7 +137,7 @@ Do not edit by hand.
 
 ## CD56
 
-**Candidate SOULCAP cell types (unreviewed):** SOULCAP:SC000001 (Natural Killer Cell), SOULCAP:SC000003 (Cytotoxice Natural Killer Cell), SOULCAP:SC000004 (Natural Killer Cell 1), SOULCAP:SC000005 (Natural Killer Cell 3)
+**Candidate SOULCAP cell types (unreviewed):** SOULCAP:SC000001 (Natural Killer Cell), SOULCAP:SC000002 (Natural Killer Cell 2), SOULCAP:SC000003 (Cytotoxice Natural Killer Cell), SOULCAP:SC000004 (Natural Killer Cell 1), SOULCAP:SC000005 (Natural Killer Cell 3)
 
 > "Natural killer cells are prototypic members of the innate lymphoid cell (ILC) family and characterized in humans by expression of the phenotypic marker CD56 in the absence of CD3."
 
@@ -147,6 +159,26 @@ Do not edit by hand.
 
 — Rebuffet L et al. 2024 (PMID:38956378; DOI:10.1038/s41590-024-01883-0; PMCID:PMC11291291) · `EV00190` · verified: yes
 
+> "NK cells are defined as CD56 positive, CD3 negative cells"
+
+— Cossarizza et al. 2021 (PMID:34910301; DOI:10.1002/eji.202170126; PMCID:PMC11115438) · `EV00315` · verified: yes
+
+> "Analogously to human NK cells for which the levels of CD56 and CD16 expression are used to define the maturation from immature CD56bright CD16− NK cells to mature CD56dim CD16bright cells"
+
+— Cossarizza et al. 2021 (PMID:34910301; DOI:10.1002/eji.202170126; PMCID:PMC11115438) · `EV00319` · verified: yes
+
+> "CD56dim NK cells under resting conditions express granules containing perforin and granzymes, and display cytolytic activity."
+
+— Cossarizza et al. 2021 (PMID:34910301; DOI:10.1002/eji.202170126; PMCID:PMC11115438) · `EV00321` · verified: yes
+
+> "In contrast to CD56bright NK cells, the CD56dim population is phenotypically heterogeneous."
+
+— Cossarizza et al. 2021 (PMID:34910301; DOI:10.1002/eji.202170126; PMCID:PMC11115438) · `EV00324` · verified: yes
+
+> "In contrast to CD56bright NK cells, the CD56dim population is phenotypically heterogeneous."
+
+— Cossarizza et al. 2021 (PMID:34910301; DOI:10.1002/eji.202170126; PMCID:PMC11115438) · `EV00325` · verified: yes
+
 ## CD57
 
 **Candidate SOULCAP cell types (unreviewed):** SOULCAP:SC000004 (Natural Killer Cell 1), SOULCAP:SC000005 (Natural Killer Cell 3)
@@ -162,6 +194,14 @@ Do not edit by hand.
 > "some that were NKp80+CD16+ and coexpressed KIRs and CD57, the latter of which has been associated with terminal maturation and may represent a putative “stage 6” of human NK cell development"
 
 — Scoville SD et al. 2017 (PMID:28396671; DOI:10.3389/fimmu.2017.00360; PMCID:PMC5366880) · `EV00197` · verified: yes
+
+> "The unidirectional nature of NK cell differentiation is further supported by the presence of CD57 on the surface of the “terminally differentiated” NK subset."
+
+— Cossarizza et al. 2021 (PMID:34910301; DOI:10.1002/eji.202170126; PMCID:PMC11115438) · `EV00322` · verified: yes
+
+> "The unidirectional nature of NK cell differentiation is further supported by the presence of CD57 on the surface of the “terminally differentiated” NK subset."
+
+— Cossarizza et al. 2021 (PMID:34910301; DOI:10.1002/eji.202170126; PMCID:PMC11115438) · `EV00323` · verified: yes
 
 ## HLA-DR
 

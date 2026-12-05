@@ -15,6 +15,7 @@ from urllib.parse import quote, urlsplit
 
 from soulcap_cl_mapping import (
     cl_go,
+    literature_evidence,
     mapping_evidence,
     marker_resolution,
     phenotype,
@@ -43,7 +44,10 @@ INPUTS = {
     "narrative": "reports/candidate_cl_mappings_narrative.md",
     "go_axioms": "reports/cl_go_relationships.tsv",
     "go_map": "marker_mappings/marker_go_complexes.tsv",
+    "evidence": "literature/evidence.tsv",
 }
+# verified values of literature/evidence.tsv that count as checked quotes
+VERIFIED_QUOTES = ("yes", literature_evidence.TRAILING)
 REQUIRED = {"source", "entities", "mappings", "axioms", "markers"}
 SCHEMAS = {
     "source": {"Abbreviation", *MARKER_COLUMNS},
@@ -294,6 +298,12 @@ def build_audit(
                 "Registered entity has no uniquely identified current source row.",
             )
 
+    evidence_path = root / INPUTS["evidence"]
+    evidence_rows = (
+        {r["evidence_id"]: r for r in literature_evidence.read_tsv(evidence_path)}
+        if evidence_path.is_file()
+        else {}
+    )
     mappings = []
     pairs: set[tuple[str, str]] = set()
     for number, entry in enumerate(tables.get("mappings", []), 2):
@@ -375,6 +385,31 @@ def build_audit(
                 "evidence_not_recorded",
                 sid,
                 f"{cl_id}: structured fields empty: {', '.join(absent_evidence)}. Legacy narrative may contain evidence.",
+            )
+        # literature_evidence cites evidence IDs ("EV00315|EV00316"); each must
+        # be a verified quote in literature/evidence.tsv.
+        cited = [e.strip() for e in entry.get("literature_evidence", "").split("|")]
+        cited = [e for e in cited if e]
+        unchecked = [
+            e
+            for e in cited
+            if evidence_rows.get(e, {}).get("verified") not in VERIFIED_QUOTES
+        ]
+        if unchecked:
+            issue(
+                "error",
+                "literature_evidence_unverified",
+                sid,
+                f"{cl_id}: cited evidence missing from literature/evidence.tsv or not verified: {', '.join(unchecked)}.",
+            )
+        elif cited and all(
+            evidence_rows[e]["supports_or_contradicts"] != "supports" for e in cited
+        ):
+            issue(
+                "warning",
+                "literature_only_qualifies",
+                sid,
+                f"{cl_id}: every cited quote qualifies rather than supports this proposal ({', '.join(cited)}).",
             )
         item = {
             **entry,

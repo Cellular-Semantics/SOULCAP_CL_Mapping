@@ -51,6 +51,14 @@ Do not edit by hand.
 
 — Kelm M et al. 2026 (PMID:41727470; DOI:10.3389/fimmu.2026.1739493; PMCID:PMC12920462) · `EV00203` · verified: yes
 
+> "T cells were identified as CD3+ and among these CD4+ T cells were selected."
+
+— Cossarizza et al. 2021 (PMID:34910301; DOI:10.1002/eji.202170126; PMCID:PMC11115438) · `EV00386` · verified: yes
+
+> "Approximately 95% of T cells express TCRαβ and 5% of T cells express TCRγδ in humans."
+
+— Wu et al. 2022 (PMID:35222392; DOI:10.3389/fimmu.2022.816005; PMCID:PMC8866817) · `EV00388` · verified: yes
+
 ## dendritic cell
 
 > "DCs were defined as live, LIN(CD3, CD19, CD56)−CD14−HLA-DR+ cells."

@@ -240,6 +240,11 @@ with Dr. Diehl and David; literature support for each is being added to
 |---|---|---|
 | B11a | Five CD56+ gamma-delta T cell rows (SC000054 to SC000058) map Broad to `CL:4052055 mature NK T cell, human`, which sits under the alpha-beta-only `CL:0000814 mature NK T cell`. Re-map Broad to `CL:0000798 gamma-delta T cell`, or wait for repo issue #13 (rename to "CD56-positive T cell, human")? | Finding B. The three mixed CD56+ rows (SC000046 to SC000048) have the same problem in a weaker form (finding C) |
 | B11b | M1 (above) is finding A of the same audit | No new question |
+| B11c | Mature B (SC000029) is mapped Exact to `CL:0000785 mature B cell`, but SOULCAP's gate is CD27- only and CL's mature B cell includes memory B cells. Change to Broad? | Finding H; the only literature found qualifies the mapping |
+| B11d | CD4+ T cell (SC000062) and CD8+ T cell (SC000063) include gamma-delta cells but map Broad to alpha-beta-only CL terms, which are narrower. Change to Narrow? | Finding I |
+| B11e | CD4+ TCRab Temra (SC000103) is mapped Exact to the generic `CL:4030002 effector memory CD45RA-positive, alpha-beta T cell, terminally differentiated`; CL has the CD4-specific `CL:0001087 effector memory CD4-positive, alpha-beta T cell, terminally differentiated`. Re-map? | Finding J |
+| B11f | T3 B cells can't be resolved without MitoTracker Green (Sanz et al. 2019), which SOULCAP's T3 gate doesn't use. Ask Kelly how T3 is meant to be gated? | Finding K |
+| I10 | `CL:0000971 IgM memory B cell` is defined as an unswitched memory B cell, which CL defines as IgD-positive; this term is IgD-negative | Which wording; in [cl_errors_for_decision.md](cl_errors_for_decision.md#i10-an-igd-negative-memory-b-cell-defined-as-an-unswitched-memory-b-cell-which-cl-defines-as-igd-positive) |
 | I9 | `CL:0000803 CD4-negative CD8-negative gamma-delta intraepithelial T cell` has three exact synonyms reading "CD4-positive, gamma-delta intraepithelial T lymphocyte" | Simple fix; in [cl_errors_simple.md](cl_errors_simple.md#i9-a-cd4-negative-term-with-cd4-positive-exact-synonyms). Can join the next batch issue |
 
 #### On hold (raise when he is ready)

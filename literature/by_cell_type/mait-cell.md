@@ -23,6 +23,14 @@ Do not edit by hand.
 
 — Cai et al. 2026 (PMID:41804231; DOI:10.1111/cpr.70194; PMCID:PMC13325667) · `EV00116` · verified: yes
 
+> "Central to MAIT cell biology is their expression of a “semi-invariant” αβTCR that binds MR1-Ag complexes." … "MAIT cells were thus identified as TRAV1-2+ and either CD161HI"
+
+— Cossarizza et al. 2021 (PMID:34910301; DOI:10.1002/eji.202170126; PMCID:PMC11115438) · `EV00434` · verified: yes
+
+> "Because conventional T cells can also use the TRAV1‐2 gene segment, MAIT cells are usually also defined by their high expression of CD161"
+
+— Gherardin et al. 2018 (PMID:29437263; DOI:10.1111/imcb.12021; PMCID:PMC6446826) · `EV00435` · verified: yes
+
 ## CD3
 
 **Candidate SOULCAP cell types (unreviewed):** SOULCAP:SC000074 (Mucosal-associated Invariant T cell)

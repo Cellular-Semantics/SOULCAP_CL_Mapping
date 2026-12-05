@@ -27,6 +27,18 @@ Do not edit by hand.
 
 — Alkon et al 2022 (PMID:34363841; DOI:10.1016/j.jaci.2021.07.025; PMCID:PMC9130781) · `EV00142` · verified: yes
 
+> "Recently, a human CD117+ NKp44− ILC subset was identified in peripheral blood and in tissues that represents a ‘naïve’ ILC precursor"
+
+— Cossarizza et al. 2021 (PMID:34910301; DOI:10.1002/eji.202170126; PMCID:PMC11115438) · `EV00326` · verified: yes
+
+> "CD94− CD127hi CD117− CRTH2− NKp44− CD56− ILC1"
+
+— Cossarizza et al. 2021 (PMID:34910301; DOI:10.1002/eji.202170126; PMCID:PMC11115438) · `EV00327` · verified: yes
+
+> "ILC3 are enriched among CD117+ CRTH2− cells and express NKp44 and RORγt, while lacking T-bet and Eomes"
+
+— Cossarizza et al. 2021 (PMID:34910301; DOI:10.1002/eji.202170126; PMCID:PMC11115438) · `EV00329` · verified: yes
+
 ## CD123
 
 **Candidate SOULCAP cell types (unreviewed):** SOULCAP:SC000007 (Innate Lymphoid Cell  ), SOULCAP:SC000008 (Innate Lymphoid Cell 1), SOULCAP:SC000009 (Innate Lymphoid Cell 2), SOULCAP:SC000010 (Innate Lymphoid Cell 3)
@@ -58,6 +70,10 @@ Do not edit by hand.
 > "The population positive for CD7, CD45, CD127 and CD161 and negative for LIN2 was separated and divided into CRTH2 positive/NKp46 negative and CRTH2 negative/NKp46 positive."
 
 — Bento et al 2025 (DOI:10.3389/fimmu.2025.1568875; PMCID:PMC12187685) · `EV00125` · verified: exact_except_trailing_punctuation
+
+> "staining of CD94 (alternatively, NKG2A), CD56 and CD127 enables the identification of NK cells as CD56+ CD94+/lo CD127neg/lo cells, which express high levels of T-bet and Eomes, and of other ILCs enriched among Lin− CD127hi CD94− cells"
+
+— Cossarizza et al. 2021 (PMID:34910301; DOI:10.1002/eji.202170126; PMCID:PMC11115438) · `EV00317` · verified: yes
 
 ## CD14
 
@@ -134,6 +150,10 @@ Do not edit by hand.
 > "ILC1s as CD117− CRTH2−"
 
 — Bonne-Année, Bush & Nutman 2019 (PMID:31586075; DOI:10.1038/s41598-019-50308-8; PMCID:PMC6778123) · `EV00137` · verified: yes
+
+> "ILC2 are enriched among CD117−/lo CRTH2+ cells and express GATA-3, while lacking T-bet and Eomes"
+
+— Cossarizza et al. 2021 (PMID:34910301; DOI:10.1002/eji.202170126; PMCID:PMC11115438) · `EV00328` · verified: yes
 
 ## CD3
 

@@ -40,3 +40,35 @@ Do not edit by hand.
 > "The B cell receptor complex is composed of a membrane-bound immunoglobulin (IgD and IgM in mature naive B cells, IgA, IgG or IgE in activated B cells) and a heterodimer of Igα (CD79α) and Igβ (CD79β)."
 
 — Ehm et al. 2025 (PMID:40725184; DOI:10.3390/ijms26146935; PMCID:PMC12295076) · `EV00310` · verified: yes
+
+> "Naïve B cells express IgM and IgD and are CD27− and CD38−, they comprise about 60% of B cells in the peripheral blood"
+
+— Cossarizza et al. 2021 (PMID:34910301; DOI:10.1002/eji.202170126; PMCID:PMC11115438) · `EV00356` · verified: yes
+
+> "Naïve B Cells (N: Canonical Phenotype: CD19+, IgD+, CD27–, CD38+/–, CD24+/–)"
+
+— Sanz et al. 2019 (PMID:31681331; DOI:10.3389/fimmu.2019.02458; PMCID:PMC6813733) · `EV00357` · verified: yes
+
+> "These so-called double-negative B cells (DN, CD27−IgD−) have been shown to be composed by several subsets, among them a so-called DN2 that is increased in SLE and expresses CD11c"
+
+— Cossarizza et al. 2021 (PMID:34910301; DOI:10.1002/eji.202170126; PMCID:PMC11115438) · `EV00358` · verified: yes
+
+> "These so-called double-negative B cells (DN, CD27−IgD−) have been shown to be composed by several subsets, among them a so-called DN2 that is increased in SLE and expresses CD11c"
+
+— Cossarizza et al. 2021 (PMID:34910301; DOI:10.1002/eji.202170126; PMCID:PMC11115438) · `EV00359` · verified: yes
+
+> "DN cells are largely IgG+ or IgA+ and display a significant degree of somatic hypermutation albeit at a lower level than CD27+ memory cells."
+
+— Sanz et al. 2019 (PMID:31681331; DOI:10.3389/fimmu.2019.02458; PMCID:PMC6813733) · `EV00360` · verified: yes
+
+> "Further quadrants represent different subsets of memory B cells: in detail, CD27+ IgD+ are memory B cells which mostly express high levels of IgM and carry somatic mutations of their V(D)J rearrangements, whereas CD27+ IgD− memory B cells are class-switched and also carry somatic mutations"
+
+— Cossarizza et al. 2021 (PMID:34910301; DOI:10.1002/eji.202170126; PMCID:PMC11115438) · `EV00375` · verified: yes
+
+> "Further quadrants represent different subsets of memory B cells: in detail, CD27+ IgD+ are memory B cells which mostly express high levels of IgM and carry somatic mutations of their V(D)J rearrangements, whereas CD27+ IgD− memory B cells are class-switched and also carry somatic mutations"
+
+— Cossarizza et al. 2021 (PMID:34910301; DOI:10.1002/eji.202170126; PMCID:PMC11115438) · `EV00376` · verified: yes
+
+> "IgD– CD27+ cells comprise both IgM-only (pre-switch memory cells) and IgG, IgA, or IgE expressing cells (switched memory)"
+
+— Sanz et al. 2019 (PMID:31681331; DOI:10.3389/fimmu.2019.02458; PMCID:PMC6813733) · `EV00378` · verified: yes

@@ -48,6 +48,14 @@ existed hold `not_recorded`; that is an honest "unknown", never a guess, and
 nobody should fill it in retrospectively without evidence. `soulcap-evidence`
 warns about a blank `extracted_by`.
 
+Mapping-support rows (EV00315 onwards, added 4 Dec 2026) back one proposal in
+[mappings/curated_mappings.tsv](../mappings/curated_mappings.tsv) each: their
+`candidate_subject_ids` names that single SOULCAP cell type, `subject_id`
+stays blank until a curator confirms it, and `notes` starts "Mapping support:"
+or "Qualifies" with the mapping and what the quote shows. The proposal cites
+them in its `literature_evidence` column. `cell_type_label` uses the family
+names above, plus `monocyte`, `neutrophil`, `eosinophil` and `basophil`.
+
 ## Verification
 
 `uv run soulcap-evidence verify` checks each quote against the open-access full

@@ -5,7 +5,7 @@ Do not edit by hand.
 
 ## CCR7
 
-**Candidate SOULCAP cell types (unreviewed):** none found
+**Candidate SOULCAP cell types (unreviewed):** SOULCAP:SC000082 (CD4+ central memory alpha/beta T cell), SOULCAP:SC000085 (CD8+  central memory alpha/beta T cell), SOULCAP:SC000087 (Naive alpha/beta and gamma/delta T cell), SOULCAP:SC000089 (CD4+ naive alpha/beta T cell ), SOULCAP:SC000092 (CD8+ naive alpha/beta T cell ), SOULCAP:SC000096 (CD4+ effector memory alpha/beta T cell), SOULCAP:SC000099 (CD8+  effector memory alpha/beta T cell)
 
 > "CD3+/CD8−/CD4+/CCR7+/CD45RA+"
 
@@ -30,6 +30,34 @@ Do not edit by hand.
 > "Gating strategy identifying Tcm (Q1: CD4+ CD45RA− CCR7+) and Tem (Q4: CD4+ CD45RA− CCR7−)"
 
 — Gholizadeh F et al. 2026 (PMID:41928597; DOI:10.1002/eji.70177; PMCID:PMC13047356) · `EV00265` · verified: yes
+
+> "Thus, the combined staining of CD45RA and CCR7 can represent an effective experimental tool to distinguish naïve (CD45RA+CCR7+), Tcm (CD45RA− CCR7+), and Tem (CD45RA−CCR7−) cells."
+
+— Cossarizza et al. 2021 (PMID:34910301; DOI:10.1002/eji.202170126; PMCID:PMC11115438) · `EV00444` · verified: yes
+
+> "Thus, the combined staining of CD45RA and CCR7 can represent an effective experimental tool to distinguish naïve (CD45RA+CCR7+), Tcm (CD45RA− CCR7+), and Tem (CD45RA−CCR7−) cells."
+
+— Cossarizza et al. 2021 (PMID:34910301; DOI:10.1002/eji.202170126; PMCID:PMC11115438) · `EV00445` · verified: yes
+
+> "Thus, the combined staining of CD45RA and CCR7 can represent an effective experimental tool to distinguish naïve (CD45RA+CCR7+), Tcm (CD45RA− CCR7+), and Tem (CD45RA−CCR7−) cells."
+
+— Cossarizza et al. 2021 (PMID:34910301; DOI:10.1002/eji.202170126; PMCID:PMC11115438) · `EV00446` · verified: yes
+
+> "Thus, the combined staining of CD45RA and CCR7 can represent an effective experimental tool to distinguish naïve (CD45RA+CCR7+), Tcm (CD45RA− CCR7+), and Tem (CD45RA−CCR7−) cells."
+
+— Cossarizza et al. 2021 (PMID:34910301; DOI:10.1002/eji.202170126; PMCID:PMC11115438) · `EV00447` · verified: yes
+
+> "Thus, the combined staining of CD45RA and CCR7 can represent an effective experimental tool to distinguish naïve (CD45RA+CCR7+), Tcm (CD45RA− CCR7+), and Tem (CD45RA−CCR7−) cells."
+
+— Cossarizza et al. 2021 (PMID:34910301; DOI:10.1002/eji.202170126; PMCID:PMC11115438) · `EV00448` · verified: yes
+
+> "Thus, the combined staining of CD45RA and CCR7 can represent an effective experimental tool to distinguish naïve (CD45RA+CCR7+), Tcm (CD45RA− CCR7+), and Tem (CD45RA−CCR7−) cells."
+
+— Cossarizza et al. 2021 (PMID:34910301; DOI:10.1002/eji.202170126; PMCID:PMC11115438) · `EV00449` · verified: yes
+
+> "Thus, the combined staining of CD45RA and CCR7 can represent an effective experimental tool to distinguish naïve (CD45RA+CCR7+), Tcm (CD45RA− CCR7+), and Tem (CD45RA−CCR7−) cells."
+
+— Cossarizza et al. 2021 (PMID:34910301; DOI:10.1002/eji.202170126; PMCID:PMC11115438) · `EV00450` · verified: yes
 
 ## CD127
 
@@ -223,6 +251,14 @@ Do not edit by hand.
 
 — Kelm M et al. 2026 (PMID:41727470; DOI:10.3389/fimmu.2026.1739493; PMCID:PMC12920462) · `EV00203` · verified: yes
 
+> "T cells were identified as CD3+ and among these CD4+ T cells were selected."
+
+— Cossarizza et al. 2021 (PMID:34910301; DOI:10.1002/eji.202170126; PMCID:PMC11115438) · `EV00386` · verified: yes
+
+> "Approximately 95% of T cells express TCRαβ and 5% of T cells express TCRγδ in humans."
+
+— Wu et al. 2022 (PMID:35222392; DOI:10.3389/fimmu.2022.816005; PMCID:PMC8866817) · `EV00388` · verified: yes
+
 ## CD4
 
 **Candidate SOULCAP cell types (unreviewed):** SOULCAP:SC000047 (CD56+ CD4 T cell), SOULCAP:SC000048 (CD56+ CD8 T cell), SOULCAP:SC000050 (CD56+ CD4+ alpha/beta T cell), SOULCAP:SC000051 (CD56+ CD8+ alpha/beta T cell), SOULCAP:SC000052 (CD56+ CD4+/CD8+ alpha/beta T cell), SOULCAP:SC000053 (CD56+ CD4-/CD8- alpha/beta T cell), SOULCAP:SC000055 (CD56+ CD4+ gamma/delta T cell), SOULCAP:SC000056 (CD56+ CD8+ gamma/delta T cell), SOULCAP:SC000057 (CD56+ CD4+/CD8+ gamma/delta T cell), SOULCAP:SC000058 (CD56+ CD8-/CD8- gamma/delta T cell), SOULCAP:SC000062 (alpha/beta and gamma/delta CD4+ T cells), SOULCAP:SC000063 (alpha/beta and gamma/delta CD8+ T cells), SOULCAP:SC000064 (alpha/beta and gamma/delta CD4+ and CD8+ T cells), SOULCAP:SC000065 (alpha/beta and gamma/delta CD4- and CD8- T cells), SOULCAP:SC000066 (CD4+ alpha/beta T cell), SOULCAP:SC000067 (CD8+ alpha/beta T cell), SOULCAP:SC000068 (CD4+ and CD8+ alpha/beta T cell), SOULCAP:SC000069 (CD4- and CD8- alpha/beta T cell), SOULCAP:SC000070 (CD4+ gamma/delta T cell), SOULCAP:SC000071 (CD8+ gamma/delta T cell), SOULCAP:SC000072 (CD4+/CD8+ gamma/delta T cell), SOULCAP:SC000073 (CD4-/CD8- gamma/delta T cell), SOULCAP:SC000076 (CD4+ Conv TCRab), SOULCAP:SC000077 (CD8+ Conv TCRab), SOULCAP:SC000078 (CD4+/CD8+ Conv TCRab), SOULCAP:SC000079 (CD4-/CD8- Conv TCRab), SOULCAP:SC000109 (ConT Treg-like), SOULCAP:SC000110 (ConT Tfh-like), SOULCAP:SC000111 (Th1-like), SOULCAP:SC000112 (Th2-like), SOULCAP:SC000113 (Th9-like), SOULCAP:SC000114 (Th17-like), SOULCAP:SC000115 (CD4 PanT helper), SOULCAP:SC000116 (Th1-like), SOULCAP:SC000117 (Th2-like), SOULCAP:SC000118 (Th9-like), SOULCAP:SC000119 (Th17-like), SOULCAP:SC000121 (CD4 PanT Treg)
@@ -235,9 +271,45 @@ Do not edit by hand.
 
 — Finak G et al. 2016 (PMID:26861911; DOI:10.1038/srep20686; PMCID:PMC4748244) · `EV00206` · verified: yes
 
+> "T cells were identified as CD3+ and among these CD4+ T cells were selected."
+
+— Cossarizza et al. 2021 (PMID:34910301; DOI:10.1002/eji.202170126; PMCID:PMC11115438) · `EV00387` · verified: yes
+
+> "The overwhelming majority of adaptive immune cells are TCR alpha and beta (αβ) positive with the expression of either CD4 or CD8, while double-negative (DN) T cells, which are CD3 positive but lack both CD4 and CD8 coreceptors, can express either TCRaβ or TCR gamma and delta (γδ) and do not express natural killer (NK) T cell markers."
+
+— Wu et al. 2022 (PMID:35222392; DOI:10.3389/fimmu.2022.816005; PMCID:PMC8866817) · `EV00391` · verified: yes
+
+> "The overwhelming majority of adaptive immune cells are TCR alpha and beta (αβ) positive with the expression of either CD4 or CD8, while double-negative (DN) T cells, which are CD3 positive but lack both CD4 and CD8 coreceptors, can express either TCRaβ or TCR gamma and delta (γδ) and do not express natural killer (NK) T cell markers."
+
+— Wu et al. 2022 (PMID:35222392; DOI:10.3389/fimmu.2022.816005; PMCID:PMC8866817) · `EV00392` · verified: yes
+
+> "The overwhelming majority of adaptive immune cells are TCR alpha and beta (αβ) positive with the expression of either CD4 or CD8, while double-negative (DN) T cells, which are CD3 positive but lack both CD4 and CD8 coreceptors, can express either TCRaβ or TCR gamma and delta (γδ) and do not express natural killer (NK) T cell markers."
+
+— Wu et al. 2022 (PMID:35222392; DOI:10.3389/fimmu.2022.816005; PMCID:PMC8866817) · `EV00394` · verified: yes
+
+> "Almost all CD8+ T cells and CD4+ T cells are TCRαβ+ T cells, while DN T cells contain both TCRαβ+ T cells and TCRγδ+ T cells in different proportions"
+
+— Wu et al. 2022 (PMID:35222392; DOI:10.3389/fimmu.2022.816005; PMCID:PMC8866817) · `EV00396` · verified: yes
+
+> "Almost all CD8+ T cells and CD4+ T cells are TCRαβ+ T cells, while DN T cells contain both TCRαβ+ T cells and TCRγδ+ T cells in different proportions"
+
+— Wu et al. 2022 (PMID:35222392; DOI:10.3389/fimmu.2022.816005; PMCID:PMC8866817) · `EV00398` · verified: yes
+
+> "Human γδ T cell differentiation involves a Notch-independent DN pathway generating mature DN and SP (CD8+) γδ T cells, and a Notch-dependent DP pathway producing immature CD4+ SP cells followed by DP γδ T cells."
+
+— Hu et al. 2023 (PMID:37989744; DOI:10.1038/s41392-023-01653-8; PMCID:PMC10663641) · `EV00440` · verified: yes
+
+> "DP T cells can be found in the blood of healthy individuals where they account for about 1% of all T cells within PBMCs" … "In peripheral blood from RA patients, CD4CD8 DP T cells expressed almost exclusively (99,3%) αβ T cell receptors"
+
+— Quandt et al. 2014 (PMID:24667579; DOI:10.1371/journal.pone.0093293; PMCID:PMC3965555) · `EV00442` · verified: yes
+
+> "DP T cells can be found in the blood of healthy individuals where they account for about 1% of all T cells within PBMCs" … "In peripheral blood from RA patients, CD4CD8 DP T cells expressed almost exclusively (99,3%) αβ T cell receptors"
+
+— Quandt et al. 2014 (PMID:24667579; DOI:10.1371/journal.pone.0093293; PMCID:PMC3965555) · `EV00443` · verified: yes
+
 ## CD45RA
 
-**Candidate SOULCAP cell types (unreviewed):** none found
+**Candidate SOULCAP cell types (unreviewed):** SOULCAP:SC000092 (CD8+ naive alpha/beta T cell ), SOULCAP:SC000103 (CD4+ CD45RA+ effector memory alpha/beta T cell )
 
 > "CD3+/CD8−/CD4+/CCR7+/CD45RA+"
 
@@ -259,6 +331,114 @@ Do not edit by hand.
 
 — Gholizadeh F et al. 2026 (PMID:41928597; DOI:10.1002/eji.70177; PMCID:PMC13047356) · `EV00263` · verified: yes
 
+> "The naïve CD8+ T cell pool has traditionally been viewed as phenotypically homogeneous, identified through expression of the CD45RA isoform of the CD45 gene, and lymph node homing receptors CCR7 and/or CD62L (L-selectin)."
+
+— Cossarizza et al. 2021 (PMID:34910301; DOI:10.1002/eji.202170126; PMCID:PMC11115438) · `EV00451` · verified: yes
+
+> "To identify the differentiation stages of conventional CD4+ T cells (CD127+CD25−/low), the combined staining of the surface markers CCR7, CD45RA, CXCR5, and CD95 is instrumental to distinguish between naïve and memory T cell subsets (Tscm, Tcm, Tem, Temra, and cTfh)" … "Many CMV-specific CD8+ T cells exhibit a terminal effector T cell (TTE) phenotype with re-expression of CD45RA (sometimes referred to as TEMRA)"
+
+— Cossarizza et al. 2021 (PMID:34910301; DOI:10.1002/eji.202170126; PMCID:PMC11115438) · `EV00452` · verified: yes
+
+## CD56
+
+**Candidate SOULCAP cell types (unreviewed):** SOULCAP:SC000046 (CD56+ T cell), SOULCAP:SC000047 (CD56+ CD4 T cell), SOULCAP:SC000048 (CD56+ CD8 T cell), SOULCAP:SC000049 (CD56+ alpha/beta T cell), SOULCAP:SC000050 (CD56+ CD4+ alpha/beta T cell), SOULCAP:SC000051 (CD56+ CD8+ alpha/beta T cell), SOULCAP:SC000052 (CD56+ CD4+/CD8+ alpha/beta T cell), SOULCAP:SC000053 (CD56+ CD4-/CD8- alpha/beta T cell)
+
+> "CD3+CD56- T cells, CD3+CD56+ NKT cells and CD3-CD56+ NK cells are defined using Gate 5"
+
+— Cossarizza et al. 2021 (PMID:34910301; DOI:10.1002/eji.202170126; PMCID:PMC11115438) · `EV00399` · verified: yes
+
+> "CD3+CD56- T cells, CD3+CD56+ NKT cells and CD3-CD56+ NK cells are defined using Gate 5"
+
+— Cossarizza et al. 2021 (PMID:34910301; DOI:10.1002/eji.202170126; PMCID:PMC11115438) · `EV00400` · verified: yes
+
+> "CD3+CD56- T cells, CD3+CD56+ NKT cells and CD3-CD56+ NK cells are defined using Gate 5"
+
+— Cossarizza et al. 2021 (PMID:34910301; DOI:10.1002/eji.202170126; PMCID:PMC11115438) · `EV00401` · verified: yes
+
+> "CD3+CD56- T cells, CD3+CD56+ NKT cells and CD3-CD56+ NK cells are defined using Gate 5"
+
+— Cossarizza et al. 2021 (PMID:34910301; DOI:10.1002/eji.202170126; PMCID:PMC11115438) · `EV00402` · verified: yes
+
+> "CD3+CD56- T cells, CD3+CD56+ NKT cells and CD3-CD56+ NK cells are defined using Gate 5"
+
+— Cossarizza et al. 2021 (PMID:34910301; DOI:10.1002/eji.202170126; PMCID:PMC11115438) · `EV00403` · verified: yes
+
+> "CD3+CD56- T cells, CD3+CD56+ NKT cells and CD3-CD56+ NK cells are defined using Gate 5"
+
+— Cossarizza et al. 2021 (PMID:34910301; DOI:10.1002/eji.202170126; PMCID:PMC11115438) · `EV00404` · verified: yes
+
+> "CD3+CD56- T cells, CD3+CD56+ NKT cells and CD3-CD56+ NK cells are defined using Gate 5"
+
+— Cossarizza et al. 2021 (PMID:34910301; DOI:10.1002/eji.202170126; PMCID:PMC11115438) · `EV00405` · verified: yes
+
+> "CD3+CD56- T cells, CD3+CD56+ NKT cells and CD3-CD56+ NK cells are defined using Gate 5"
+
+— Cossarizza et al. 2021 (PMID:34910301; DOI:10.1002/eji.202170126; PMCID:PMC11115438) · `EV00406` · verified: yes
+
+> "CD56 is the archetypal phenotypic marker of natural killer cells but can actually be expressed by many more immune cells, including alpha beta T cells, gamma delta T cells, dendritic cells, and monocytes."
+
+— Van Acker et al. 2017 (PMID:28791027; DOI:10.3389/fimmu.2017.00892; PMCID:PMC5522883) · `EV00407` · verified: yes
+
+> "CD56 is the archetypal phenotypic marker of natural killer cells but can actually be expressed by many more immune cells, including alpha beta T cells, gamma delta T cells, dendritic cells, and monocytes."
+
+— Van Acker et al. 2017 (PMID:28791027; DOI:10.3389/fimmu.2017.00892; PMCID:PMC5522883) · `EV00408` · verified: yes
+
+> "CD56 is the archetypal phenotypic marker of natural killer cells but can actually be expressed by many more immune cells, including alpha beta T cells, gamma delta T cells, dendritic cells, and monocytes."
+
+— Van Acker et al. 2017 (PMID:28791027; DOI:10.3389/fimmu.2017.00892; PMCID:PMC5522883) · `EV00409` · verified: yes
+
+> "CD56 is the archetypal phenotypic marker of natural killer cells but can actually be expressed by many more immune cells, including alpha beta T cells, gamma delta T cells, dendritic cells, and monocytes."
+
+— Van Acker et al. 2017 (PMID:28791027; DOI:10.3389/fimmu.2017.00892; PMCID:PMC5522883) · `EV00410` · verified: yes
+
+> "CD56 is the archetypal phenotypic marker of natural killer cells but can actually be expressed by many more immune cells, including alpha beta T cells, gamma delta T cells, dendritic cells, and monocytes."
+
+— Van Acker et al. 2017 (PMID:28791027; DOI:10.3389/fimmu.2017.00892; PMCID:PMC5522883) · `EV00411` · verified: yes
+
+> "CD56 is the archetypal phenotypic marker of natural killer cells but can actually be expressed by many more immune cells, including alpha beta T cells, gamma delta T cells, dendritic cells, and monocytes."
+
+— Van Acker et al. 2017 (PMID:28791027; DOI:10.3389/fimmu.2017.00892; PMCID:PMC5522883) · `EV00412` · verified: yes
+
+> "CD56 is the archetypal phenotypic marker of natural killer cells but can actually be expressed by many more immune cells, including alpha beta T cells, gamma delta T cells, dendritic cells, and monocytes."
+
+— Van Acker et al. 2017 (PMID:28791027; DOI:10.3389/fimmu.2017.00892; PMCID:PMC5522883) · `EV00413` · verified: yes
+
+> "CD56 is the archetypal phenotypic marker of natural killer cells but can actually be expressed by many more immune cells, including alpha beta T cells, gamma delta T cells, dendritic cells, and monocytes."
+
+— Van Acker et al. 2017 (PMID:28791027; DOI:10.3389/fimmu.2017.00892; PMCID:PMC5522883) · `EV00414` · verified: yes
+
+> "many studies have incorrectly classified CD56+ T cells as NKT cells"
+
+— Gherardin et al. 2018 (PMID:29437263; DOI:10.1111/imcb.12021; PMCID:PMC6446826) · `EV00420` · verified: yes
+
+> "many studies have incorrectly classified CD56+ T cells as NKT cells"
+
+— Gherardin et al. 2018 (PMID:29437263; DOI:10.1111/imcb.12021; PMCID:PMC6446826) · `EV00421` · verified: yes
+
+> "many studies have incorrectly classified CD56+ T cells as NKT cells"
+
+— Gherardin et al. 2018 (PMID:29437263; DOI:10.1111/imcb.12021; PMCID:PMC6446826) · `EV00422` · verified: yes
+
+> "many studies have incorrectly classified CD56+ T cells as NKT cells"
+
+— Gherardin et al. 2018 (PMID:29437263; DOI:10.1111/imcb.12021; PMCID:PMC6446826) · `EV00423` · verified: yes
+
+> "many studies have incorrectly classified CD56+ T cells as NKT cells"
+
+— Gherardin et al. 2018 (PMID:29437263; DOI:10.1111/imcb.12021; PMCID:PMC6446826) · `EV00424` · verified: yes
+
+> "many studies have incorrectly classified CD56+ T cells as NKT cells"
+
+— Gherardin et al. 2018 (PMID:29437263; DOI:10.1111/imcb.12021; PMCID:PMC6446826) · `EV00425` · verified: yes
+
+> "many studies have incorrectly classified CD56+ T cells as NKT cells"
+
+— Gherardin et al. 2018 (PMID:29437263; DOI:10.1111/imcb.12021; PMCID:PMC6446826) · `EV00426` · verified: yes
+
+> "many studies have incorrectly classified CD56+ T cells as NKT cells"
+
+— Gherardin et al. 2018 (PMID:29437263; DOI:10.1111/imcb.12021; PMCID:PMC6446826) · `EV00427` · verified: yes
+
 ## CD8
 
 **Candidate SOULCAP cell types (unreviewed):** SOULCAP:SC000047 (CD56+ CD4 T cell), SOULCAP:SC000048 (CD56+ CD8 T cell), SOULCAP:SC000050 (CD56+ CD4+ alpha/beta T cell), SOULCAP:SC000051 (CD56+ CD8+ alpha/beta T cell), SOULCAP:SC000052 (CD56+ CD4+/CD8+ alpha/beta T cell), SOULCAP:SC000053 (CD56+ CD4-/CD8- alpha/beta T cell), SOULCAP:SC000055 (CD56+ CD4+ gamma/delta T cell), SOULCAP:SC000056 (CD56+ CD8+ gamma/delta T cell), SOULCAP:SC000057 (CD56+ CD4+/CD8+ gamma/delta T cell), SOULCAP:SC000058 (CD56+ CD8-/CD8- gamma/delta T cell), SOULCAP:SC000062 (alpha/beta and gamma/delta CD4+ T cells), SOULCAP:SC000063 (alpha/beta and gamma/delta CD8+ T cells), SOULCAP:SC000064 (alpha/beta and gamma/delta CD4+ and CD8+ T cells), SOULCAP:SC000065 (alpha/beta and gamma/delta CD4- and CD8- T cells), SOULCAP:SC000066 (CD4+ alpha/beta T cell), SOULCAP:SC000067 (CD8+ alpha/beta T cell), SOULCAP:SC000068 (CD4+ and CD8+ alpha/beta T cell), SOULCAP:SC000069 (CD4- and CD8- alpha/beta T cell), SOULCAP:SC000070 (CD4+ gamma/delta T cell), SOULCAP:SC000071 (CD8+ gamma/delta T cell), SOULCAP:SC000072 (CD4+/CD8+ gamma/delta T cell), SOULCAP:SC000073 (CD4-/CD8- gamma/delta T cell), SOULCAP:SC000076 (CD4+ Conv TCRab), SOULCAP:SC000077 (CD8+ Conv TCRab), SOULCAP:SC000078 (CD4+/CD8+ Conv TCRab), SOULCAP:SC000079 (CD4-/CD8- Conv TCRab), SOULCAP:SC000115 (CD4 PanT helper), SOULCAP:SC000116 (Th1-like), SOULCAP:SC000117 (Th2-like), SOULCAP:SC000118 (Th9-like), SOULCAP:SC000119 (Th17-like), SOULCAP:SC000121 (CD4 PanT Treg)
@@ -270,6 +450,18 @@ Do not edit by hand.
 > "CD3+/CD8+/CD4−/CCR7+/CD45RA+"
 
 — Finak G et al. 2016 (PMID:26861911; DOI:10.1038/srep20686; PMCID:PMC4748244) · `EV00207` · verified: yes
+
+> "The overwhelming majority of adaptive immune cells are TCR alpha and beta (αβ) positive with the expression of either CD4 or CD8, while double-negative (DN) T cells, which are CD3 positive but lack both CD4 and CD8 coreceptors, can express either TCRaβ or TCR gamma and delta (γδ) and do not express natural killer (NK) T cell markers."
+
+— Wu et al. 2022 (PMID:35222392; DOI:10.3389/fimmu.2022.816005; PMCID:PMC8866817) · `EV00393` · verified: yes
+
+> "Almost all CD8+ T cells and CD4+ T cells are TCRαβ+ T cells, while DN T cells contain both TCRαβ+ T cells and TCRγδ+ T cells in different proportions"
+
+— Wu et al. 2022 (PMID:35222392; DOI:10.3389/fimmu.2022.816005; PMCID:PMC8866817) · `EV00397` · verified: yes
+
+> "Human γδ T cell differentiation involves a Notch-independent DN pathway generating mature DN and SP (CD8+) γδ T cells, and a Notch-dependent DP pathway producing immature CD4+ SP cells followed by DP γδ T cells."
+
+— Hu et al. 2023 (PMID:37989744; DOI:10.1038/s41392-023-01653-8; PMCID:PMC10663641) · `EV00441` · verified: yes
 
 ## TCRab
 
@@ -286,3 +478,7 @@ Do not edit by hand.
 > "the conserved nature of these intra-membrane and membrane-proximal interactions facilitates assembly of Igα/Igβ with five different classes of mIg molecules (IgD, IgM, IgG, IgA and IgE) as well as assembly of the three conserved CD3 dimers with TCRαβ or TCRγδ."
 
 — Xie et al. 2023 (PMID:36109597; DOI:10.1038/s41422-022-00724-9; PMCID:PMC9476432) · `EV00296` · verified: yes
+
+> "Approximately 95% of T cells express TCRαβ and 5% of T cells express TCRγδ in humans."
+
+— Wu et al. 2022 (PMID:35222392; DOI:10.3389/fimmu.2022.816005; PMCID:PMC8866817) · `EV00389` · verified: yes

@@ -28,3 +28,31 @@ Do not edit by hand.
 > "Gating strategy identifying Tcm (Q1: CD4+ CD45RA− CCR7+) and Tem (Q4: CD4+ CD45RA− CCR7−)"
 
 — Gholizadeh F et al. 2026 (PMID:41928597; DOI:10.1002/eji.70177; PMCID:PMC13047356) · `EV00265` · verified: yes
+
+> "Thus, the combined staining of CD45RA and CCR7 can represent an effective experimental tool to distinguish naïve (CD45RA+CCR7+), Tcm (CD45RA− CCR7+), and Tem (CD45RA−CCR7−) cells."
+
+— Cossarizza et al. 2021 (PMID:34910301; DOI:10.1002/eji.202170126; PMCID:PMC11115438) · `EV00444` · verified: yes
+
+> "Thus, the combined staining of CD45RA and CCR7 can represent an effective experimental tool to distinguish naïve (CD45RA+CCR7+), Tcm (CD45RA− CCR7+), and Tem (CD45RA−CCR7−) cells."
+
+— Cossarizza et al. 2021 (PMID:34910301; DOI:10.1002/eji.202170126; PMCID:PMC11115438) · `EV00445` · verified: yes
+
+> "Thus, the combined staining of CD45RA and CCR7 can represent an effective experimental tool to distinguish naïve (CD45RA+CCR7+), Tcm (CD45RA− CCR7+), and Tem (CD45RA−CCR7−) cells."
+
+— Cossarizza et al. 2021 (PMID:34910301; DOI:10.1002/eji.202170126; PMCID:PMC11115438) · `EV00446` · verified: yes
+
+> "Thus, the combined staining of CD45RA and CCR7 can represent an effective experimental tool to distinguish naïve (CD45RA+CCR7+), Tcm (CD45RA− CCR7+), and Tem (CD45RA−CCR7−) cells."
+
+— Cossarizza et al. 2021 (PMID:34910301; DOI:10.1002/eji.202170126; PMCID:PMC11115438) · `EV00447` · verified: yes
+
+> "Thus, the combined staining of CD45RA and CCR7 can represent an effective experimental tool to distinguish naïve (CD45RA+CCR7+), Tcm (CD45RA− CCR7+), and Tem (CD45RA−CCR7−) cells."
+
+— Cossarizza et al. 2021 (PMID:34910301; DOI:10.1002/eji.202170126; PMCID:PMC11115438) · `EV00448` · verified: yes
+
+> "Thus, the combined staining of CD45RA and CCR7 can represent an effective experimental tool to distinguish naïve (CD45RA+CCR7+), Tcm (CD45RA− CCR7+), and Tem (CD45RA−CCR7−) cells."
+
+— Cossarizza et al. 2021 (PMID:34910301; DOI:10.1002/eji.202170126; PMCID:PMC11115438) · `EV00449` · verified: yes
+
+> "Thus, the combined staining of CD45RA and CCR7 can represent an effective experimental tool to distinguish naïve (CD45RA+CCR7+), Tcm (CD45RA− CCR7+), and Tem (CD45RA−CCR7−) cells."
+
+— Cossarizza et al. 2021 (PMID:34910301; DOI:10.1002/eji.202170126; PMCID:PMC11115438) · `EV00450` · verified: yes

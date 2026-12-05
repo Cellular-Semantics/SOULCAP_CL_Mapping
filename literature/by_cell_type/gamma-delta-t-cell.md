@@ -39,6 +39,74 @@ Do not edit by hand.
 
 — Karunathilaka et al. 2022 (PMID:35193613; DOI:10.1186/s12979-022-00269-w; PMCID:PMC8862246) · `EV00088` · verified: no
 
+## CD4
+
+**Candidate SOULCAP cell types (unreviewed):** SOULCAP:SC000070 (CD4+ gamma/delta T cell), SOULCAP:SC000072 (CD4+/CD8+ gamma/delta T cell), SOULCAP:SC000073 (CD4-/CD8- gamma/delta T cell)
+
+> "Human γδ T cell differentiation involves a Notch-independent DN pathway generating mature DN and SP (CD8+) γδ T cells, and a Notch-dependent DP pathway producing immature CD4+ SP cells followed by DP γδ T cells."
+
+— Hu et al. 2023 (PMID:37989744; DOI:10.1038/s41392-023-01653-8; PMCID:PMC10663641) · `EV00436` · verified: yes
+
+> "Human γδ T cell differentiation involves a Notch-independent DN pathway generating mature DN and SP (CD8+) γδ T cells, and a Notch-dependent DP pathway producing immature CD4+ SP cells followed by DP γδ T cells."
+
+— Hu et al. 2023 (PMID:37989744; DOI:10.1038/s41392-023-01653-8; PMCID:PMC10663641) · `EV00438` · verified: yes
+
+> "Human γδ T cell differentiation involves a Notch-independent DN pathway generating mature DN and SP (CD8+) γδ T cells, and a Notch-dependent DP pathway producing immature CD4+ SP cells followed by DP γδ T cells."
+
+— Hu et al. 2023 (PMID:37989744; DOI:10.1038/s41392-023-01653-8; PMCID:PMC10663641) · `EV00439` · verified: yes
+
+## CD56
+
+**Candidate SOULCAP cell types (unreviewed):** SOULCAP:SC000054 (CD56+ gamma/delta T cell), SOULCAP:SC000055 (CD56+ CD4+ gamma/delta T cell), SOULCAP:SC000056 (CD56+ CD8+ gamma/delta T cell), SOULCAP:SC000057 (CD56+ CD4+/CD8+ gamma/delta T cell), SOULCAP:SC000058 (CD56+ CD8-/CD8- gamma/delta T cell)
+
+> "CD56 is the archetypal phenotypic marker of natural killer cells but can actually be expressed by many more immune cells, including alpha beta T cells, gamma delta T cells, dendritic cells, and monocytes."
+
+— Van Acker et al. 2017 (PMID:28791027; DOI:10.3389/fimmu.2017.00892; PMCID:PMC5522883) · `EV00415` · verified: yes
+
+> "CD56 is the archetypal phenotypic marker of natural killer cells but can actually be expressed by many more immune cells, including alpha beta T cells, gamma delta T cells, dendritic cells, and monocytes."
+
+— Van Acker et al. 2017 (PMID:28791027; DOI:10.3389/fimmu.2017.00892; PMCID:PMC5522883) · `EV00416` · verified: yes
+
+> "CD56 is the archetypal phenotypic marker of natural killer cells but can actually be expressed by many more immune cells, including alpha beta T cells, gamma delta T cells, dendritic cells, and monocytes."
+
+— Van Acker et al. 2017 (PMID:28791027; DOI:10.3389/fimmu.2017.00892; PMCID:PMC5522883) · `EV00417` · verified: yes
+
+> "CD56 is the archetypal phenotypic marker of natural killer cells but can actually be expressed by many more immune cells, including alpha beta T cells, gamma delta T cells, dendritic cells, and monocytes."
+
+— Van Acker et al. 2017 (PMID:28791027; DOI:10.3389/fimmu.2017.00892; PMCID:PMC5522883) · `EV00418` · verified: yes
+
+> "CD56 is the archetypal phenotypic marker of natural killer cells but can actually be expressed by many more immune cells, including alpha beta T cells, gamma delta T cells, dendritic cells, and monocytes."
+
+— Van Acker et al. 2017 (PMID:28791027; DOI:10.3389/fimmu.2017.00892; PMCID:PMC5522883) · `EV00419` · verified: yes
+
+> "many studies have incorrectly classified CD56+ T cells as NKT cells"
+
+— Gherardin et al. 2018 (PMID:29437263; DOI:10.1111/imcb.12021; PMCID:PMC6446826) · `EV00428` · verified: yes
+
+> "many studies have incorrectly classified CD56+ T cells as NKT cells"
+
+— Gherardin et al. 2018 (PMID:29437263; DOI:10.1111/imcb.12021; PMCID:PMC6446826) · `EV00429` · verified: yes
+
+> "many studies have incorrectly classified CD56+ T cells as NKT cells"
+
+— Gherardin et al. 2018 (PMID:29437263; DOI:10.1111/imcb.12021; PMCID:PMC6446826) · `EV00430` · verified: yes
+
+> "many studies have incorrectly classified CD56+ T cells as NKT cells"
+
+— Gherardin et al. 2018 (PMID:29437263; DOI:10.1111/imcb.12021; PMCID:PMC6446826) · `EV00431` · verified: yes
+
+> "many studies have incorrectly classified CD56+ T cells as NKT cells"
+
+— Gherardin et al. 2018 (PMID:29437263; DOI:10.1111/imcb.12021; PMCID:PMC6446826) · `EV00432` · verified: yes
+
+## CD8
+
+**Candidate SOULCAP cell types (unreviewed):** SOULCAP:SC000071 (CD8+ gamma/delta T cell)
+
+> "Human γδ T cell differentiation involves a Notch-independent DN pathway generating mature DN and SP (CD8+) γδ T cells, and a Notch-dependent DP pathway producing immature CD4+ SP cells followed by DP γδ T cells."
+
+— Hu et al. 2023 (PMID:37989744; DOI:10.1038/s41392-023-01653-8; PMCID:PMC10663641) · `EV00437` · verified: yes
+
 ## TCR Vγ9
 
 **Candidate SOULCAP cell types (unreviewed):** SOULCAP:SC000122 (Vg9 Vd2)
@@ -114,3 +182,11 @@ Do not edit by hand.
 > "the conserved nature of these intra-membrane and membrane-proximal interactions facilitates assembly of Igα/Igβ with five different classes of mIg molecules (IgD, IgM, IgG, IgA and IgE) as well as assembly of the three conserved CD3 dimers with TCRαβ or TCRγδ."
 
 — Xie et al. 2023 (PMID:36109597; DOI:10.1038/s41422-022-00724-9; PMCID:PMC9476432) · `EV00297` · verified: yes
+
+> "Approximately 95% of T cells express TCRαβ and 5% of T cells express TCRγδ in humans."
+
+— Wu et al. 2022 (PMID:35222392; DOI:10.3389/fimmu.2022.816005; PMCID:PMC8866817) · `EV00390` · verified: yes
+
+> "The overwhelming majority of adaptive immune cells are TCR alpha and beta (αβ) positive with the expression of either CD4 or CD8, while double-negative (DN) T cells, which are CD3 positive but lack both CD4 and CD8 coreceptors, can express either TCRaβ or TCR gamma and delta (γδ) and do not express natural killer (NK) T cell markers."
+
+— Wu et al. 2022 (PMID:35222392; DOI:10.3389/fimmu.2022.816005; PMCID:PMC8866817) · `EV00395` · verified: yes

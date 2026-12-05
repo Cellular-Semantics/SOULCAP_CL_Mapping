@@ -188,7 +188,9 @@ matching and CL axioms refreshed from Ubergraph:
 proposals is contradicted; 28 gained marker support through GO. Findings for
 Dr. Diehl and David: the redefined `CL:0000803` term (M1), eight CD56+ T cell
 rows mapped to an alpha-beta-only NKT term, six rows the Sheet's syntax errors
-block, and eleven Exact proposals that rest on the name alone. Still the
+block, eleven Exact proposals that rest on the name alone, and four
+match-type or term choices the literature questions. Every proposal now
+cites verified literature (138 quotes from 12 open-access papers). Still the
 evidence half of M3; the blocker above is unchanged.
 
 ---

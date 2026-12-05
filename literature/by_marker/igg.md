@@ -28,3 +28,11 @@ Do not edit by hand.
 > "The B cell receptor complex is composed of a membrane-bound immunoglobulin (IgD and IgM in mature naive B cells, IgA, IgG or IgE in activated B cells) and a heterodimer of Igα (CD79α) and Igβ (CD79β)."
 
 — Ehm et al. 2025 (PMID:40725184; DOI:10.3390/ijms26146935; PMCID:PMC12295076) · `EV00312` · verified: yes
+
+> "IgD– CD27+ cells comprise both IgM-only (pre-switch memory cells) and IgG, IgA, or IgE expressing cells (switched memory)"
+
+— Sanz et al. 2019 (PMID:31681331; DOI:10.3389/fimmu.2019.02458; PMCID:PMC6813733) · `EV00380` · verified: yes
+
+> "B cells that undergo CSR will lose expression of IgM and IgD and can be gated as CD19+IgM-IgD-" … "Thus, a class-switched (IgM-IgD-) B cell will only express a BCR with one immunoglobulin heavy chain isotype."
+
+— Cossarizza et al. 2021 (PMID:34910301; DOI:10.1002/eji.202170126; PMCID:PMC11115438) · `EV00384` · verified: yes

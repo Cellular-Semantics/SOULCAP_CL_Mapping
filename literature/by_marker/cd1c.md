@@ -20,3 +20,11 @@ Do not edit by hand.
 > "In the blood, DC subtypes include CD11C+ conventional DCs (cDCs), consisting of either CD141+ or CD1C+ cells"
 
 — Villani AC et al. 2017 (PMID:28428369; DOI:10.1126/science.aah4573) · `EV00069` · verified: not_checked
+
+> "Human DCs traditionally include cDCs, namely CD1c+ cDC2 and CLEC9A+XCR1+CADM1+CD141+ cDC1 and CD123+ pDCs"
+
+— Cossarizza et al. 2021 (PMID:34910301; DOI:10.1002/eji.202170126; PMCID:PMC11115438) · `EV00330` · verified: yes
+
+> "Human DCs traditionally include cDCs, namely CD1c+ cDC2 and CLEC9A+XCR1+CADM1+CD141+ cDC1 and CD123+ pDCs"
+
+— Cossarizza et al. 2021 (PMID:34910301; DOI:10.1002/eji.202170126; PMCID:PMC11115438) · `EV00332` · verified: yes

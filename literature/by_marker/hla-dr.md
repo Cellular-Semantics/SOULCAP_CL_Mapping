@@ -21,6 +21,12 @@ Do not edit by hand.
 
 — Erokhina et al. 2018 (PMID:29363179) · `EV00268` · verified: not_checked
 
+## basophil
+
+> "As basophils have also been shown to express CD123[25], and can also be defined as LIN-CD33+HLA-DR-"
+
+— Gustafson et al. 2015 (PMID:25799053; DOI:10.1371/journal.pone.0121546; PMCID:PMC4370675) · `EV00338` · verified: yes
+
 ## dendritic cell
 
 > "DCs were defined as live, LIN(CD3, CD19, CD56)−CD14−HLA-DR+ cells."

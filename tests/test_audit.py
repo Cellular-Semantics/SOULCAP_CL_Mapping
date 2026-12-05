@@ -532,3 +532,32 @@ def test_deterministic_mode_drops_clock_and_mtime(snapshot, monkeypatch):
     data = audit.build_audit(snapshot, NOW)
     assert data["generated_utc"] == NOW.isoformat()
     assert any("modified_utc" in item for item in data["inputs"])
+
+
+def test_cited_literature_evidence_must_be_verified(snapshot):
+    rows = registry.read_table(snapshot / audit.INPUTS["mappings"])
+    evidence = [
+        {
+            "evidence_id": "EV1",
+            "verified": "yes",
+            "supports_or_contradicts": "supports",
+        },
+        {"evidence_id": "EV2", "verified": "no", "supports_or_contradicts": "supports"},
+        {
+            "evidence_id": "EV3",
+            "verified": "yes",
+            "supports_or_contradicts": "qualifies",
+        },
+    ]
+    table(snapshot, "evidence", evidence)
+    for cited, expected, absent in (
+        ("EV1", set(), {"literature_evidence_unverified", "literature_only_qualifies"}),
+        ("EV1|EV9", {"literature_evidence_unverified"}, set()),
+        ("EV2", {"literature_evidence_unverified"}, set()),
+        ("EV3", {"literature_only_qualifies"}, {"literature_evidence_unverified"}),
+        ("EV1|EV3", set(), {"literature_only_qualifies"}),
+    ):
+        table(snapshot, "mappings", [{**rows[0], "literature_evidence": cited}])
+        found = codes(audit.build_audit(snapshot, NOW))
+        assert expected <= found, cited
+        assert not (absent & found), cited

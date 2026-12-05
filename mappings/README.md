@@ -36,6 +36,15 @@ recorded in structured form. Original narrative evidence is retained in
 `reports/candidate_cl_mappings_narrative.md`. Do not invent citations when
 transferring evidence from that archive.
 
+`literature_evidence` holds evidence IDs from
+[literature/evidence.tsv](../literature/evidence.tsv), `|`-separated (for
+example `EV00315|EV00316`). Each cited row must be a verified quote
+(`verified = yes`); `soulcap-audit` reports a missing or unverified ID as
+`literature_evidence_unverified`, and warns (`literature_only_qualifies`)
+when every cited quote qualifies rather than supports the proposal. All 80
+proposals cite literature since 4 Dec 2026; see
+[reports/mapping_audit_2026-12.md](../reports/mapping_audit_2026-12.md#literature-support).
+
 `evidence_override` is historical provenance only and no longer controls
 computed marker evidence or confidence. The actual sheet CL ID is compared
 with each proposal on every export; agreement does not erase phenotype

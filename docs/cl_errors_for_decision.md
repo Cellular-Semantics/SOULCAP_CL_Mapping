@@ -28,6 +28,7 @@ existing obophenotype/cell-ontology issue or PR unless noted.
 | I6 | `CL:0000560 band form neutrophil` | Text CD35-negative, axiom CD35-positive | Fix the text or the axiom |
 | I7 | `CL:0002218 immature dendritic epithelial T cell precursor`, `CL:0002378 immature Vgamma2-positive fetal thymocyte` | Defined as double negative thymocytes, not under that term | Add the parent or reword |
 | I8 | `CL:4033086 lipid-associated macrophage` | Defined as tissue-resident, not under that term | Add the parent or reword |
+| I10 | `CL:0000971 IgM memory B cell` | Defined as an unswitched memory B cell, which CL defines as IgD-positive; this term is IgD-negative | Reword the definition, or change what "unswitched" means in CL |
 | E10 | `CL:0002425 early T lineage precursor` | Text CD127-negative, axiom CD127-positive | Fix the text or the axiom, or split by species |
 | E11 | `CL:0000049 common myeloid progenitor` | Defined as a progenitor cell, not under progenitor cell or myeloid cell | Add parents or a logical definition |
 | E14 | `CL:0011023 CD25+ mast cell` | Text says mast cell, logic says neoplastic cell | Reword the text to match the logic, or change the logic |
@@ -124,6 +125,41 @@ lipid-associated macrophage is tissue-resident is a biology question.
 **Confidence:** high that they disagree; low for which fix.
 **Related:** the term was requested in closed issue
 [#2240](https://github.com/obophenotype/cell-ontology/issues/2240).
+
+### I10. An IgD-negative memory B cell defined as an unswitched memory B cell, which CL defines as IgD-positive
+
+Found 4 Dec 2026, while adding literature support for SOULCAP's IgM-only
+memory B cell mapping.
+
+**Term:** `CL:0000971 IgM memory B cell`
+([OLS4](https://www.ebi.ac.uk/ols4/ontologies/cl/classes?obo_id=CL:0000971))
+
+> "An IgM memory B cell is an unswitched memory B cell with the phenotype
+> IgM-positive and IgD-negative."
+
+**Problem:** the definition says it is a
+`CL:0000970 unswitched memory B cell`, but CL defines that term as "a memory
+B cell that has the phenotype IgM-positive, IgD-positive, CD27-positive, ..."
+and its logical definition requires IgD. This term's own logical definition
+is a `CL:0000787 memory B cell` that lacks IgD
+(`GO:0071738 IgD immunoglobulin complex`) and has IgM
+(`GO:0071753 IgM immunoglobulin complex`), so it can't be under unswitched
+memory B cell, and it isn't: OLS4's inferred ancestors include
+`CL:0001053 IgD-negative memory B cell` and memory B cell, not unswitched
+memory B cell. The text and the hierarchy disagree, the same pattern as I2.
+In the literature, IgD- IgM+ CD27+ cells are called "IgM-only (pre-switch
+memory cells)" (Sanz et al. 2019, PMID:31681331), i.e. unswitched in the
+broad sense but not in CL's IgD+ sense.
+
+**Fix (his call):** reword to "An IgM memory B cell is a memory B cell with
+the phenotype IgM-positive and IgD-negative." (keeps the logic), or decide
+that CL's "unswitched memory B cell" should not require IgD (a bigger change:
+it would move this term, and the HIPC 'IgD+ memory B cell' comment on
+`CL:0000970` would need a new home).
+**Confidence:** high that the text and the hierarchy disagree; medium-high
+for the rewording.
+**Related:** none found (searched obophenotype/cell-ontology issues for the
+CL ID, 4 Dec 2026).
 
 ## Rest of CL
 

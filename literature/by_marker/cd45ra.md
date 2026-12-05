@@ -24,3 +24,11 @@ Do not edit by hand.
 > "Gating strategy identifying Tcm (Q1: CD4+ CD45RA− CCR7+) and Tem (Q4: CD4+ CD45RA− CCR7−)"
 
 — Gholizadeh F et al. 2026 (PMID:41928597; DOI:10.1002/eji.70177; PMCID:PMC13047356) · `EV00263` · verified: yes
+
+> "The naïve CD8+ T cell pool has traditionally been viewed as phenotypically homogeneous, identified through expression of the CD45RA isoform of the CD45 gene, and lymph node homing receptors CCR7 and/or CD62L (L-selectin)."
+
+— Cossarizza et al. 2021 (PMID:34910301; DOI:10.1002/eji.202170126; PMCID:PMC11115438) · `EV00451` · verified: yes
+
+> "To identify the differentiation stages of conventional CD4+ T cells (CD127+CD25−/low), the combined staining of the surface markers CCR7, CD45RA, CXCR5, and CD95 is instrumental to distinguish between naïve and memory T cell subsets (Tscm, Tcm, Tem, Temra, and cTfh)" … "Many CMV-specific CD8+ T cells exhibit a terminal effector T cell (TTE) phenotype with re-expression of CD45RA (sometimes referred to as TEMRA)"
+
+— Cossarizza et al. 2021 (PMID:34910301; DOI:10.1002/eji.202170126; PMCID:PMC11115438) · `EV00452` · verified: yes

@@ -21,6 +21,10 @@ Do not edit by hand.
 
 — McGrath, Li & Wilson 2022 (PMID:35393268; DOI:10.1016/j.it.2022.03.005; PMCID:PMC8977948) · `EV00045` · verified: yes
 
+> "DN1 (CD21+ CD11c-) B cells" … "DN2 (CD21- CD11c+) B cells" … "DN3 (CD21- CD11c-) fraction"
+
+— Sosa-Hernández et al. 2020 (PMID:33343585; DOI:10.3389/fimmu.2020.611004; PMCID:PMC7744304) · `EV00366` · verified: yes
+
 ## NK cell
 
 > "CD11C (ITGAX) expression was more pronounced in NK2."

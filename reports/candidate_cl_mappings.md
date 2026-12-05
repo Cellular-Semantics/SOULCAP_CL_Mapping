@@ -100,7 +100,7 @@ Marker evidence: partial_support.
 Curator evidence: not recorded.
 Current sheet mapping: agrees CL:0000623.
 Lexical evidence: not recorded.
-Literature evidence: see legacy narrative; no structured evidence recorded.
+Literature evidence: EV00315|EV00316.
 
 Matched: Required exclusion: (CD14:negative OR CD33:negative OR CD64:negative) [direct]; Required exclusion: CD3:negative [inferred]; Required exclusion: CD19:negative [inferred].
 
@@ -120,7 +120,7 @@ Marker evidence: partial_support.
 Curator evidence: not recorded.
 Current sheet mapping: agrees CL:0000938.
 Lexical evidence: not recorded.
-Literature evidence: see legacy narrative; no structured evidence recorded.
+Literature evidence: EV00318|EV00319.
 
 Matched: Required exclusion: (CD14:negative OR CD33:negative OR CD64:negative) [inferred]; Required exclusion: CD3:negative [inferred]; Required exclusion: CD19:negative [inferred]; Required phenotypic markers: CD56:high [direct]; Required phenotypic markers: (CD16:negative OR CD16:low) [direct].
 
@@ -140,7 +140,7 @@ Marker evidence: partial_support.
 Curator evidence: not recorded.
 Current sheet mapping: not_recorded .
 Lexical evidence: not recorded.
-Literature evidence: see legacy narrative; no structured evidence recorded.
+Literature evidence: EV00320|EV00321.
 
 Matched: Required exclusion: (CD14:negative OR CD33:negative OR CD64:negative) [inferred]; Required exclusion: CD3:negative [inferred]; Required exclusion: CD19:negative [inferred]; Required phenotypic markers: (CD56:positive OR CD56:high) [direct]; Required phenotypic markers: CD16:positive [direct].
 
@@ -160,7 +160,7 @@ Marker evidence: partial_support.
 Curator evidence: not recorded.
 Current sheet mapping: not_recorded .
 Lexical evidence: not recorded.
-Literature evidence: see legacy narrative; no structured evidence recorded.
+Literature evidence: EV00322|EV00324.
 
 Matched: Required exclusion: (CD14:negative OR CD33:negative OR CD64:negative) [inferred]; Required exclusion: CD3:negative [inferred]; Required exclusion: CD19:negative [inferred]; Required phenotypic markers: CD56:positive [direct]; Required phenotypic markers: CD16:positive [direct].
 
@@ -180,7 +180,7 @@ Marker evidence: partial_support.
 Curator evidence: not recorded.
 Current sheet mapping: not_recorded .
 Lexical evidence: not recorded.
-Literature evidence: see legacy narrative; no structured evidence recorded.
+Literature evidence: EV00323|EV00325.
 
 Matched: Required exclusion: (CD14:negative OR CD33:negative OR CD64:negative) [inferred]; Required exclusion: CD3:negative [inferred]; Required exclusion: CD19:negative [inferred]; Required phenotypic markers: CD56:positive [direct]; Required phenotypic markers: CD16:positive [direct].
 
@@ -200,7 +200,7 @@ Marker evidence: partial_support.
 Curator evidence: not recorded.
 Current sheet mapping: not_recorded .
 Lexical evidence: not recorded.
-Literature evidence: see legacy narrative; no structured evidence recorded.
+Literature evidence: EV00326.
 
 Matched: Required phenotypic markers: CD3:negative [inferred]; Required phenotypic markers: CD56:positive [direct]; Required phenotypic markers: CD117:positive [direct].
 
@@ -220,7 +220,7 @@ Marker evidence: partial_support.
 Curator evidence: not recorded.
 Current sheet mapping: not_recorded .
 Lexical evidence: not recorded.
-Literature evidence: see legacy narrative; no structured evidence recorded.
+Literature evidence: EV00317.
 
 Matched: Required exclusion: CD3:negative [direct]; Required exclusion: CD19:negative [direct]; Required phenotypic markers: CD3:negative [direct].
 
@@ -240,7 +240,7 @@ Marker evidence: partial_support.
 Curator evidence: not recorded.
 Current sheet mapping: not_recorded .
 Lexical evidence: not recorded.
-Literature evidence: see legacy narrative; no structured evidence recorded.
+Literature evidence: EV00327.
 
 Matched: Required exclusion: CD3:negative [inferred]; Required exclusion: CD19:negative [inferred]; Required phenotypic markers: CD3:negative [inferred].
 
@@ -260,7 +260,7 @@ Marker evidence: partial_support.
 Curator evidence: not recorded.
 Current sheet mapping: not_recorded .
 Lexical evidence: not recorded.
-Literature evidence: see legacy narrative; no structured evidence recorded.
+Literature evidence: EV00328.
 
 Matched: Required exclusion: CD3:negative [inferred]; Required exclusion: CD19:negative [inferred]; Required phenotypic markers: CD3:negative [inferred]; Required phenotypic markers: CD127:positive [direct]; Required phenotypic markers: CD294:positive [direct].
 
@@ -280,7 +280,7 @@ Marker evidence: partial_support.
 Curator evidence: not recorded.
 Current sheet mapping: not_recorded .
 Lexical evidence: not recorded.
-Literature evidence: see legacy narrative; no structured evidence recorded.
+Literature evidence: EV00329.
 
 Matched: Required exclusion: CD3:negative [inferred]; Required exclusion: CD19:negative [inferred]; Required phenotypic markers: CD3:negative [inferred]; Required phenotypic markers: CD127:positive [direct].
 
@@ -300,7 +300,7 @@ Marker evidence: partial_support.
 Curator evidence: not recorded.
 Current sheet mapping: not_recorded .
 Lexical evidence: not recorded.
-Literature evidence: see legacy narrative; no structured evidence recorded.
+Literature evidence: EV00330.
 
 Matched: Ideal exclusion: CD3:negative [inferred]; Ideal exclusion: CD19:negative [inferred]; Ideal exclusion: CD56:negative [inferred]; Required phenotypic markers: CD11C:high [direct].
 
@@ -320,7 +320,7 @@ Marker evidence: partial_support.
 Curator evidence: not recorded.
 Current sheet mapping: not_recorded .
 Lexical evidence: not recorded.
-Literature evidence: see legacy narrative; no structured evidence recorded.
+Literature evidence: EV00331.
 
 Matched: Required exclusion: (CD123:not:high OR CD193:negative) [inferred]; Required exclusion: (CD123:not:high OR CD303:negative) [inferred]; Ideal exclusion: CD3:negative [inferred]; Ideal exclusion: CD19:negative [inferred]; Ideal exclusion: CD56:negative [inferred]; Required phenotypic markers: CD11C:high [inferred]; Required phenotypic markers: CD141:positive [direct].
 
@@ -340,7 +340,7 @@ Marker evidence: partial_support.
 Curator evidence: not recorded.
 Current sheet mapping: not_recorded .
 Lexical evidence: not recorded.
-Literature evidence: see legacy narrative; no structured evidence recorded.
+Literature evidence: EV00332.
 
 Matched: Required exclusion: (CD123:not:high OR CD193:negative) [inferred]; Required exclusion: (CD123:not:high OR CD303:negative) [inferred]; Ideal exclusion: CD3:negative [inferred]; Ideal exclusion: CD19:negative [inferred]; Ideal exclusion: CD56:negative [inferred]; Required phenotypic markers: CD11C:high [inferred]; Required phenotypic markers: CD1C:positive [direct].
 
@@ -360,7 +360,7 @@ Marker evidence: partial_support.
 Curator evidence: not recorded.
 Current sheet mapping: not_recorded .
 Lexical evidence: not recorded.
-Literature evidence: see legacy narrative; no structured evidence recorded.
+Literature evidence: EV00333.
 
 Matched: Required exclusion: CD3:negative [inferred]; Ideal exclusion: CD56:negative [inferred]; Ideal exclusion: CD19:negative [inferred]; Ideal exclusion: CD14:negative [direct].
 
@@ -380,7 +380,7 @@ Marker evidence: partial_support.
 Curator evidence: not recorded.
 Current sheet mapping: not_recorded .
 Lexical evidence: not recorded.
-Literature evidence: see legacy narrative; no structured evidence recorded.
+Literature evidence: EV00334|EV00336|EV00338.
 
 Matched: Required exclusion: CD3:negative [inferred]; Ideal exclusion: CD56:negative [inferred]; Ideal exclusion: CD19:negative [inferred]; Required phenotypic markers: (CD33:positive OR CD123:positive) [inferred]; Required phenotypic markers: (CD193:positive OR FCER1A:positive OR HLA-DR:negative OR CD303:negative) [inferred].
 
@@ -400,7 +400,7 @@ Marker evidence: partial_support.
 Curator evidence: not recorded.
 Current sheet mapping: not_recorded .
 Lexical evidence: not recorded.
-Literature evidence: see legacy narrative; no structured evidence recorded.
+Literature evidence: EV00335|EV00337.
 
 Matched: Required exclusion: CD3:negative [inferred]; Ideal exclusion: CD56:negative [inferred]; Ideal exclusion: CD19:negative [inferred]; Required phenotypic markers: CD193:positive [inferred]; Required phenotypic markers: CD123:positive [inferred].
 
@@ -420,7 +420,7 @@ Marker evidence: invalid_profile.
 Curator evidence: Sheet confirmation recorded in existing local edits (2026-08); retained without independent re-verification..
 Current sheet mapping: agrees CL:0000576.
 Lexical evidence: Legacy note records OAK verification; no query artifact retained..
-Literature evidence: see legacy narrative; no structured evidence recorded.
+Literature evidence: EV00339.
 
 Errors: Required exclusion: unexpected ')' in group.
 
@@ -436,7 +436,7 @@ Marker evidence: invalid_profile.
 Curator evidence: Sheet confirmation recorded in existing local edits (2026-08); retained without independent re-verification..
 Current sheet mapping: agrees CL:0000860.
 Lexical evidence: Legacy note records OAK verification; no query artifact retained..
-Literature evidence: see legacy narrative; no structured evidence recorded.
+Literature evidence: EV00340.
 
 Errors: Required exclusion: unexpected ')' in group.
 
@@ -452,7 +452,7 @@ Marker evidence: invalid_profile.
 Curator evidence: Sheet confirmation recorded in existing local edits (2026-08); retained without independent re-verification..
 Current sheet mapping: agrees CL:0000875.
 Lexical evidence: Legacy note records OAK verification; no query artifact retained..
-Literature evidence: see legacy narrative; no structured evidence recorded.
+Literature evidence: EV00341.
 
 Errors: Required exclusion: unexpected ')' in group.
 
@@ -468,7 +468,7 @@ Marker evidence: invalid_profile.
 Curator evidence: Sheet confirmation recorded in existing local edits (2026-08); retained without independent re-verification..
 Current sheet mapping: agrees CL:0002393.
 Lexical evidence: Legacy note records OAK verification; no query artifact retained..
-Literature evidence: see legacy narrative; no structured evidence recorded.
+Literature evidence: EV00342.
 
 Errors: Required exclusion: unexpected ')' in group.
 
@@ -484,7 +484,7 @@ Marker evidence: partial_support.
 Curator evidence: not recorded.
 Current sheet mapping: not_recorded .
 Lexical evidence: not recorded.
-Literature evidence: see legacy narrative; no structured evidence recorded.
+Literature evidence: EV00343.
 
 Matched: Required exclusion: CD3:negative [inferred]; Required exclusion: CD56:negative [inferred]; Ideal exclusion: CD19:negative [inferred]; Required phenotypic markers: (CD15:high OR CD66B:positive) [inferred].
 
@@ -504,7 +504,7 @@ Marker evidence: partial_support.
 Curator evidence: not recorded.
 Current sheet mapping: not_recorded .
 Lexical evidence: not recorded.
-Literature evidence: see legacy narrative; no structured evidence recorded.
+Literature evidence: EV00344.
 
 Matched: Required exclusion: CD3:negative [inferred]; Required exclusion: CD56:negative [inferred]; Ideal exclusion: CD19:negative [inferred]; Required phenotypic markers: (CD15:high OR CD66B:positive) [inferred]; Required phenotypic markers: CD193:positive [direct].
 
@@ -524,7 +524,7 @@ Marker evidence: no_marker_support.
 Curator evidence: not recorded.
 Current sheet mapping: not_recorded .
 Lexical evidence: not recorded.
-Literature evidence: see legacy narrative; no structured evidence recorded.
+Literature evidence: EV00345.
 
 Gaps: Required exclusion: (CD14:negative OR CD33:negative OR CD64:negative); Required exclusion: CD3:negative; Required exclusion: CD56:negative; Ideal exclusion: CD127:negative; Ideal exclusion: CD16:negative; Ideal exclusion: (CD15:negative OR CD66B:negative); Ideal exclusion: (HLA-DR:not:positive OR CD11C:not:high); Ideal exclusion: CD123:negative; Required phenotypic markers: CD45:positive; Required phenotypic markers: (CD20:positive OR CD19:positive); Ideal phenotypic markers: CD20:positive.
 
@@ -540,7 +540,7 @@ Marker evidence: no_marker_support.
 Curator evidence: not recorded.
 Current sheet mapping: not_recorded .
 Lexical evidence: not recorded.
-Literature evidence: see legacy narrative; no structured evidence recorded.
+Literature evidence: EV00346|EV00347.
 
 Gaps: Required exclusion: (CD14:negative OR CD33:negative OR CD64:negative); Required exclusion: CD3:negative; Required exclusion: CD56:negative; Ideal exclusion: CD127:negative; Ideal exclusion: CD16:negative; Ideal exclusion: (CD15:negative OR CD66B:negative); Ideal exclusion: (HLA-DR:not:positive OR CD11C:not:high); Ideal exclusion: CD123:negative; Required phenotypic markers: CD45:positive; Required phenotypic markers: CD19:positive; Required phenotypic markers: (CD27:positive OR CD27:high); Required phenotypic markers: CD38:high; Ideal phenotypic markers: (CD20:low OR CD20:negative).
 
@@ -556,7 +556,7 @@ Marker evidence: partial_support.
 Curator evidence: not recorded.
 Current sheet mapping: not_recorded .
 Lexical evidence: not recorded.
-Literature evidence: see legacy narrative; no structured evidence recorded.
+Literature evidence: EV00348.
 
 Matched: Required exclusion: CD3:negative [inferred]; Required phenotypic markers: CD19:positive [inferred]; Required phenotypic markers: (CD27:positive OR CD27:high) [direct]; Required phenotypic markers: CD38:high [direct]; Required phenotypic markers: CD138:negative [direct]; Ideal phenotypic markers: (CD20:low OR CD20:negative) [direct].
 
@@ -576,7 +576,7 @@ Marker evidence: partial_support.
 Curator evidence: not recorded.
 Current sheet mapping: not_recorded .
 Lexical evidence: not recorded.
-Literature evidence: see legacy narrative; no structured evidence recorded.
+Literature evidence: EV00349|EV00350.
 
 Matched: Required phenotypic markers: CD138:positive [direct]; Ideal phenotypic markers: CD20:negative [direct].
 
@@ -594,7 +594,7 @@ Marker evidence: partial_support.
 Curator evidence: not recorded.
 Current sheet mapping: not_recorded .
 Lexical evidence: not recorded.
-Literature evidence: see legacy narrative; no structured evidence recorded.
+Literature evidence: EV00351|EV00352.
 
 Matched: Required exclusion: CD3:negative [inferred]; Required phenotypic markers: (CD20:positive OR CD19:positive) [direct]; Required phenotypic markers: (CD38:high OR CD10:high) [direct]; Required phenotypic markers: CD24:high [direct]; Ideal phenotypic markers: CD20:positive [direct].
 
@@ -614,7 +614,7 @@ Marker evidence: partial_support.
 Curator evidence: not recorded.
 Current sheet mapping: not_recorded .
 Lexical evidence: not recorded.
-Literature evidence: see legacy narrative; no structured evidence recorded.
+Literature evidence: EV00355.
 
 Matched: Required exclusion: CD3:negative [inferred]; Required phenotypic markers: (CD20:positive OR CD19:positive) [inferred].
 
@@ -634,7 +634,7 @@ Marker evidence: partial_support.
 Curator evidence: not recorded.
 Current sheet mapping: not_recorded .
 Lexical evidence: not recorded.
-Literature evidence: see legacy narrative; no structured evidence recorded.
+Literature evidence: EV00353|EV00354.
 
 Matched: Required exclusion: CD3:negative [inferred]; Required phenotypic markers: (CD20:positive OR CD19:positive) [inferred]; Required phenotypic markers: CD24:positive [inferred]; Required phenotypic markers: IGD:positive [direct]; Ideal phenotypic markers: CD20:positive [inferred].
 
@@ -654,7 +654,7 @@ Marker evidence: partial_support.
 Curator evidence: not recorded.
 Current sheet mapping: not_recorded .
 Lexical evidence: not recorded.
-Literature evidence: see legacy narrative; no structured evidence recorded.
+Literature evidence: EV00356|EV00357.
 
 Matched: Required exclusion: CD3:negative [inferred]; Required phenotypic markers: (CD20:positive OR CD19:positive) [direct]; Required phenotypic markers: CD27:negative [direct]; Required phenotypic markers: IGD:positive [direct]; Ideal phenotypic markers: CD20:positive [direct].
 
@@ -674,7 +674,7 @@ Marker evidence: partial_support.
 Curator evidence: not recorded.
 Current sheet mapping: not_recorded .
 Lexical evidence: Legacy note records OAK verification; no query artifact retained..
-Literature evidence: see legacy narrative; no structured evidence recorded.
+Literature evidence: EV00358|EV00360.
 
 Matched: Required exclusion: CD3:negative [inferred]; Required phenotypic markers: (CD20:positive OR CD19:positive) [inferred]; Required phenotypic markers: CD27:negative [direct]; Required phenotypic markers: IGD:negative [inferred]; Ideal phenotypic markers: CD20:positive [inferred].
 
@@ -694,7 +694,7 @@ Marker evidence: partial_support.
 Curator evidence: not recorded.
 Current sheet mapping: not_recorded .
 Lexical evidence: not recorded.
-Literature evidence: see legacy narrative; no structured evidence recorded.
+Literature evidence: EV00361|EV00365|EV00368|EV00372.
 
 Matched: Required exclusion: CD3:negative [inferred]; Required phenotypic markers: (CD20:positive OR CD19:positive) [inferred]; Required phenotypic markers: CD27:negative [direct]; Required phenotypic markers: IGD:negative [inferred]; Ideal phenotypic markers: CD20:positive [inferred].
 
@@ -714,7 +714,7 @@ Marker evidence: partial_support.
 Curator evidence: not recorded.
 Current sheet mapping: not_recorded .
 Lexical evidence: not recorded.
-Literature evidence: see legacy narrative; no structured evidence recorded.
+Literature evidence: EV00359|EV00362|EV00366|EV00369.
 
 Matched: Required exclusion: CD3:negative [inferred]; Required phenotypic markers: (CD20:positive OR CD19:positive) [inferred]; Required phenotypic markers: CD27:negative [direct]; Required phenotypic markers: IGD:negative [inferred]; Ideal phenotypic markers: CD20:positive [inferred].
 
@@ -734,7 +734,7 @@ Marker evidence: partial_support.
 Curator evidence: not recorded.
 Current sheet mapping: not_recorded .
 Lexical evidence: not recorded.
-Literature evidence: see legacy narrative; no structured evidence recorded.
+Literature evidence: EV00363|EV00367|EV00370.
 
 Matched: Required exclusion: CD3:negative [inferred]; Required phenotypic markers: (CD20:positive OR CD19:positive) [inferred]; Required phenotypic markers: CD27:negative [direct]; Required phenotypic markers: IGD:negative [inferred]; Ideal phenotypic markers: CD20:positive [inferred].
 
@@ -754,7 +754,7 @@ Marker evidence: partial_support.
 Curator evidence: not recorded.
 Current sheet mapping: not_recorded .
 Lexical evidence: not recorded.
-Literature evidence: see legacy narrative; no structured evidence recorded.
+Literature evidence: EV00364|EV00371|EV00373.
 
 Matched: Required exclusion: CD3:negative [inferred]; Required phenotypic markers: (CD20:positive OR CD19:positive) [inferred]; Required phenotypic markers: CD27:negative [direct]; Required phenotypic markers: IGD:negative [inferred]; Ideal phenotypic markers: CD20:positive [inferred].
 
@@ -774,7 +774,7 @@ Marker evidence: partial_support.
 Curator evidence: not recorded.
 Current sheet mapping: not_recorded .
 Lexical evidence: not recorded.
-Literature evidence: see legacy narrative; no structured evidence recorded.
+Literature evidence: EV00374.
 
 Matched: Required exclusion: CD3:negative [inferred]; Required phenotypic markers: (CD20:positive OR CD19:positive) [direct]; Ideal phenotypic markers: CD20:positive [direct].
 
@@ -794,7 +794,7 @@ Marker evidence: partial_support.
 Curator evidence: not recorded.
 Current sheet mapping: not_recorded .
 Lexical evidence: not recorded.
-Literature evidence: see legacy narrative; no structured evidence recorded.
+Literature evidence: EV00375.
 
 Matched: Required exclusion: CD3:negative [inferred]; Required phenotypic markers: (CD20:positive OR CD19:positive) [inferred]; Required phenotypic markers: CD27:positive [direct]; Required phenotypic markers: IGD:positive [direct]; Required phenotypic markers: IGM:positive [direct]; Ideal phenotypic markers: CD20:positive [inferred].
 
@@ -814,7 +814,7 @@ Marker evidence: partial_support.
 Curator evidence: not recorded.
 Current sheet mapping: not_recorded .
 Lexical evidence: not recorded.
-Literature evidence: see legacy narrative; no structured evidence recorded.
+Literature evidence: EV00377.
 
 Matched: Required exclusion: CD3:negative [inferred]; Required phenotypic markers: (CD20:positive OR CD19:positive) [inferred]; Required phenotypic markers: IGD:negative [inferred]; Required phenotypic markers: IGM:positive [direct]; Ideal phenotypic markers: CD20:positive [inferred].
 
@@ -834,7 +834,7 @@ Marker evidence: partial_support.
 Curator evidence: not recorded.
 Current sheet mapping: not_recorded .
 Lexical evidence: Legacy note records OAK verification; no query artifact retained..
-Literature evidence: see legacy narrative; no structured evidence recorded.
+Literature evidence: EV00376|EV00378|EV00382.
 
 Matched: Required exclusion: CD3:negative [inferred]; Required phenotypic markers: (CD20:positive OR CD19:positive) [inferred]; Required phenotypic markers: CD27:positive [direct]; Required phenotypic markers: IGM:negative [direct]; Ideal phenotypic markers: CD20:positive [inferred].
 
@@ -854,7 +854,7 @@ Marker evidence: partial_support.
 Curator evidence: not recorded.
 Current sheet mapping: not_recorded .
 Lexical evidence: not recorded.
-Literature evidence: see legacy narrative; no structured evidence recorded.
+Literature evidence: EV00306|EV00379|EV00383.
 
 Matched: Required exclusion: CD3:negative [inferred]; Required phenotypic markers: (CD20:positive OR CD19:positive) [inferred]; Required phenotypic markers: CD27:positive [inferred]; Required phenotypic markers: IGD:negative [inferred]; Required phenotypic markers: IGM:negative [inferred]; Required phenotypic markers: IGA:positive [direct]; Ideal phenotypic markers: CD20:positive [inferred].
 
@@ -874,7 +874,7 @@ Marker evidence: partial_support.
 Curator evidence: not recorded.
 Current sheet mapping: not_recorded .
 Lexical evidence: Legacy note records OAK verification; no query artifact retained..
-Literature evidence: see legacy narrative; no structured evidence recorded.
+Literature evidence: EV00305|EV00380|EV00384.
 
 Matched: Required exclusion: CD3:negative [inferred]; Required phenotypic markers: (CD20:positive OR CD19:positive) [inferred]; Required phenotypic markers: CD27:positive [inferred]; Required phenotypic markers: IGM:negative [inferred]; Required phenotypic markers: IGG:positive [direct]; Ideal phenotypic markers: CD20:positive [inferred].
 
@@ -894,7 +894,7 @@ Marker evidence: partial_support.
 Curator evidence: not recorded.
 Current sheet mapping: not_recorded .
 Lexical evidence: not recorded.
-Literature evidence: see legacy narrative; no structured evidence recorded.
+Literature evidence: EV00307|EV00381|EV00385.
 
 Matched: Required exclusion: CD3:negative [inferred]; Required phenotypic markers: (CD20:positive OR CD19:positive) [inferred]; Required phenotypic markers: CD27:positive [inferred]; Required phenotypic markers: IGD:negative [inferred]; Required phenotypic markers: IGM:negative [inferred]; Required phenotypic markers: IGE:positive [direct]; Ideal phenotypic markers: CD20:positive [inferred].
 
@@ -914,7 +914,7 @@ Marker evidence: no_marker_support.
 Curator evidence: not recorded.
 Current sheet mapping: not_recorded .
 Lexical evidence: Legacy note records OAK verification; no query artifact retained..
-Literature evidence: see legacy narrative; no structured evidence recorded.
+Literature evidence: EV00386|EV00388.
 
 Gaps: Required exclusion: (CD14:negative OR CD33:negative OR CD64:negative); Required exclusion: (CD19:negative OR CD20:negative); Required exclusion: CD123:negative; Ideal exclusion: (HLA-DR:not:positive OR CD11C:not:high); Ideal exclusion: (CD15:negative OR CD66B:negative); Ideal exclusion: CD16:negative; Required phenotypic markers: CD45:positive; Required phenotypic markers: CD3:positive.
 
@@ -930,7 +930,7 @@ Marker evidence: partial_support.
 Curator evidence: not recorded.
 Current sheet mapping: not_recorded .
 Lexical evidence: Legacy note records OAK verification; no query artifact retained..
-Literature evidence: see legacy narrative; no structured evidence recorded.
+Literature evidence: EV00389.
 
 Matched: Required phenotypic markers: (TCRAB:positive OR TCRGD:negative) [direct].
 
@@ -948,7 +948,7 @@ Marker evidence: partial_support.
 Curator evidence: not recorded.
 Current sheet mapping: not_recorded .
 Lexical evidence: Legacy note records OAK verification; no query artifact retained..
-Literature evidence: see legacy narrative; no structured evidence recorded.
+Literature evidence: EV00390.
 
 Matched: Required phenotypic markers: (TCRAB:negative OR TCRGD:positive) [direct].
 
@@ -966,7 +966,7 @@ Marker evidence: invalid_profile.
 Curator evidence: not recorded.
 Current sheet mapping: not_recorded .
 Lexical evidence: Legacy note records OAK verification; no query artifact retained..
-Literature evidence: see legacy narrative; no structured evidence recorded.
+Literature evidence: EV00433.
 
 Errors: Required phenotypic markers: mixed '|' and space in a group.
 
@@ -982,7 +982,7 @@ Marker evidence: invalid_profile.
 Curator evidence: not recorded.
 Current sheet mapping: not_recorded .
 Lexical evidence: not recorded.
-Literature evidence: see legacy narrative; no structured evidence recorded.
+Literature evidence: EV00434|EV00435.
 
 Errors: Required phenotypic markers: mixed '|' and space in a group.
 
@@ -998,7 +998,7 @@ Marker evidence: partial_support.
 Curator evidence: not recorded.
 Current sheet mapping: not_recorded .
 Lexical evidence: Legacy note records OAK verification; no query artifact retained..
-Literature evidence: see legacy narrative; no structured evidence recorded.
+Literature evidence: EV00387|EV00392.
 
 Matched: Required phenotypic markers: (TCRAB:positive OR TCRGD:negative) [inferred]; Required phenotypic markers: CD4:positive [direct]; Required phenotypic markers: CD8:negative [direct].
 
@@ -1016,7 +1016,7 @@ Marker evidence: partial_support.
 Curator evidence: not recorded.
 Current sheet mapping: not_recorded .
 Lexical evidence: Legacy note records OAK verification; no query artifact retained..
-Literature evidence: see legacy narrative; no structured evidence recorded.
+Literature evidence: EV00393.
 
 Matched: Required phenotypic markers: (TCRAB:positive OR TCRGD:negative) [inferred]; Required phenotypic markers: CD4:negative [direct]; Required phenotypic markers: CD8:positive [direct].
 
@@ -1036,7 +1036,7 @@ Marker evidence: partial_support.
 Curator evidence: not recorded.
 Current sheet mapping: not_recorded .
 Lexical evidence: Legacy note records OAK verification; no query artifact retained..
-Literature evidence: see legacy narrative; no structured evidence recorded.
+Literature evidence: EV00395|EV00439.
 
 Matched: Required phenotypic markers: (TCRAB:negative OR TCRGD:positive) [inferred]; Required phenotypic markers: CD4:negative [direct]; Required phenotypic markers: CD8:negative [direct].
 
@@ -1056,7 +1056,7 @@ Marker evidence: partial_support.
 Curator evidence: not recorded.
 Current sheet mapping: not_recorded .
 Lexical evidence: not recorded.
-Literature evidence: see legacy narrative; no structured evidence recorded.
+Literature evidence: EV00396|EV00440.
 
 Matched: Required phenotypic markers: CD4:positive [direct]; Required phenotypic markers: CD8:negative [direct].
 
@@ -1076,7 +1076,7 @@ Marker evidence: partial_support.
 Curator evidence: not recorded.
 Current sheet mapping: not_recorded .
 Lexical evidence: not recorded.
-Literature evidence: see legacy narrative; no structured evidence recorded.
+Literature evidence: EV00397|EV00441.
 
 Matched: Required phenotypic markers: CD4:negative [direct]; Required phenotypic markers: CD8:positive [direct].
 
@@ -1096,7 +1096,7 @@ Marker evidence: no_marker_support.
 Curator evidence: not recorded.
 Current sheet mapping: not_recorded .
 Lexical evidence: not recorded.
-Literature evidence: see legacy narrative; no structured evidence recorded.
+Literature evidence: EV00442.
 
 Gaps: Required exclusion: (CD14:negative OR CD33:negative OR CD64:negative); Required exclusion: (CD19:negative OR CD20:negative); Required exclusion: CD123:negative; Ideal exclusion: (HLA-DR:not:positive OR CD11C:not:high); Ideal exclusion: (CD15:negative OR CD66B:negative); Ideal exclusion: CD16:negative; Required phenotypic markers: CD45:positive; Required phenotypic markers: CD3:positive; Required phenotypic markers: CD4:positive; Required phenotypic markers: CD8:positive.
 
@@ -1114,7 +1114,7 @@ Marker evidence: no_marker_support.
 Curator evidence: not recorded.
 Current sheet mapping: not_recorded .
 Lexical evidence: not recorded.
-Literature evidence: see legacy narrative; no structured evidence recorded.
+Literature evidence: EV00391|EV00398.
 
 Gaps: Required exclusion: (CD14:negative OR CD33:negative OR CD64:negative); Required exclusion: (CD19:negative OR CD20:negative); Required exclusion: CD123:negative; Ideal exclusion: (HLA-DR:not:positive OR CD11C:not:high); Ideal exclusion: (CD15:negative OR CD66B:negative); Ideal exclusion: CD16:negative; Required phenotypic markers: CD45:positive; Required phenotypic markers: CD3:positive; Required phenotypic markers: CD4:negative; Required phenotypic markers: CD8:negative.
 
@@ -1130,7 +1130,7 @@ Marker evidence: partial_support.
 Curator evidence: not recorded.
 Current sheet mapping: not_recorded .
 Lexical evidence: not recorded.
-Literature evidence: see legacy narrative; no structured evidence recorded.
+Literature evidence: EV00443.
 
 Matched: Required phenotypic markers: (TCRAB:positive OR TCRGD:negative) [direct].
 
@@ -1148,7 +1148,7 @@ Marker evidence: partial_support.
 Curator evidence: not recorded.
 Current sheet mapping: not_recorded .
 Lexical evidence: not recorded.
-Literature evidence: see legacy narrative; no structured evidence recorded.
+Literature evidence: EV00394.
 
 Matched: Required phenotypic markers: (TCRAB:positive OR TCRGD:negative) [direct].
 
@@ -1166,7 +1166,7 @@ Marker evidence: partial_support.
 Curator evidence: not recorded.
 Current sheet mapping: not_recorded .
 Lexical evidence: not recorded.
-Literature evidence: see legacy narrative; no structured evidence recorded.
+Literature evidence: EV00436.
 
 Matched: Required phenotypic markers: (TCRAB:negative OR TCRGD:positive) [direct].
 
@@ -1184,7 +1184,7 @@ Marker evidence: partial_support.
 Curator evidence: not recorded.
 Current sheet mapping: not_recorded .
 Lexical evidence: not recorded.
-Literature evidence: see legacy narrative; no structured evidence recorded.
+Literature evidence: EV00437.
 
 Matched: Required phenotypic markers: (TCRAB:negative OR TCRGD:positive) [direct].
 
@@ -1202,7 +1202,7 @@ Marker evidence: partial_support.
 Curator evidence: not recorded.
 Current sheet mapping: not_recorded .
 Lexical evidence: not recorded.
-Literature evidence: see legacy narrative; no structured evidence recorded.
+Literature evidence: EV00438.
 
 Matched: Required phenotypic markers: (TCRAB:negative OR TCRGD:positive) [direct].
 
@@ -1220,7 +1220,7 @@ Marker evidence: partial_support.
 Curator evidence: not recorded.
 Current sheet mapping: not_recorded .
 Lexical evidence: not recorded.
-Literature evidence: see legacy narrative; no structured evidence recorded.
+Literature evidence: EV00399|EV00407|EV00420.
 
 Matched: Required phenotypic markers: CD56:positive [direct].
 
@@ -1240,7 +1240,7 @@ Marker evidence: partial_support.
 Curator evidence: not recorded.
 Current sheet mapping: not_recorded .
 Lexical evidence: not recorded.
-Literature evidence: see legacy narrative; no structured evidence recorded.
+Literature evidence: EV00400|EV00408|EV00421.
 
 Matched: Required phenotypic markers: CD56:positive [direct].
 
@@ -1260,7 +1260,7 @@ Marker evidence: partial_support.
 Curator evidence: not recorded.
 Current sheet mapping: not_recorded .
 Lexical evidence: not recorded.
-Literature evidence: see legacy narrative; no structured evidence recorded.
+Literature evidence: EV00401|EV00409|EV00422.
 
 Matched: Required phenotypic markers: CD56:positive [direct].
 
@@ -1280,7 +1280,7 @@ Marker evidence: partial_support.
 Curator evidence: not recorded.
 Current sheet mapping: not_recorded .
 Lexical evidence: not recorded.
-Literature evidence: see legacy narrative; no structured evidence recorded.
+Literature evidence: EV00402|EV00410|EV00423.
 
 Matched: Required phenotypic markers: (TCRAB:positive OR TCRGD:negative) [inferred]; Required phenotypic markers: CD56:positive [direct].
 
@@ -1298,7 +1298,7 @@ Marker evidence: partial_support.
 Curator evidence: not recorded.
 Current sheet mapping: not_recorded .
 Lexical evidence: not recorded.
-Literature evidence: see legacy narrative; no structured evidence recorded.
+Literature evidence: EV00403|EV00411|EV00424.
 
 Matched: Required phenotypic markers: (TCRAB:positive OR TCRGD:negative) [inferred]; Required phenotypic markers: CD56:positive [direct].
 
@@ -1316,7 +1316,7 @@ Marker evidence: partial_support.
 Curator evidence: not recorded.
 Current sheet mapping: not_recorded .
 Lexical evidence: not recorded.
-Literature evidence: see legacy narrative; no structured evidence recorded.
+Literature evidence: EV00404|EV00412|EV00425.
 
 Matched: Required phenotypic markers: (TCRAB:positive OR TCRGD:negative) [inferred]; Required phenotypic markers: CD56:positive [direct].
 
@@ -1334,7 +1334,7 @@ Marker evidence: partial_support.
 Curator evidence: not recorded.
 Current sheet mapping: not_recorded .
 Lexical evidence: not recorded.
-Literature evidence: see legacy narrative; no structured evidence recorded.
+Literature evidence: EV00405|EV00413|EV00426.
 
 Matched: Required phenotypic markers: (TCRAB:positive OR TCRGD:negative) [inferred]; Required phenotypic markers: CD56:positive [direct].
 
@@ -1352,7 +1352,7 @@ Marker evidence: partial_support.
 Curator evidence: not recorded.
 Current sheet mapping: not_recorded .
 Lexical evidence: not recorded.
-Literature evidence: see legacy narrative; no structured evidence recorded.
+Literature evidence: EV00406|EV00414|EV00427.
 
 Matched: Required phenotypic markers: (TCRAB:positive OR TCRGD:negative) [inferred]; Required phenotypic markers: CD56:positive [direct].
 
@@ -1370,7 +1370,7 @@ Marker evidence: partial_support.
 Curator evidence: not recorded.
 Current sheet mapping: not_recorded .
 Lexical evidence: not recorded.
-Literature evidence: see legacy narrative; no structured evidence recorded.
+Literature evidence: EV00415|EV00428.
 
 Matched: Required phenotypic markers: CD56:positive [direct].
 
@@ -1388,7 +1388,7 @@ Marker evidence: partial_support.
 Curator evidence: not recorded.
 Current sheet mapping: not_recorded .
 Lexical evidence: not recorded.
-Literature evidence: see legacy narrative; no structured evidence recorded.
+Literature evidence: EV00416|EV00429.
 
 Matched: Required phenotypic markers: CD56:positive [direct].
 
@@ -1406,7 +1406,7 @@ Marker evidence: partial_support.
 Curator evidence: not recorded.
 Current sheet mapping: not_recorded .
 Lexical evidence: not recorded.
-Literature evidence: see legacy narrative; no structured evidence recorded.
+Literature evidence: EV00417|EV00430.
 
 Matched: Required phenotypic markers: CD56:positive [direct].
 
@@ -1424,7 +1424,7 @@ Marker evidence: partial_support.
 Curator evidence: not recorded.
 Current sheet mapping: not_recorded .
 Lexical evidence: not recorded.
-Literature evidence: see legacy narrative; no structured evidence recorded.
+Literature evidence: EV00418|EV00431.
 
 Matched: Required phenotypic markers: CD56:positive [direct].
 
@@ -1442,7 +1442,7 @@ Marker evidence: partial_support.
 Curator evidence: not recorded.
 Current sheet mapping: not_recorded .
 Lexical evidence: not recorded.
-Literature evidence: see legacy narrative; no structured evidence recorded.
+Literature evidence: EV00419|EV00432.
 
 Matched: Required phenotypic markers: CD56:positive [direct].
 
@@ -1460,7 +1460,7 @@ Marker evidence: no_marker_support.
 Curator evidence: not recorded.
 Current sheet mapping: not_recorded .
 Lexical evidence: Legacy note records OAK verification; no query artifact retained..
-Literature evidence: see legacy narrative; no structured evidence recorded.
+Literature evidence: EV00446.
 
 Gaps: Required exclusion: (CD14:negative OR CD33:negative OR CD64:negative); Required exclusion: (CD19:negative OR CD20:negative); Required exclusion: CD123:negative; Ideal exclusion: (HLA-DR:not:positive OR CD11C:not:high); Ideal exclusion: (CD15:negative OR CD66B:negative); Ideal exclusion: CD16:negative.
 
@@ -1478,7 +1478,7 @@ Marker evidence: no_marker_support.
 Curator evidence: not recorded.
 Current sheet mapping: not_recorded .
 Lexical evidence: Legacy note records OAK verification; no query artifact retained..
-Literature evidence: see legacy narrative; no structured evidence recorded.
+Literature evidence: EV00447.
 
 Gaps: Required exclusion: (CD14:negative OR CD33:negative OR CD64:negative); Required exclusion: (CD19:negative OR CD20:negative); Required exclusion: CD123:negative; Ideal exclusion: (HLA-DR:not:positive OR CD11C:not:high); Ideal exclusion: (CD15:negative OR CD66B:negative); Ideal exclusion: CD16:negative.
 
@@ -1496,7 +1496,7 @@ Marker evidence: no_marker_support.
 Curator evidence: not recorded.
 Current sheet mapping: not_recorded .
 Lexical evidence: Legacy note records OAK verification; no query artifact retained..
-Literature evidence: see legacy narrative; no structured evidence recorded.
+Literature evidence: EV00448|EV00451.
 
 Gaps: Required exclusion: (CD14:negative OR CD33:negative OR CD64:negative); Required exclusion: (CD19:negative OR CD20:negative); Required exclusion: CD123:negative; Ideal exclusion: (HLA-DR:not:positive OR CD11C:not:high); Ideal exclusion: (CD15:negative OR CD66B:negative); Ideal exclusion: CD16:negative.
 
@@ -1514,7 +1514,7 @@ Marker evidence: no_marker_support.
 Curator evidence: not recorded.
 Current sheet mapping: not_recorded .
 Lexical evidence: Legacy note records OAK verification; no query artifact retained..
-Literature evidence: see legacy narrative; no structured evidence recorded.
+Literature evidence: EV00444.
 
 Gaps: Required exclusion: (CD14:negative OR CD33:negative OR CD64:negative); Required exclusion: (CD19:negative OR CD20:negative); Required exclusion: CD123:negative; Ideal exclusion: (HLA-DR:not:positive OR CD11C:not:high); Ideal exclusion: (CD15:negative OR CD66B:negative); Ideal exclusion: CD16:negative.
 
@@ -1532,7 +1532,7 @@ Marker evidence: no_marker_support.
 Curator evidence: not recorded.
 Current sheet mapping: not_recorded .
 Lexical evidence: Legacy note records OAK verification; no query artifact retained..
-Literature evidence: see legacy narrative; no structured evidence recorded.
+Literature evidence: EV00445.
 
 Gaps: Required exclusion: (CD14:negative OR CD33:negative OR CD64:negative); Required exclusion: (CD19:negative OR CD20:negative); Required exclusion: CD123:negative; Ideal exclusion: (HLA-DR:not:positive OR CD11C:not:high); Ideal exclusion: (CD15:negative OR CD66B:negative); Ideal exclusion: CD16:negative.
 
@@ -1550,7 +1550,7 @@ Marker evidence: no_marker_support.
 Curator evidence: not recorded.
 Current sheet mapping: not_recorded .
 Lexical evidence: Legacy note records OAK verification; no query artifact retained..
-Literature evidence: see legacy narrative; no structured evidence recorded.
+Literature evidence: EV00449.
 
 Gaps: Required exclusion: (CD14:negative OR CD33:negative OR CD64:negative); Required exclusion: (CD19:negative OR CD20:negative); Required exclusion: CD123:negative; Ideal exclusion: (HLA-DR:not:positive OR CD11C:not:high); Ideal exclusion: (CD15:negative OR CD66B:negative); Ideal exclusion: CD16:negative.
 
@@ -1568,7 +1568,7 @@ Marker evidence: no_marker_support.
 Curator evidence: not recorded.
 Current sheet mapping: not_recorded .
 Lexical evidence: Legacy note records OAK verification; no query artifact retained..
-Literature evidence: see legacy narrative; no structured evidence recorded.
+Literature evidence: EV00450.
 
 Gaps: Required exclusion: (CD14:negative OR CD33:negative OR CD64:negative); Required exclusion: (CD19:negative OR CD20:negative); Required exclusion: CD123:negative; Ideal exclusion: (HLA-DR:not:positive OR CD11C:not:high); Ideal exclusion: (CD15:negative OR CD66B:negative); Ideal exclusion: CD16:negative.
 
@@ -1586,7 +1586,7 @@ Marker evidence: no_marker_support.
 Curator evidence: not recorded.
 Current sheet mapping: not_recorded .
 Lexical evidence: Legacy note records OAK verification; no query artifact retained..
-Literature evidence: see legacy narrative; no structured evidence recorded.
+Literature evidence: EV00452.
 
 Gaps: Required exclusion: (CD14:negative OR CD33:negative OR CD64:negative); Required exclusion: (CD19:negative OR CD20:negative); Required exclusion: CD123:negative; Ideal exclusion: (HLA-DR:not:positive OR CD11C:not:high); Ideal exclusion: (CD15:negative OR CD66B:negative); Ideal exclusion: CD16:negative.
 

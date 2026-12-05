@@ -118,3 +118,4 @@ CL:0002006	Kit-positive, CD34-negative megakaryocyte erythroid progenitor cell	g
 CL:0000476	thyrotroph	genus_mismatch	CL:0000767 basophil	rejected		2026-12-04	checker read only the start of a longer genus phrase (definition opens with the asserted parent's name)
 CL:0020085	sublingual gland demilune acinar cell	near_miss_pmid	PMID:3389305	rejected		2026-12-04	PubMed title (human sublingual gland) fits the term; one-digit neighbour PMID:33893305 is a kidney paper
 CL:0000803	CD4-negative CD8-negative gamma-delta intraepithelial T cell	marker_conflict	exact synonym "CD4-positive" vs label "CD4-negative"	reported	docs/cl_errors_simple.md	2026-12-04	I9: three exact synonyms say CD4-positive; found in the December mapping audit
+CL:0000971	IgM memory B cell	genus_mismatch	CL:0000970 unswitched memory B cell	reported	docs/cl_errors_for_decision.md	2026-12-04	I10: defined as unswitched memory B cell (IgD+ in CL) but is IgD-negative; found while adding mapping literature
