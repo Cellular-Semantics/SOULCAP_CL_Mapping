@@ -136,7 +136,8 @@ def fetch_go_relationships(query_fn: QueryFn = run_sparql) -> list[dict]:
             continue
         for iri, key in ((cell, "clab"), (relation, "rlab"), (go, "golab")):
             if row.get(key):
-                labels.setdefault(iri, row[key])
+                # Several labels (e.g. mid-rename): keep the same one every run.
+                labels[iri] = min(labels.get(iri, row[key]), row[key])
         relations_by_pair[(cell, go)].add(relation)
         edges.setdefault(
             (cell, relation, go),

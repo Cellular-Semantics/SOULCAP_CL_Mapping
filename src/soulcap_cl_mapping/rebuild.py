@@ -114,6 +114,16 @@ STEPS: tuple[Step, ...] = (
         note="queries Ubergraph; records the CL and PRO versions it had loaded",
     ),
     Step(
+        "hgnc",
+        "soulcap-hgnc",
+        "soulcap_cl_mapping.hgnc_map:main",
+        needs=(CL_PRO_TSV,),
+        outputs=(CL_PRO_TSV,),
+        online=True,
+        note="adds the hgnc_id and hgnc_symbol columns that soulcap-cl-pro does not "
+        "write (Monarch Node Normalizer); must follow cl-pro",
+    ),
+    Step(
         "cl-go",
         "soulcap-cl-go",
         "soulcap_cl_mapping.cl_go:main",
@@ -122,8 +132,8 @@ STEPS: tuple[Step, ...] = (
             "reports/cl_go_relationships.provenance.json",
         ),
         online=True,
-        note="queries Ubergraph for CL's GO-complex marker axioms (trial input for "
-        "--go-complexes); records the CL and GO versions",
+        note="queries Ubergraph for CL's GO-complex marker axioms (used by default "
+        "wherever marker evidence is computed); records the CL and GO versions",
     ),
     Step(
         "cache-terms",

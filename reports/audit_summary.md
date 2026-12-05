@@ -30,7 +30,7 @@ Mapping evidence resolution: legacy
   "differences": [],
   "upstream_checked": false,
   "agreement": "historical_without_ids",
-  "ontology_snapshot_date": "2026-06-29",
+  "ontology_snapshot_date": "2026-12-05",
   "ontology_age_days": null,
   "export_decisions": "match",
   "export_evidence": "match"

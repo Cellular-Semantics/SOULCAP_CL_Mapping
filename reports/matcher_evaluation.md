@@ -26,7 +26,7 @@ Primary ranks retain production tie ordering and disqualified candidates. Bounds
   },
   "provisional": {
     "cases": 80,
-    "mrr": 0.1561448589220535,
+    "mrr": 0.15614433860903318,
     "statuses": {
       "below_top_5": 50,
       "hit_at_5": 20,
@@ -139,7 +139,7 @@ Primary ranks retain production tie ordering and disqualified candidates. Bounds
   },
   "provisional/Broad": {
     "cases": 30,
-    "mrr": 0.15714248435176162,
+    "mrr": 0.15714109685037414,
     "statuses": {
       "hit_at_5": 8,
       "below_top_5": 21,

@@ -10,7 +10,7 @@
     "version_info": "2026-07-26",
     "version_iri": "http://purl.obolibrary.org/obo/go/releases/2026-07-26/go-base.owl"
   },
-  "query_date": "2026-12-04",
+  "query_date": "2026-12-05",
   "query_sha256": {
     "go_asserted": "804d4f544919a9ffa5a80b0c16a427390fa3a85827e7798d748b7fd0cd5a66ef",
     "go_relationships": "0f52cf94054a285b09c70f082c4dac1280efd3f633fb62d67f994e3dc9bff031",

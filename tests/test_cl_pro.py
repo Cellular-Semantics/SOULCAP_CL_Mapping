@@ -469,3 +469,43 @@ def test_main_returns_error_on_failure(monkeypatch, tmp_path, capsys):
     rc = cl_pro.main(["--reports-dir", str(tmp_path)])
     assert rc == 1
     assert "endpoint down" in capsys.readouterr().err
+
+
+def test_taxon_queries_accept_both_taxon_relations():
+    # Ubergraph's PRO 73.1 load links species terms with RO:0002162 (in taxon),
+    # older loads with RO:0002160 (only in taxon); both must still match.
+    neutral = cl_pro.uniprot_species_neutral_query(f"{OBO}NCBITaxon_9606")
+    for query in (neutral, cl_pro.PR_METADATA_QUERY):
+        assert "obo:RO_0002160|obo:RO_0002162" in query
+
+
+def test_uniprot_lists_are_sorted():
+    pr = f"{OBO}PR_000001004"
+    neutral = {pr: {"human": ["UniProtKB:P2-2", "UniProtKB:P1"], "mouse": []}}
+    ups = cl_pro._uniprot_for(pr, {}, neutral)
+    assert ups["human"] == ["UniProtKB:P1", "UniProtKB:P2-2"]
+
+
+def test_fetch_relationships_picks_the_same_label_every_run():
+    rows = [
+        {"cell": B_CELL, "clab": "B lymphocyte", "r": HAS_PMP, "rlab": "x", "pr": CD19},
+        {
+            "cell": B_CELL,
+            "clab": "B cell",
+            "r": HAS_PMP,
+            "rlab": "has pm part",
+            "pr": CD19,
+        },
+    ]
+    for order in (rows, rows[::-1]):
+        query_fn = make_query_fn(
+            {
+                "SELECT DISTINCT ?cell ?r ?pr": [
+                    {"cell": B_CELL, "r": HAS_PMP, "pr": CD19}
+                ],
+                "?clab": order,
+            }
+        )
+        (rel,) = cl_pro.fetch_relationships(query_fn)
+        assert rel["cell_label"] == "B cell"
+        assert rel["relation_label"] == "has pm part"

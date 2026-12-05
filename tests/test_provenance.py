@@ -141,9 +141,10 @@ def test_provenance_columns_are_loaded_and_backfilled():
     assert all(row["mapping_date"] == "2026-07-24" for row in rows)
     for column in r.PROVENANCE_COLUMNS:
         assert column in rows[0]
+    # Alex gave his ORCID as the author of all 80 proposals (4 Dec 2026).
+    assert all(row["author_id"] == "orcid:0009-0008-6636-5834" for row in rows)
     # Nothing is guessed: these stay blank until a person or tool records them.
     for column in (
-        "author_id",
         "reviewer_id",
         "mapping_tool",
         "mapping_tool_version",

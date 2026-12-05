@@ -27,6 +27,7 @@ from __future__ import annotations
 
 import argparse
 import csv
+import json
 import sys
 import time
 from pathlib import Path
@@ -347,6 +348,26 @@ def write_tsv(path: Path, headers: list[str], rows: list[dict[str, str]]) -> Non
 # --------------------------------------------------------------------------- #
 
 
+def refresh_provenance(tsv_path: Path) -> None:
+    """Update the cl_pro sidecar's table hash after the HGNC columns are added.
+
+    ``soulcap-cl-pro`` records the SHA-256 of the table it writes; this step
+    rewrites the same file, so the recorded hash would otherwise be stale. A
+    missing sidecar, or one describing another file, is left alone.
+    """
+    from soulcap_cl_mapping import cl_pro, repro
+
+    sidecar = tsv_path.with_name(cl_pro.PROVENANCE_NAME)
+    if not sidecar.is_file():
+        return
+    record = json.loads(sidecar.read_text(encoding="utf-8"))
+    if record.get("tsv") != tsv_path.name:
+        return
+    record["tsv_sha256"] = repro.sha256_file(tsv_path)
+    record["hgnc_columns"] = "added by soulcap-hgnc (Monarch Node Normalizer)"
+    cl_pro.write_provenance(sidecar, record)
+
+
 def run(
     tsv_path: Path = DEFAULT_TSV,
     overrides_path: Path = DEFAULT_OVERRIDES,
@@ -404,6 +425,7 @@ def run(
 
     out_headers, out_rows = enrich_rows(headers, rows, hgnc_map)
     write_tsv(tsv_path, out_headers, out_rows)
+    refresh_provenance(tsv_path)
     print(f"Wrote enriched TSV to {tsv_path}.")
     return 0
 

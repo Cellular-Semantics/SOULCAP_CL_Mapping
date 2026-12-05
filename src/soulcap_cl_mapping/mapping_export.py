@@ -38,6 +38,7 @@ CURIE_MAP = {
     "CL": "http://purl.obolibrary.org/obo/CL_",
     "skos": "http://www.w3.org/2004/02/skos/core#",
     "semapv": "https://w3id.org/semapv/vocab/",
+    "orcid": "https://orcid.org/",
 }
 # Compatibility for existing callers; the TSV is the only decision source.
 CURATED_MAPPINGS = registry.load_mappings()

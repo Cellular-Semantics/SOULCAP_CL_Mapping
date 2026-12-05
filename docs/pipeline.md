@@ -224,5 +224,8 @@ creates no release. `--verify ARCHIVE MANIFEST` checks a downloaded pair.
 - LLM-assisted steps (literature extraction, match proposals) can be audited
   through `extracted_by`, `ai_model`, `mapping_tool_version` and the quote
   checks, but not rerun to the same answer.
-- The marker table cannot yet be rebuilt from a dated CL and PRO release;
-  it is read from Ubergraph's inferred graph.
+- The marker table is read from Ubergraph's inferred graph, so it always
+  reflects the CL release Ubergraph has loaded. Rebuilding it from an older,
+  dated CL release was considered and dropped on 4 Dec 2026: the project
+  keeps up with current CL, and the recorded versions say which release each
+  output came from.

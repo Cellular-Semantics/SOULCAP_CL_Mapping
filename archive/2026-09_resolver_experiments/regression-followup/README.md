@@ -27,7 +27,7 @@ T cells before CD4/CD8 subdivision. This supports the plausibility of the
 operational gate used by SC000067, but does not establish equivalence of every
 SOULCAP gate to a CL class or justify a universal protein-identity rule.
 
-Local ontology review used `C:/Users/s28al/.data/oaklib/cl.db` opened read-only.
+Local ontology review used the local OAK database (`~/.data/oaklib/cl.db`) opened read-only.
 Selected predicates were `rdfs:label`, `IAO:0000115`, and `rdfs:subClassOf` for
 CL:0000625, CL:0000803, CL:0000798, PR:000025402, PR:000001084, PR:000001020.
 The database SHA-256 is

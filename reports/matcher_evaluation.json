@@ -4,8 +4,8 @@
   "inputs": {
     "data/marker_combinations.csv": "1be4c8b94d153d9227a62bba3babe1a606d1e4a8ad6900d06a2474779baff541",
     "mappings/soulcap_entities.tsv": "b7d312081b5279669599ead19d3d201a1003ff4978eb814302f16c9783b659a8",
-    "mappings/curated_mappings.tsv": "dbaea5e39ed41f4c57cd30378dd897a4a19b444507e4f115a6b16292e1d99ced",
-    "reports/cl_pro_relationships.tsv": "293edb6a7dc435caf9d85a758425be9305eb4eb00c877074fdec4593ef0d1b3c",
+    "mappings/curated_mappings.tsv": "9ec50b13d70957dfb29e38dfc0d426e7d606661664ba989da3d961f5388a7705",
+    "reports/cl_pro_relationships.tsv": "1b9d24caf16bebe1d8d948548bdccc259a9fea3f19e57cc68b93e53e82e0cdff",
     "benchmark": "bb1ab9905205a1ab8738b6e9da0a8db382ad3a778eae1103a1279a75335aa706",
     "reports/cl_go_relationships.tsv": "4291ae0bbee722a11296dd0f6804e9205a1c5a8b9c4a9ed1387ecdc749af607f",
     "marker_mappings/marker_go_complexes.tsv": "e7d110ae5739cd0ef40aba3fc2edf2cc5384dc681356ce66e67fd21d09f95770",
@@ -42,7 +42,7 @@
     "lexical_limit": 20,
     "lexical_min_jaccard": 0.5
   },
-  "candidate_count": 839,
+  "candidate_count": 844,
   "marker_resolution_issues": [
     {
       "marker": "CD15",
@@ -71249,9 +71249,9 @@
       ],
       "evidence_reference": "mappings/curated_mappings.tsv",
       "uncertain": true,
-      "rank": 308,
+      "rank": 312,
       "rank_best": 230,
-      "rank_worst": 320,
+      "rank_worst": 324,
       "missing_targets": [],
       "candidates": [
         {
@@ -72537,9 +72537,9 @@
               ]
             }
           ],
-          "rank": 308,
+          "rank": 312,
           "rank_best": 230,
-          "rank_worst": 320
+          "rank_worst": 324
         }
       ],
       "status": "below_top_5",
@@ -100039,7 +100039,7 @@
     },
     "provisional": {
       "cases": 80,
-      "mrr": 0.1561448589220535,
+      "mrr": 0.15614433860903318,
       "statuses": {
         "below_top_5": 50,
         "hit_at_5": 20,
@@ -100147,7 +100147,7 @@
     },
     "provisional/Broad": {
       "cases": 30,
-      "mrr": 0.15714248435176162,
+      "mrr": 0.15714109685037414,
       "statuses": {
         "hit_at_5": 8,
         "below_top_5": 21,

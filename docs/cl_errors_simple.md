@@ -31,6 +31,7 @@ subject of an existing obophenotype/cell-ontology issue or PR unless noted.
 | E13 | `CL:0002192 metamyelocyte` | "A eosinophil precursor" to "A granulocyte precursor" | High it's wrong; medium-high for the wording |
 | E5 | `CL:0002008 CD34-positive, CD38-positive eosinophil progenitor cell` | CD45RA axiom to "lacks", as the cited paper says | High |
 | E6 | `CL:0002044 Kit-positive, integrin beta7-high basophil mast progenitor cell` | Kit axiom to "has", as label and definition say | High it's wrong; medium for the fix |
+| I9 | `CL:0000803 CD4-negative CD8-negative gamma-delta intraepithelial T cell` | Three exact synonyms say "CD4-positive": make them "CD4-negative, CD8-negative" | High it's wrong; medium-high for the wording |
 
 ## Wrong or nonexistent PMIDs
 
@@ -260,3 +261,37 @@ cells". The definition cites no paper, so I could not check the original data.
 **Confidence:** high that the axiom is wrong (the label and text agree with
 each other); medium for the fix, since I did not see the source paper.
 **Related:** none found.
+
+## Synonyms that contradict the label
+
+### I9. A CD4-negative term with "CD4-positive" exact synonyms
+
+Found 4 Dec 2026, during the [December mapping audit](../reports/mapping_audit_2026-12.md)
+(SOULCAP's CD4-/CD8- gamma/delta T cell is mapped to this term).
+
+**Term:** `CL:0000803 CD4-negative CD8-negative gamma-delta intraepithelial T cell`
+([OLS4](https://www.ebi.ac.uk/ols4/ontologies/cl/classes?obo_id=CL:0000803))
+
+**In `cl-edit.owl`:** three exact synonyms:
+
+> "CD4-positive, gamma-delta intraepithelial T lymphocyte"
+> "CD4-positive, gamma-delta intraepithelial T-cell"
+> "CD4-positive, gamma-delta intraepithelial T-lymphocyte"
+
+**Problem:** the label and the definition ("A gamma-delta intraepithelial T
+cell that has the phenotype CD4-negative and CD8-negative.") say CD4-negative;
+the exact synonyms say CD4-positive and leave out CD8. An exact synonym must
+mean the same as the label, so a search for CD4-positive gamma-delta cells
+lands on a CD4-negative term. Its sibling
+`CL:0000802 CD8-alpha alpha positive, gamma-delta intraepithelial T cell`
+has synonyms of the same pattern that do match its own label ("CD8-positive,
+gamma-delta intraepithelial T lymphocyte"), so these look copied and edited
+only half-way.
+
+**Fix:** "CD4-positive" to "CD4-negative, CD8-negative" in all three, e.g.
+"CD4-negative, CD8-negative, gamma-delta intraepithelial T lymphocyte"; or
+remove them.
+**Confidence:** high that they are wrong; medium-high for the wording.
+**Related:** none found (searched obophenotype/cell-ontology issues and PRs
+for the CL ID and the synonym text, 4 Dec 2026). Separately, SOULCAP's
+mapping to this term is item M1 for Dr. Diehl.

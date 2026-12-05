@@ -97,7 +97,9 @@ def test_fetch_go_relationships_filters_collapses_and_prunes():
     ab = keyed[(AB_T, HAS_PMP, TCR_AB)]
     assert ab["asserted"] is True
     assert ab["sense"] == "positive"
-    assert ab["cell_label"] == "alpha-beta T cell"
+    # Two labels in the results: the alphabetically first wins, so every run
+    # writes the same one.
+    assert ab["cell_label"] == "ab T cell"
     assert ab["go_label"] == "alpha-beta T cell receptor complex"
     assert keyed[(f"{OBO}CL_0000084", LACKS_PMP, TCR_AB)]["asserted"] is False
     # relation with no label falls back to its CURIE

@@ -97,7 +97,7 @@ README **in the same commit** as the change.
 | A decision Dr. Diehl has to make | An item in `docs/decisions_for_dr_diehl.md` (section 1, New) | Details can live in a review doc; link it. Move the item through the stages as it progresses. Only move it into Next meeting when there is room (at most three CL fixes and three immune hierarchy fixes). |
 | Detailed documentation | `docs/` | Link it from `docs/README.md`. Keep the top-level README short. |
 | Feedback from David on improving the repo | An item in `docs/feedback_from_dr_osumi_sutherland.md` (as New, with a proposed action) | Move it through New, Planned, In progress, Done; list commits when done. |
-| Meeting notes, briefs, agendas, transcripts, recordings | **Not in the repo.** `C:\Users\s28al\Documents\SOULCAP_meeting_notes\` on Alex's machine | Never commit them. |
+| Meeting notes, briefs, agendas, transcripts, recordings | **Not in the repo.** Alex's meeting-notes folder on his machine (path in his private `~/.claude/CLAUDE.md`) | Never commit them. |
 | A planning document (semester plan) | `docs/planning/` | Not for meeting notes. |
 | Python code / tests | `src/soulcap_cl_mapping/` / `tests/` | Add the module to `src/README.md`; CLIs go in `pyproject.toml`. |
 
@@ -154,8 +154,8 @@ don't update them.
 
 The repo is for mapping SOULCAP cell types to CL and improving CL; it is not
 a meeting archive. Meeting notes, briefs, agendas, transcripts and recordings
-stay on Alex's machine in `C:\Users\s28al\Documents\SOULCAP_meeting_notes\`
-and are never committed. When Alex provides a meeting's recording, transcript
+stay in Alex's meeting-notes folder on his machine (path in his private
+`~/.claude/CLAUDE.md`) and are never committed. When Alex provides a meeting's recording, transcript
 or notes (from 23 Oct 2026 on):
 
 - **Meeting with Dr. Diehl:** update only

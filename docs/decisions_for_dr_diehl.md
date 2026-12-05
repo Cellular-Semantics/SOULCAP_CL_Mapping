@@ -227,6 +227,21 @@ and OLS4 blocked), so this run replaces it. For each: **file** it,
 | E13 | `CL:0002192 metamyelocyte` | The general term is defined as "A eosinophil precursor" | Copied from the eosinophilic one. Fix: "A granulocyte precursor ..." |
 | E14 | `CL:0011023 CD25+ mast cell` | Defined as a mast cell; logic says a neoplastic cell derived from a mast cell | Reword the text to match the logic |
 
+#### Review of the 80 proposed mappings, with Dr. Osumi-Sutherland (B11, 4 Dec 2026)
+
+All 80 proposals in [curated_mappings.tsv](../mappings/curated_mappings.tsv)
+were re-checked against CL's current PRO and GO marker axioms:
+[mapping_audit_2026-12.md](../reports/mapping_audit_2026-12.md). None is
+contradicted; 28 gained marker support through GO. Alex will go over all 80
+with Dr. Diehl and David; literature support for each is being added to
+[evidence.tsv](../literature/evidence.tsv). Decisions the audit raised:
+
+| # | Question | Note |
+|---|---|---|
+| B11a | Five CD56+ gamma-delta T cell rows (SC000054 to SC000058) map Broad to `CL:4052055 mature NK T cell, human`, which sits under the alpha-beta-only `CL:0000814 mature NK T cell`. Re-map Broad to `CL:0000798 gamma-delta T cell`, or wait for repo issue #13 (rename to "CD56-positive T cell, human")? | Finding B. The three mixed CD56+ rows (SC000046 to SC000048) have the same problem in a weaker form (finding C) |
+| B11b | M1 (above) is finding A of the same audit | No new question |
+| I9 | `CL:0000803 CD4-negative CD8-negative gamma-delta intraepithelial T cell` has three exact synonyms reading "CD4-positive, gamma-delta intraepithelial T lymphocyte" | Simple fix; in [cl_errors_simple.md](cl_errors_simple.md#i9-a-cd4-negative-term-with-cd4-positive-exact-synonyms). Can join the next batch issue |
+
 #### On hold (raise when he is ready)
 
 - Pre-NK markers on `CL:0000937 pre-natural killer cell`: move CD34/CD117/CD122 to a human child?

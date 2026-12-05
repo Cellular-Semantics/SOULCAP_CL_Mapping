@@ -289,7 +289,7 @@ WHERE {
   OPTIONAL { ?pr oio:hasNarrowSynonym ?ns }
   OPTIONAL { ?pr oio:hasDbXref ?dbx }
   OPTIONAL {
-    ?pr obo:RO_0002160 ?species .
+    ?pr obo:RO_0002160|obo:RO_0002162 ?species .
     FILTER ( ?species IN (obo:NCBITaxon_10090, obo:NCBITaxon_9606) )
   }
 } GROUP BY ?pr
@@ -317,7 +317,7 @@ SELECT DISTINCT ?pr ?mxref WHERE {{
     ?mpr rdfs:subClassOf ?pr .
   }}
   GRAPH <http://reasoner.renci.org/redundant> {{
-    ?mpr obo:RO_0002160 <{taxon_iri}> .
+    ?mpr obo:RO_0002160|obo:RO_0002162 <{taxon_iri}> .
   }}
   GRAPH <http://reasoner.renci.org/ontology> {{
     ?mpr oio:hasDbXref ?mxref .
@@ -367,9 +367,12 @@ def fetch_relationships(query_fn: QueryFn = run_sparql) -> list[dict]:
         if pr not in asserted_prs or pr in EXCLUDED_PRS:
             continue
         if row.get("clab"):
-            cell_labels.setdefault(cell, row["clab"])
+            # Several labels (e.g. mid-rename): keep the same one every run.
+            cell_labels[cell] = min(cell_labels.get(cell, row["clab"]), row["clab"])
         if row.get("rlab"):
-            relation_labels.setdefault(relation, row["rlab"])
+            relation_labels[relation] = min(
+                relation_labels.get(relation, row["rlab"]), row["rlab"]
+            )
         relations_by_pair[(cell, pr)].add(relation)
         edges.setdefault(
             (cell, relation, pr),
@@ -500,7 +503,8 @@ def _uniprot_for(pr: str, meta: dict, uniprot: dict) -> dict[str, list[str]]:
             human.append(up)
         if "mouse" in info.get("taxa", []) and up not in mouse:
             mouse.append(up)
-    return {"human": human, "mouse": mouse}
+    # Query results arrive in varying order; sort for stable output.
+    return {"human": sorted(human), "mouse": sorted(mouse)}
 
 
 def _marker_line(rel: dict, meta: dict, uniprot: dict) -> str:
@@ -621,7 +625,8 @@ def render_tsv(rels: list[dict], meta: dict, uniprot: dict) -> str:
             "; ".join(f"{tok} ({scope})" for tok, scope in info.get("cd", [])),
             "; ".join(ups["human"]),
             "; ".join(ups["mouse"]),
-            "; ".join(info.get("xrefs", [])),
+            # GROUP_CONCAT order varies between runs; sort for a stable file.
+            "; ".join(sorted(info.get("xrefs", []))),
         ]
         out.append("\t".join(_clean_tsv(v) for v in row))
     return "\n".join(out) + "\n"
@@ -726,7 +731,7 @@ def generate(
 ) -> tuple[Path, Path]:
     """Fetch from Ubergraph and write the markdown + TSV reports and sidecar."""
     reports_dir.mkdir(parents=True, exist_ok=True)
-    print("Fetching CL → PR relationships ...")
+    print("Fetching CL -> PR relationships ...")
     rels = fetch_relationships(query_fn)
     print("Fetching PR metadata ...")
     meta = fetch_pr_metadata(query_fn)

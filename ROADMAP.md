@@ -182,6 +182,15 @@ vocabulary. 6 contradicted marker assertions are currently in the review
 queue ([audit_summary.md](reports/audit_summary.md)). This is still the
 evidence half of M3; the blocker above is unchanged.
 
+**Update (2026-12-04):** first full run of the reduced audit, with GO-complex
+matching and CL axioms refreshed from Ubergraph:
+[mapping_audit_2026-12.md](reports/mapping_audit_2026-12.md). None of the 80
+proposals is contradicted; 28 gained marker support through GO. Findings for
+Dr. Diehl and David: the redefined `CL:0000803` term (M1), eight CD56+ T cell
+rows mapped to an alpha-beta-only NKT term, six rows the Sheet's syntax errors
+block, and eleven Exact proposals that rest on the name alone. Still the
+evidence half of M3; the blocker above is unchanged.
+
 ---
 
 ## Milestone 4 — Candidate improved CL mappings 🟡 (80/127 entities with proposals)

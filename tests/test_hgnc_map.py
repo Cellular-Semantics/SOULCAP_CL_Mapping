@@ -619,3 +619,25 @@ def test_main_default_tsv_constant() -> None:
     """DEFAULT_TSV should point into reports/ under the repo root."""
     assert hgnc_map.DEFAULT_TSV.name == "cl_pro_relationships.tsv"
     assert hgnc_map.DEFAULT_TSV.parent.name == "reports"
+
+
+def test_refresh_provenance_updates_table_hash(tmp_path: Path) -> None:
+    import json
+
+    from soulcap_cl_mapping import cl_pro, repro
+
+    tsv = tmp_path / "cl_pro_relationships.tsv"
+    tsv.write_text("cell\thgnc_id\nCL:1\tHGNC:1\n", encoding="utf-8")
+    sidecar = tmp_path / cl_pro.PROVENANCE_NAME
+    sidecar.write_text(json.dumps({"tsv": tsv.name, "tsv_sha256": "old"}))
+    hgnc_map.refresh_provenance(tsv)
+    record = json.loads(sidecar.read_text(encoding="utf-8"))
+    assert record["tsv_sha256"] == repro.sha256_file(tsv)
+    assert "soulcap-hgnc" in record["hgnc_columns"]
+    # A sidecar for another file, or none at all, is left alone.
+    sidecar.write_text(json.dumps({"tsv": "other.tsv", "tsv_sha256": "x"}))
+    hgnc_map.refresh_provenance(tsv)
+    assert json.loads(sidecar.read_text())["tsv_sha256"] == "x"
+    sidecar.unlink()
+    hgnc_map.refresh_provenance(tsv)
+    assert not sidecar.exists()

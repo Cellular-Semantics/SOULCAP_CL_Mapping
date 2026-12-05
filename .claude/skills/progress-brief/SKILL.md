@@ -6,7 +6,8 @@ description: Write a short progress brief or agenda for Dr. Diehl or David from 
 # Progress brief
 
 Meeting material (briefs, agendas, notes, transcripts, recordings) stays on
-Alex's machine in `C:\Users\s28al\Documents\SOULCAP_meeting_notes\`. Never
+Alex's machine, in his meeting-notes folder outside the repo (its path is in
+his private `~/.claude/CLAUDE.md`). Never
 commit it to the repo. Earlier briefs in that folder are the examples to
 match; read the most recent one before writing.
 
@@ -36,7 +37,7 @@ Style: short sentences, numbers over adjectives, no em or en dashes, no claims a
 
 ## Step 4: save
 
-Save as `C:\Users\s28al\Documents\SOULCAP_meeting_notes\<YYYY-MM-DD>_<topic>.md`, outside the repo. If the user will email it, also give a five to ten line version in the chat.
+Save as `<YYYY-MM-DD>_<topic>.md` in that meeting-notes folder, outside the repo. If the user will email it, also give a five to ten line version in the chat.
 
 ## Step 5: after the meeting
 

@@ -243,3 +243,10 @@ def test_committed_reports_are_current_for_inputs_in_the_repo():
 def test_python_is_the_running_interpreter():
     # run_step must use the same environment as the caller.
     assert Path(sys.executable).exists()
+
+
+def test_hgnc_step_follows_cl_pro():
+    names = [s.name for s in rebuild.STEPS]
+    assert names.index("hgnc") == names.index("cl-pro") + 1
+    hgnc = next(s for s in rebuild.STEPS if s.name == "hgnc")
+    assert hgnc.online and hgnc.outputs == (rebuild.CL_PRO_TSV,)
