@@ -83,7 +83,7 @@ mentions that lexical matching misses.
 
 | ID | Task | Owner | Target |
 |---|---|---|---|
-| H1 | **SOULCAP feedback**: agree format and cadence, then send [soulcap_feedback.tsv](../../reports/soulcap_feedback.tsv) (syntax fixes, empty Required columns). Folds in issue #5 | Dr. Diehl / Dr. Osumi-Sutherland send; Alex prepares | first round 30 Oct |
+| H1 | **SOULCAP feedback**: agree format and cadence, then send [soulcap_feedback.tsv](../../archive/2026-09_soulcap_feedback_drafts/soulcap_feedback.tsv) (syntax fixes, empty Required columns). Folds in issue #5 | Dr. Diehl / Dr. Osumi-Sutherland send; Alex prepares | first round 30 Oct |
 | H2 | **Sheet columns** for broad/exact and comments (blocks A8) | Dr. Diehl asks the sheet owner | request 14 Oct |
 | H3 | **File the 14 open gaps** with the `gap-issue-filing` skill, checking for duplicates | Alex, after OK | 23 Oct |
 | H4 | **Issues #6 and #7**: check whether #6 is already met by the lexical matcher; ask who decides the licence for #7 | Alex drafts; owner approves | 23 Oct |

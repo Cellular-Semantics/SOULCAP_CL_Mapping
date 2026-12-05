@@ -7,7 +7,7 @@
     "mappings/curated_mappings.tsv": "4e095c994ea76e0edaf25e4d90ecb834904f893df13015a3ecd46d9c1fb5794c",
     "reports/cl_pro_relationships.tsv": "1b9d24caf16bebe1d8d948548bdccc259a9fea3f19e57cc68b93e53e82e0cdff",
     "marker_mappings/marker_protein_gene.csv": "6d04885e750b43a3f08c02cf939f29c4f94e54777a0068c1242cbac5673cf4fc",
-    "marker_mappings/marker_resolution.tsv": "4ca9b47f84f2b24744812bf945237d969bb90a9c1dc312154ec643bb33b57a50"
+    "marker_mappings/marker_resolution.tsv": "20e91f62008110e6d042571cd38d028d667de0eabb31e3c76a3402240014bbeb"
   },
   "note": "Same source and axiom snapshots; no lexical expansion. Counts describe computational evidence, not biological accuracy. Source usage comes from valid cells only.",
   "summary": {
@@ -2570,7 +2570,7 @@
       "failure_category": "source_syntax_artifact",
       "specific_rationale": "From TCR V delta 1+ / TCR V delta 2- (rows 124-128), split at the spaces. Intended markers are TCR Vd1 and Vd2.",
       "evidence_level": "source_traced",
-      "next_action": "report to SOULCAP (see reports/soulcap_feedback.tsv)",
+      "next_action": "report to SOULCAP: fixed in reports/marker_combinations_proposed.xlsx, the proposed sheet copy for Kelly",
       "registry_tokens": [
         "delta"
       ],
@@ -2590,7 +2590,7 @@
       "failure_category": "source_syntax_artifact",
       "specific_rationale": "From TCR V delta1- (Ideal phenotypic, rows 123-124). Intended marker is TCR Vd1.",
       "evidence_level": "source_traced",
-      "next_action": "report to SOULCAP (see reports/soulcap_feedback.tsv)",
+      "next_action": "report to SOULCAP: fixed in reports/marker_combinations_proposed.xlsx, the proposed sheet copy for Kelly",
       "registry_tokens": [
         "delta1"
       ],
@@ -2638,7 +2638,7 @@
       "failure_category": "source_syntax_artifact",
       "specific_rationale": "From TCR V gamma 9+ / TCR V gamma 9- (rows 124-128), split at the spaces. Intended marker is TCR Vg9.",
       "evidence_level": "source_traced",
-      "next_action": "report to SOULCAP (see reports/soulcap_feedback.tsv)",
+      "next_action": "report to SOULCAP: fixed in reports/marker_combinations_proposed.xlsx, the proposed sheet copy for Kelly",
       "registry_tokens": [
         "gamma"
       ],
@@ -3095,7 +3095,7 @@
       "failure_category": "source_syntax_artifact",
       "specific_rationale": "No sheet row uses TCR alone as a marker. The token comes from spaced names split by the tokenizer: TCR Vb11+, TCR VB11+, TCR V delta 1+ and TCR V gamma 9 (sheet rows 60, 76-80, 123-128). If a genuine pan-TCR marker were needed, CL uses GO:0042101 (T cell receptor complex).",
       "evidence_level": "source_traced",
-      "next_action": "report to SOULCAP (see reports/soulcap_feedback.tsv)",
+      "next_action": "report to SOULCAP: fixed in reports/marker_combinations_proposed.xlsx, the proposed sheet copy for Kelly",
       "registry_tokens": [
         "TCR"
       ],
@@ -3327,7 +3327,7 @@
       "failure_category": "source_syntax_artifact",
       "specific_rationale": "Second half of the spaced names MR1 Tetramer+ and CD1d-a-GalCer Tetramer+ (rows 60, 75-80, 108, 110-115). Not a marker.",
       "evidence_level": "source_traced",
-      "next_action": "report to SOULCAP (see reports/soulcap_feedback.tsv)",
+      "next_action": "report to SOULCAP: fixed in reports/marker_combinations_proposed.xlsx, the proposed sheet copy for Kelly",
       "registry_tokens": [
         "Tetramer"
       ],
@@ -3347,7 +3347,7 @@
       "failure_category": "source_syntax_artifact",
       "specific_rationale": "From TCR V delta1- (Ideal phenotypic, rows 123-124), which parses without error but splits into TCR / V / delta1, and from TCR V delta 2+ style names (rows 124-128). Intended markers are TCR Vd1, Vd2 and Vg9 (written TCRVd2+, TCRVg9+ in row 123).",
       "evidence_level": "source_traced",
-      "next_action": "report to SOULCAP (see reports/soulcap_feedback.tsv)",
+      "next_action": "report to SOULCAP: fixed in reports/marker_combinations_proposed.xlsx, the proposed sheet copy for Kelly",
       "registry_tokens": [
         "V"
       ],

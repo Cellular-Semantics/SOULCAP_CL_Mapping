@@ -9,7 +9,7 @@
     "benchmark": "bb1ab9905205a1ab8738b6e9da0a8db382ad3a778eae1103a1279a75335aa706",
     "reports/cl_go_relationships.tsv": "4291ae0bbee722a11296dd0f6804e9205a1c5a8b9c4a9ed1387ecdc749af607f",
     "marker_mappings/marker_go_complexes.tsv": "e7d110ae5739cd0ef40aba3fc2edf2cc5384dc681356ce66e67fd21d09f95770",
-    "marker_policy": "4ca9b47f84f2b24744812bf945237d969bb90a9c1dc312154ec643bb33b57a50",
+    "marker_policy": "20e91f62008110e6d042571cd38d028d667de0eabb31e3c76a3402240014bbeb",
     "marker_map": "6d04885e750b43a3f08c02cf939f29c4f94e54777a0068c1242cbac5673cf4fc"
   },
   "benchmark_path": "mappings/matcher_benchmark.tsv",

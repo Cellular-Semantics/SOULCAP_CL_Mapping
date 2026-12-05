@@ -32,7 +32,7 @@ repo), **on hold** (deliberately parked), **open** (Alex's to do), **outside**
 | A6 | Test the token approach on the NLM curated corpus of literature cell type mentions (non-matching immune mentions) | **waiting**: Dr. Osumi-Sutherland is checking publication status and permission. The curator's name is unclear in the transcript | ROADMAP.md, [same section](../../ROADMAP.md#cl-marker-profile-import-and-literature-test-set) |
 | A8 | Confidence levels, with items flagged for review | **on hold** (phase 7). A definition is proposed, not applied | |
 | A9 | Use the mappings to propose markers missing from CL | **on hold** (phase 8) | |
-| A10 | Regular feedback to SOULCAP as a spreadsheet of rows to fix | **waiting** on format and cadence; draft not sent | [soulcap_feedback.tsv](../../reports/soulcap_feedback.tsv); agenda §4 |
+| A10 | Regular feedback to SOULCAP as a spreadsheet of rows to fix | **waiting** on format and cadence; draft not sent | [soulcap_feedback.tsv](../../archive/2026-09_soulcap_feedback_drafts/soulcap_feedback.tsv); agenda §4 |
 | A11 | Meeting with SOULCAP; Sony funding; Bron release; biweekly cadence with Courtney | **outside** | |
 | A12 | Write the work up (methods paper or "SOULCAP integration into CL"); A6 would be the main result | **outside** for now | |
 

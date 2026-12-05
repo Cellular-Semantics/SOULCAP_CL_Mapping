@@ -289,5 +289,6 @@ implied by their Parent gate. Today they can never be fully resolved.
 This is not implemented. It would need the Parent column to name an existing
 row reliably (two rows use "CD4 TCRab T cell", which matches no Abbreviation),
 and it would still leave out markers such as CCR7 and CD45RA that no row in the
-chain states. The rows are listed in
-[reports/soulcap_feedback.tsv](../reports/soulcap_feedback.tsv), section b.
+chain states. The rows were listed in the September draft feedback for SOULCAP,
+now archived as [soulcap_feedback.tsv](../archive/2026-09_soulcap_feedback_drafts/soulcap_feedback.tsv) (section b);
+the question is in the "For Kelly" tab of [reports/marker_combinations_proposed.xlsx](../reports/marker_combinations_proposed.xlsx).

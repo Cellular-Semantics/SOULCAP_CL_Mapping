@@ -39,6 +39,17 @@ the second refreshes the dashboard's evaluation view. Evaluation is offline and
 uses the production matcher unchanged, including its name hints and tie order.
 It measures CL target retrieval, not the correctness of an equivalence relation.
 
+**GO-complex markers.** CL encodes the TCR and surface immunoglobulin markers
+as GO protein complexes, not PRO proteins. Since 4 Dec 2026 the matcher, the
+evaluation, the audit, the SSSOM export and `soulcap-resolved` read those
+axioms from `reports/cl_go_relationships.tsv` (`uv run soulcap-cl-go`) through
+the checked token map
+[marker_go_complexes.tsv](../marker_mappings/marker_go_complexes.tsv) (TCRab,
+TCRgd, IgD, IgM, IgG, IgA, IgE). `soulcap-match` and `soulcap-evaluate` take
+`--no-go-complexes` to compare without them; the
+[trial write-up](../archive/2026-12_go_complex_trial/README.md) has the
+before/after numbers.
+
 Existing mapping proposals automatically form a **provisional agreement** cohort.
 The separate [benchmark TSV](../mappings/matcher_benchmark.tsv) starts empty: no
 proposal is automatically certified as ground truth. Add manually reviewed cases

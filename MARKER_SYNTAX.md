@@ -218,9 +218,11 @@ sheet contains entries that violate it and should be corrected at source (the
   `Tetramer+`. Some of these strings (e.g. `TCR V delta1-`) even pass the
   grammar, so the validator cannot catch them; they surface only as nonsense
   tokens. Write each marker as a single token: `TCRVd1-`, `TCRVd2+`,
-  `TCRVg9+`, `TCRVb11+`, `MR1Tetramer+`, `CD1d-a-GalCer-Tetramer+` (the
-  spellings used in `reports/proposed_marker_fixes.xlsx`). Affected rows are
-  listed in [reports/soulcap_feedback.tsv](reports/soulcap_feedback.tsv).
+  `TCRVg9+`, `TCRVb11+`, and join the words of a multi-word name with `_`:
+  `MR1_Tetramer+`, `CD1d-a-GalCer_Tetramer+` (agreed with SOULCAP on 20 Oct
+  2026). The proposed copy of the sheet for SOULCAP,
+  [reports/marker_combinations_proposed.xlsx](reports/marker_combinations_proposed.xlsx),
+  applies these fixes to the affected rows.
 
 A parser built from §2 can be used to lint the sheet for these.
 
